@@ -334,6 +334,40 @@ export const connections: Record<string, Connection[]> = {
       "The same word 'Helper/Advocate' (paraclete): Jesus is our advocate with the Father, and He sent another Helper, the Spirit.",
     ),
   ],
+  "Luke 1:6": [
+    c(
+      "Genesis 6:9",
+      "parallel",
+      "The same verdict, righteous and blameless, marks Noah before the flood and this couple before the birth of the forerunner.",
+    ),
+    c(
+      "Job 1:8",
+      "parallel",
+      "God gives Job the same verdict He gives Zacharias, in a book that never claims Job was sinless.",
+    ),
+    c(
+      "Psalms 18:23",
+      "parallel",
+      "David uses the same word of himself, and the same Psalter records his confession of sin.",
+    ),
+    c(
+      "Philippians 3:6",
+      "contrast",
+      "Paul says he was blameless under the law, then counts that blamelessness as loss because it was not the righteousness he needed.",
+    ),
+  ],
+  "1 John 1:8": [
+    c(
+      "1 John 2:1",
+      "parallel",
+      "John denies sinless perfection and immediately gives the believer an advocate for the sins he still commits.",
+    ),
+    c(
+      "Psalms 143:2",
+      "parallel",
+      "The psalm states the rule John applies: no living man is righteous in God's sight, so confession, not denial, is the way to stand.",
+    ),
+  ],
 
   // ------------------------------------------------------------------
   // The Holy Spirit

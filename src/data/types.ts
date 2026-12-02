@@ -71,7 +71,7 @@ export interface Question {
 /**
  * Reading guidance for a whole chapter, opened after the text and keyed by
  * chapter rather than by study: one entry serves every study that reads that
- * chapter (413 distinct chapters carry all 321 studies, and the ratio only
+ * chapter (413 distinct chapters carry all 323 studies, and the ratio only
  * improves as studies are added).
  *
  * This is the seminary layer: setting, genre, and the original-language words

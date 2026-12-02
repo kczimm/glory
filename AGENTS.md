@@ -17,8 +17,8 @@ reading plans, the learner comes with a question, reads whole chapters, and
 lets the Scripture itself raise the next question. Every answer is grounded in
 exact verses.
 
-Current shape: **321 studies across 22 trails**, a **1,094-edge cross-reference
-graph** over **478 verses**, and the whole Bible vendored twice (WEB and KJV)
+Current shape: **323 studies across 22 trails**, a **1,104-edge cross-reference
+graph** over **484 verses**, and the whole Bible vendored twice (WEB and KJV)
 for offline reading. It is a PWA with a service worker, a pre-generated audio
 catalog, and it deploys to Vercel.
 

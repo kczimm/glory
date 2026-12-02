@@ -6082,11 +6082,95 @@ export const questions: Question[] = [
       },
     ],
     keyVerses: ["Romans 3:23", "Romans 6:23", "Romans 3:19", "Psalm 51:4", "Romans 8:1"],
-    raises: ["why-did-jesus-have-to-die", "how-can-i-be-saved", "what-is-justification", "what-is-hell", "what-happens-to-children-who-die"],
+    raises: ["why-did-jesus-have-to-die", "how-can-i-be-saved", "what-is-justification", "what-is-hell", "what-happens-to-children-who-die", "how-can-scripture-call-a-man-blameless"],
     followsFrom: ["what-is-sin", "what-does-it-mean-to-be-made-in-gods-image"],
     related: ["what-is-sin", "why-did-jesus-have-to-die", "what-happens-when-i-die", "is-god-in-control"],
     planned: [],
     order: 48,
+  },
+
+  // TRAIL: Who We Are (continued: the vocabulary of righteousness)
+  {
+    slug: "how-can-scripture-call-a-man-blameless",
+    question: "How can Scripture call a man blameless if all have sinned?",
+    category: "who-we-are",
+    summary:
+      "Scripture calls Noah, Job, David, Asa, Zacharias, and others righteous or blameless, and it also says that no one is righteous. The two claims answer different questions. Blameless is a verdict on covenant faithfulness and the direction of a life, not a claim of sinless perfection, and the Bible proves the point by showing those same people still falling short. The righteousness that saves is credited by faith, not earned by law-keeping.",
+    passages: [
+      {
+        book: "Luke",
+        chapter: 1,
+        title: "A blameless priest who doubts the angel",
+        lookFor: "Luke calls Zacharias and Elizabeth blameless, then records Zacharias questioning Gabriel in the same chapter.",
+        focus: "5-25",
+      },
+      {
+        book: "Romans",
+        chapter: 3,
+        title: "Every mouth stopped",
+        lookFor: "Paul indicts the whole world, then announces the righteousness God gives apart from the law.",
+        focus: "9-26",
+      },
+      {
+        book: "1 John",
+        chapter: 1,
+        title: "Sin, confession, and an advocate",
+        lookFor: "John denies that anyone has no sin, and makes confession the way a believer stands.",
+        focus: "5-10",
+      },
+      {
+        book: "Genesis",
+        chapter: 6,
+        title: "Noah, righteous in a violent generation",
+        lookFor: "Noah is called righteous and blameless, and the same book later shows him falling.",
+        focus: "5-13",
+      },
+      {
+        book: "Philippians",
+        chapter: 3,
+        title: "Blameless under the law, counted as loss",
+        lookFor: "Paul lists his law-keeping as blameless, then says he wants a righteousness that is not his own.",
+        focus: "4-11",
+      },
+    ],
+    points: [
+      {
+        heading: "Blameless means no charge to bring",
+        body:
+          "Luke's word is not the word for sinless. It is the word for a life that no charge can be brought against, and Paul uses the same word of himself: 'concerning the righteousness which is in the law, found blameless.' The Pastoral letters lay the same requirement on church leaders, since 'the overseer must be blameless' and deacons may serve only 'if they are blameless.' No congregation requires a sinless elder, so the word cannot mean that. Applied to Zacharias and Elizabeth, it is a verdict on the direction and conduct of a life, not a claim that they never sinned.",
+        verses: ["Luke 1:6", "Philippians 3:6", "Titus 1:7", "1 Timothy 3:10"],
+      },
+      {
+        heading: "The same chapter shows the blameless man sinning",
+        body:
+          "Luke does not wait for Romans to complicate the verdict. He calls the couple blameless in verse 6, then records the angel's sentence on Zacharias in verse 20: 'you will be silent and not able to speak' because he did not believe. The verdict and the failure stand in one chapter, which tells you what the verdict was covering.",
+        verses: ["Luke 1:6", "Luke 1:20"],
+      },
+      {
+        heading: "The men called righteous all have something to answer for",
+        body:
+          "The pattern is not unique to Zacharias. Noah is 'a righteous man, blameless among the people of his time,' and later lies uncovered, drunk in his tent. David says 'I was also blameless with him,' and is the man of Bathsheba and Uriah. Asa's heart is called 'perfect with Yahweh all his days' in the very sentence that says the high places were not removed. Job, whom God Himself calls 'a blameless and an upright man,' ends his argument not by defending himself but by repenting: 'I had heard of you by the hearing of the ear, but now my eye sees you. Therefore I abhor myself, and repent in dust and ashes.'",
+        verses: ["Genesis 6:9", "Genesis 9:21", "Psalms 18:23", "2 Samuel 12:9", "1 Kings 15:14", "Job 1:8", "Job 42:5-6"],
+      },
+      {
+        heading: "The universal verdict is a courtroom verdict",
+        body:
+          "Romans 3 is not a census proving that no one ever obeyed. Paul gathers the psalms to reach a legal conclusion: 'that every mouth may be closed, and all the world may be brought under the judgment of God,' and 'by the works of the law, no flesh will be justified in his sight.' The claim is that no one has a standing claim before God, not that no one has ever done right. The psalmist states the same rule the whole Bible assumes: 'in your sight no man living is righteous.'",
+        verses: ["Romans 3:9", "Romans 3:19-20", "Psalms 143:2", "Ecclesiastes 7:20"],
+      },
+      {
+        heading: "Righteousness is both credited and lived",
+        body:
+          "Scripture uses the word in two registers. The first is a gift: Abraham 'believed God, and it was accounted to him for righteousness,' and God 'justifies the ungodly' who believe. The second is a walk: 'he who does righteousness is righteous,' and the Spirit fulfills the law's requirement in those who walk by the Spirit. Luke 1:6 describes the second. Romans 3 denies that the first can be earned. Both are true of the same person at the same time, which is why the Bible can call a sinner blameless and still insist that no one is righteous.",
+        verses: ["Genesis 15:6", "Romans 4:3", "Romans 4:5", "1 John 3:7", "Romans 8:4", "Philippians 3:9"],
+      },
+    ],
+    keyVerses: ["Luke 1:6", "Romans 3:23", "Romans 4:5", "Philippians 3:9", "1 John 1:8"],
+    raises: ["what-is-imputation", "what-is-justification"],
+    followsFrom: ["does-everyone-deserve-gods-judgment"],
+    related: ["does-everyone-deserve-gods-judgment", "what-is-imputation", "what-is-justification", "what-the-new-life-looks-like"],
+    planned: [],
+    order: 59,
   },
 
   {
