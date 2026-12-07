@@ -201,7 +201,7 @@ describe("loadChapterData", () => {
 describe("chapter background", () => {
   it("resolves notes by chapter and returns null where none are written", () => {
     expect(chapterBackground("Acts", 2)?.setting).toContain("Pentecost");
-    expect(chapterBackground("Genesis", 1)).toBeNull();
+    expect(chapterBackground("Genesis", 2)).toBeNull();
   });
 
   it("only names words that occur in the chapter it is attached to", () => {

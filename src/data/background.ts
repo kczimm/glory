@@ -160,7 +160,7 @@ export const background: Record<string, ChapterBackground> = {
       {
         term: "reconciled",
         original: "katēllagēmen",
-        gloss: "brought back into friendship",
+        gloss: "bringing back into friendship",
         note: "The word pictures a relationship restored, not merely a sentence lifted, and verse 10 grounds it in the death of God's Son.",
       },
       {
@@ -336,7 +336,7 @@ export const background: Record<string, ChapterBackground> = {
       {
         term: "reconciling",
         original: "katallassōn",
-        gloss: "ending the hostility",
+        gloss: "brought back into friendship",
         note: "The word belongs to diplomacy as much as to worship: God takes the initiative while the world is hostile, then hands the message to ambassadors.",
       },
     ],
@@ -382,7 +382,7 @@ export const background: Record<string, ChapterBackground> = {
       },
     ],
     reception:
-      "The ascension here and in Luke 24 gave the church its calendar, forty days after Easter, and the upper room prayer meeting has been read as a model for waiting on God together. Verse 8 became the church's map for mission, and the choice of Matthias has been debated wherever churches argue about how leaders are chosen.",
+      "The ascension here gave the church its calendar, forty days after Easter, and Luke tells the same departure at the end of his Gospel. The upper room prayer meeting has been read as a model for waiting on God together. Verse 8 became the church's map for mission, and the choice of Matthias has been debated wherever churches argue about how leaders are chosen.",
     sources: [
       "Luke 24:44-53 (WEB)",
       "Psalms 69:25; 109:8 (WEB)",
@@ -482,7 +482,7 @@ export const background: Record<string, ChapterBackground> = {
       {
         term: "first fruits",
         original: "aparchē",
-        gloss: "the first sheaf of the harvest",
+        gloss: "the first share of a harvest",
         note: "A sacrificial image: the first sheaf guarantees the rest of the crop, so Christ's resurrection is the pledge of ours.",
       },
       {
@@ -1156,6 +1156,530 @@ export const background: Record<string, ChapterBackground> = {
       "Acts 17:1-34 (WEB)",
       "Isaiah 42:5 (WEB)",
       "BDAG, s.v. anakrinō, Areios pagos",
+    ],
+  },
+
+  "1 Peter 1": {
+    setting:
+      "Peter writes to believers scattered across five provinces of Asia Minor, calling them foreigners in the Dispersion. The letter assumes they are under pressure and may soon face open hostility, and it opens by tying their new birth to the resurrection and their hope to an inheritance kept for them.",
+    genre:
+      "Epistle with a thanksgiving that runs long. Verses 3 through 12 are one sentence of praise, then verses 13 through 25 turn to exhortation. The two halves are joined by therefore: because of this hope, live like this.",
+    terms: [
+      {
+        term: "living hope",
+        original: "elpida zōsan",
+        gloss: "a hope that is alive",
+        note: "The phrase is odd on purpose: hope is usually a feeling, and here it is a thing made alive by the resurrection.",
+      },
+      {
+        term: "inheritance",
+        original: "klēronomia",
+        gloss: "an allotted portion",
+        note: "The word carries the land promise: an allotment that cannot spoil, which is why the next verses heap up negatives about it.",
+      },
+      {
+        term: "guarded",
+        original: "phrouroumenoi",
+        gloss: "kept under guard",
+        note: "A military word for a garrison: the power of God surrounds the believer, and faith is the door the guard stands at.",
+      },
+      {
+        term: "redeemed",
+        original: "elytrōthēte",
+        gloss: "bought back",
+        note: "The word belongs to the slave market and the ransom: the price named is not silver or gold but blood.",
+      },
+    ],
+    reception:
+      "The letter's language of strangers and exiles has been read by persecuted churches, by immigrants, and by monastic writers as a description of the Christian's place in the world. Verse 3, “a living hope”, became a resurrection text in the Easter liturgy, and verse 18 shaped the church's language for redemption.",
+    sources: [
+      "Exodus 12 (WEB)",
+      "Isaiah 40:6-8 (WEB)",
+      "1 Peter 1:1-25 (WEB)",
+      "BDAG, s.v. klēronomia, lytroō",
+    ],
+  },
+
+  "1 Thessalonians 5": {
+    setting:
+      "Paul writes to a young church he founded and had to leave quickly, and this chapter closes the letter with teaching about the day of the Lord, then a rapid series of short commands and a blessing.",
+    genre:
+      "Epistle, and a closing chapter. The first half is instruction about the day's timing, the second is a list of imperatives so compressed that each line is its own sentence, and it ends with a prayer and greetings.",
+    terms: [
+      {
+        term: "thief in the night",
+        original: "kleptēs en nykti",
+        gloss: "a burglar at night",
+        note: "The image is not about the day's date but its surprise, which is why the next verses tell the church to live as people who are awake.",
+      },
+      {
+        term: "children of light",
+        original: "huioi phōtos",
+        gloss: "those who belong to light",
+        note: "A Hebrew idiom: to be a child of something is to belong to it and share its character, so the church's identity is the argument for watchfulness.",
+      },
+      {
+        term: "breastplate",
+        original: "thōraka",
+        gloss: "chest armour",
+        note: "Paul adapts Isaiah's armor, keeping the breastplate and helmet but filling them with faith, love, and hope.",
+      },
+      {
+        term: "quench",
+        original: "sbennute",
+        gloss: "put out",
+        note: "The verb is used for extinguishing fire; the command assumes the Spirit's work can be resisted, which is why the next line says not to despise prophecy.",
+      },
+    ],
+    reception:
+      "The chapter gave the church its language for the day of the Lord and its picture of a thief, used by Jesus and by later writers. Verses 16 through 18, rejoice, pray, give thanks, became a common triad in Christian devotion, and “Pray without ceasing” shaped the church's habits of prayer.",
+    sources: [
+      "Isaiah 59:17 (WEB)",
+      "Matthew 24:43 (WEB)",
+      "1 Thessalonians 5:1-28 (WEB)",
+      "BDAG, s.v. kleptēs, sbennymi",
+    ],
+  },
+
+  "Genesis 1": {
+    setting:
+      "The opening chapter of the Bible, set before any nation or covenant exists. It presents God as the only actor, speaking a world into order over six days, and it ends with humanity made in God's image and given dominion over the world. Its ancient readers knew rival creation stories.",
+    genre:
+      "Hebrew narrative shaped by liturgy. The days repeat in a fixed pattern, and the repetition carries the argument: God speaks, it happens, it is good. The chapter is concerned with who made the world and what it is for.",
+    terms: [
+      {
+        term: "formless and empty",
+        original: "tohu vabohu",
+        gloss: "wild and waste",
+        note: "A pair of words for what is unformed and uninhabited, and the six days answer each: light and order, then creatures to fill.",
+      },
+      {
+        term: "expanse",
+        original: "raqia",
+        gloss: "beaten-out space",
+        note: "The word suggests something hammered flat, a vault, and it is the word the chapter uses for the sky between the waters.",
+      },
+      {
+        term: "image",
+        original: "tselem",
+        gloss: "representative figure",
+        note: "In the ancient world a king's image stood for his rule; here every human being bears it, which is the chapter's most radical line.",
+      },
+      {
+        term: "subdue",
+        original: "kavash",
+        gloss: "bring under control",
+        note: "The verb is strong and was used of conquest; the command to fill and rule is given to image-bearers who answer to the God whose world it is.",
+      },
+    ],
+    reception:
+      "The chapter has been read as a hymn of creation, as the ground of human dignity, and as a text that some readers set in conflict with scientific accounts, a conflict others have tried to resolve. Verse 27, “male and female he created them”, has been central to the church's teaching on the image of God.",
+    sources: [
+      "Genesis 1:1-31 (WEB)",
+      "Psalms 104 (WEB)",
+      "BDB, s.v. tselem, raqia",
+    ],
+  },
+
+  "Genesis 3": {
+    setting:
+      "The garden, after the creation and before the story moves outward. A serpent talks with the woman, the man eats, and the chapter records the questions, the curses, and the exile. It is the Bible's account of how the good world became the world we know.",
+    genre:
+      "Narrative with dialogue at its centre. The temptation is told as a conversation, and the judgments come as speeches. The chapter explains the origin of shame, pain, and death without turning them into an allegory.",
+    terms: [
+      {
+        term: "subtle",
+        original: "arum",
+        gloss: "shrewd",
+        note: "The same word is used of the wise and the prudent elsewhere, so the serpent's quality is not evil in itself but cleverness turned to a lie.",
+      },
+      {
+        term: "knowing good and evil",
+        original: "yada tov vara",
+        gloss: "knowing good and evil",
+        note: "The phrase can mean moral discernment or the claim to decide it, and the story turns on which the humans wanted.",
+      },
+      {
+        term: "offspring",
+        original: "zera",
+        gloss: "seed",
+        note: "The same word carries the promise to Abraham and the line to Christ, and verse 15 is the first place the Bible sets the two lines at enmity.",
+      },
+      {
+        term: "cherubim",
+        original: "keruvim",
+        gloss: "throne guardians",
+        note: "Not chubby angels but the winged figures that guard holy things; they mark the garden as a sanctuary now closed.",
+      },
+    ],
+    reception:
+      "Verse 15 has been read since the earliest Christian writers as the first promise of a redeemer, and the church called it the protoevangelium. Jewish readings have emphasized human responsibility and the exile, and “you are dust, and to dust you shall return” has been used both to blame and to explain the human condition.",
+    sources: [
+      "Genesis 3:1-24 (WEB)",
+      "Romans 5:12-21 (WEB)",
+      "Revelation 12:9 (WEB)",
+      "BDB, s.v. arum, keruv",
+    ],
+  },
+
+  "John 5": {
+    setting:
+      "A feast in Jerusalem, at the pool called Bethesda, where a lame man has waited thirty-eight years. The healing happens on the Sabbath, and the chapter moves from the miracle to the argument it provokes, and then to a long speech about the Son's authority.",
+    genre:
+      "Narrative then discourse. The sign takes nine verses, the controversy nine, and the rest is a speech with its own structure: the Son does what the Father does, the Father testifies, the Scriptures testify. Read the speech as the explanation of the sign.",
+    terms: [
+      {
+        term: "made well",
+        original: "hygiēs",
+        gloss: "sound, whole",
+        note: "The word is about health rather than salvation, and John uses it again in verse 14 when Jesus warns the man about something worse.",
+      },
+      {
+        term: "equal with God",
+        original: "ison tō theō",
+        gloss: "equal to God",
+        note: "The charge is the narrator's summary, not Jesus' words, and the speech that follows answers it rather than denying it.",
+      },
+      {
+        term: "life in himself",
+        original: "zōēn en heautō",
+        gloss: "life in himself",
+        note: "The Father has life as his own possession and gives the Son the same, which is a claim about nature, not only about delegation.",
+      },
+      {
+        term: "testify",
+        original: "martyrousai",
+        gloss: "bear witness",
+        note: "The chapter is built like a trial: John, the works, the Father, and the Scriptures each testify, and the verdict is that the witnesses are ignored.",
+      },
+    ],
+    reception:
+      "Verse 18 became a central text in the church's argument that Jesus claimed equality with God, and verses 26 and 27 were quoted in the debates about the two natures. Verse 39 has been read both as an invitation to “search the Scriptures” and as a warning that searching them can miss the one they speak of.",
+    sources: [
+      "John 5:1-47 (WEB)",
+      "Deuteronomy 19:15 (WEB)",
+      "BDAG, s.v. isos, martyreō",
+    ],
+  },
+
+  "Romans 6": {
+    setting:
+      "Paul has just argued that grace abounded where sin increased, and the question this chapter answers is the obvious one: why not sin more? He answers with baptism, union with Christ, and a change of ownership, and the chapter ends with the wage and the gift.",
+    genre:
+      "Epistle and an argument by questions. Paul raises the objection, rejects it, explains the baptismal picture, then applies it. The imperatives in verses 12 and 13 rest on what verses 1 through 11 already say is true.",
+    terms: [
+      {
+        term: "baptized into",
+        original: "ebaptisthēmen eis",
+        gloss: "immersed into",
+        note: "The phrase is about entry into a person, not only a rite, and the argument depends on the union it names being real.",
+      },
+      {
+        term: "old man",
+        original: "palaios anthrōpos",
+        gloss: "the former self",
+        note: "The same corporate image Paul uses elsewhere: the old self was crucified with Christ, and the tense says it is done.",
+      },
+      {
+        term: "instruments",
+        original: "hopla",
+        gloss: "weapons, tools",
+        note: "The word is for equipment a soldier or worker puts to use, so the body is not neutral: it is always serving someone.",
+      },
+      {
+        term: "wages",
+        original: "opsōnia",
+        gloss: "a soldier's pay",
+        note: "The word is specifically a soldier's ration money, which makes the contrast with the free gift sharper, not softer.",
+      },
+    ],
+    reception:
+      "The chapter shaped the church's teaching on baptism as burial and resurrection with Christ, and “the wages of sin is death” became one of the most memorized lines in the Bible. Verse 14, not under law but under grace, was central to the Reformation's account of the Christian life, and it has been argued over ever since.",
+    sources: [
+      "Romans 5:20-21 (WEB)",
+      "Romans 6:1-23 (WEB)",
+      "BDAG, s.v. hoplon, opsōnia",
+    ],
+  },
+
+  "2 Corinthians 1": {
+    setting:
+      "Paul opens his most personal letter after a painful visit and a sharp exchange with the Corinthian church. He begins with comfort in affliction, then defends his change of travel plans, and the chapter is as much about his relationship with them as about doctrine.",
+    genre:
+      "Epistle with a thanksgiving that dominates the opening. Verses 3 through 7 are a meditation on comfort, then the letter turns to Paul's recent affliction and to his travel plans. The tone is defensive and affectionate at once.",
+    terms: [
+      {
+        term: "comfort",
+        original: "paraklēsis",
+        gloss: "strengthening alongside",
+        note: "The same root as the Counselor in John: comfort here is not sympathy but the strengthening that lets someone keep going.",
+      },
+      {
+        term: "affliction",
+        original: "thlipsis",
+        gloss: "pressure, tribulation",
+        note: "The word pictures being squeezed, and Paul uses it for the pressure he and the church share rather than for a private feeling.",
+      },
+      {
+        term: "sentence of death",
+        original: "apokrima tou thanatou",
+        gloss: "a verdict of death",
+        note: "A legal word: Paul had reached a verdict about himself, and verse 9 says the purpose was to stop trusting himself.",
+      },
+      {
+        term: "down payment",
+        original: "arrabōn",
+        gloss: "pledge",
+        note: "The same commercial word as in chapter 5: the Spirit is God's guarantee that the rest is coming.",
+      },
+    ],
+    reception:
+      "Verses 3 through 5 became the church's text for consolation, read at funerals and in suffering, and “the Father of mercies” entered the liturgy. The change of plans in verses 15 through 20 was read by some Corinthians as fickleness, and Paul's answer, that all God's promises are Yes in Christ, became a Trinitarian text.",
+    sources: [
+      "2 Corinthians 1:1-24 (WEB)",
+      "Psalms 34:19 (WEB)",
+      "BDAG, s.v. paraklēsis, arrabōn",
+    ],
+  },
+
+  "James 1": {
+    setting:
+      "James writes to scattered Jewish believers, in the style of wisdom teaching rather than a Pauline argument. The chapter moves through trials, wisdom, wealth, temptation, and speech, and it ends with a definition of religion that is almost a checklist.",
+    genre:
+      "Epistle that reads like wisdom literature. Short sayings are linked by catchwords rather than by a single argument, and the chapter returns to the same concerns: endurance, speech, and doing what the word says.",
+    terms: [
+      {
+        term: "temptations",
+        original: "peirasmoi",
+        gloss: "tests, trials",
+        note: "The same word covers outward trials and inward temptation, and the chapter distinguishes them: God tests, but no one is tempted by God.",
+      },
+      {
+        term: "double-minded",
+        original: "dipsychos",
+        gloss: "two-souled",
+        note: "A word James may have coined: the person pulled in two directions, whose prayer is uncertain because the heart is.",
+      },
+      {
+        term: "implanted word",
+        original: "emphytos logos",
+        gloss: "the word planted in you",
+        note: "The image is agricultural: the word is already sown, and the command is to receive it rather than merely hear it.",
+      },
+      {
+        term: "religion",
+        original: "thrēskeia",
+        gloss: "worship, observance",
+        note: "The word means the practice of worship, and James measures it by care for the vulnerable and by keeping oneself unstained.",
+      },
+    ],
+    reception:
+      "“be doers of the word” became the church's shorthand for practical discipleship, and verse 27 shaped how churches have defined pure religion ever since. Luther famously questioned the letter's place in the canon because of its teaching on works, a debate later readers have largely reframed.",
+    sources: [
+      "James 1:1-27 (WEB)",
+      "Deuteronomy 8:2 (WEB)",
+      "BDAG, s.v. peirasmos, dipsychos",
+    ],
+  },
+
+  "Luke 22": {
+    setting:
+      "The final night of Jesus' ministry, from the Passover meal to his arrest and the council's hearing. Luke gives the upper room, the dispute about greatness, the prayer on the mount, the betrayal, and Peter's denial, and he tells it as the hour of darkness.",
+    genre:
+      "Narrative with a long meal scene at the centre. Luke arranges the evening as a series of contrasts: a table and a betrayal, a servant and a dispute about greatness, a prayer and a sleep. The chapter is the hinge into the passion.",
+    terms: [
+      {
+        term: "new covenant",
+        original: "kainē diathēkē",
+        gloss: "covenant",
+        note: "The phrase comes from Jeremiah, and Luke places it on the cup rather than the bread, tying the covenant to blood poured out.",
+      },
+      {
+        term: "in memory of me",
+        original: "eis tēn emēn anamnēsin",
+        gloss: "for my remembrance",
+        note: "A memorial command: the meal is a remembering, and readers differ over how the Lord is present in it.",
+      },
+      {
+        term: "sift",
+        original: "siniasai",
+        gloss: "shake in a sieve",
+        note: "The image is of wheat shaken so the chaff separates; the request is for all of them, and the prayer is that Peter's faith not fail.",
+      },
+      {
+        term: "agony",
+        original: "agōnia",
+        gloss: "contest, struggle",
+        note: "The word is athletic before it is emotional: the prayer is a struggle, and Luke alone records the sweat like drops of blood.",
+      },
+    ],
+    reception:
+      "Verses 19 and 20 gave the church its words for the Supper, and the command to do this in memory became the earliest liturgical formula. “not my will, but yours, be done” is the church's model prayer in Gethsemane, and verse 32 became a text for restoration after failure.",
+    sources: [
+      "Jeremiah 31:31-34 (WEB)",
+      "Luke 22:1-71 (WEB)",
+      "BDAG, s.v. diathēkē, agōnia",
+    ],
+  },
+
+  "Ephesians 6": {
+    setting:
+      "The close of the letter, turning from the household code to the struggle it assumes. Paul is in chains, and the chapter ends with a request for boldness, which makes the armor image less about personal strength than about standing in a fight that is not against people.",
+    genre:
+      "Epistle, and a closing exhortation. Verses 1 through 9 finish the household instructions, verses 10 through 20 give the armor, and verses 21 through 24 close the letter. The armour passage is a series of commands.",
+    terms: [
+      {
+        term: "armor",
+        original: "panoplia",
+        gloss: "full equipment",
+        note: "The word means the whole set, not a piece, and the command is to put on all of it because the fight is not partial.",
+      },
+      {
+        term: "wrestling",
+        original: "palē",
+        gloss: "hand-to-hand struggle",
+        note: "A specific athletic word, closer to wrestling than to war, which fits the enemies named: not flesh and blood.",
+      },
+      {
+        term: "fiery darts",
+        original: "belē pepyrōmena",
+        gloss: "burning arrows",
+        note: "Arrowheads wrapped with burning material, meant to set a shield alight; faith is what smothers them.",
+      },
+      {
+        term: "ambassador",
+        original: "presbeuō",
+        gloss: "act as envoy",
+        note: "An envoy speaks for the one who sent him, and Paul adds that his embassy is conducted in chains.",
+      },
+    ],
+    reception:
+      "“the whole armor of God” became the church's standard text on spiritual warfare and has been allegorized piece by piece since the early centuries. The household code in verses 1 through 9 has been read both as reforming ancient hierarchy and as upholding the order of the ancient household, and in later centuries as a text to be argued over.",
+    sources: [
+      "Isaiah 59:17 (WEB)",
+      "Ephesians 6:1-24 (WEB)",
+      "BDAG, s.v. panoplia, presbeuō",
+    ],
+  },
+
+  "Matthew 28": {
+    setting:
+      "The first day of the week, at the tomb, then in Galilee. Matthew's resurrection account moves from the women at the empty tomb to the guards' bribe and then to the mountain where the eleven meet Jesus, and it closes with the Great Commission.",
+    genre:
+      "Narrative with a commission at the end. The tomb scene and the guards' report give way to the mountain appearance, and the final speech is the Gospel's conclusion: authority grounds the going, baptizing, and teaching, and presence closes the book.",
+    terms: [
+      {
+        term: "risen",
+        original: "ēgerthē",
+        gloss: "raised",
+        note: "The passive says the Father raised him; the same verb is used of the dead generally, which is why the claim was so offensive.",
+      },
+      {
+        term: "make disciples",
+        original: "mathēteusate",
+        gloss: "enrol as learners",
+        note: "The verb is about making students, not merely converts, and the three participles that follow, going, baptizing, teaching, describe how.",
+      },
+      {
+        term: "authority",
+        original: "exousia",
+        gloss: "right, warrant",
+        note: "Not raw power but the right to command, and it is the ground of the commission rather than its reward.",
+      },
+      {
+        term: "doubted",
+        original: "edistasan",
+        gloss: "hesitated",
+        note: "The word is not unbelief but wavering, and Matthew records it in the same sentence as worship, without resolving the mixture.",
+      },
+    ],
+    reception:
+      "Verses 18 through 20 became the church's missionary charter and are read at every baptism, where “baptizing them in the name of the Father and of the Son and of the Holy Spirit” is the church's oldest formula. The guards' bribe is Matthew's answer to the charge that the body was stolen.",
+    sources: [
+      "Daniel 7:13-14 (WEB)",
+      "Matthew 28:1-20 (WEB)",
+      "BDAG, s.v. mathēteuō, exousia",
+    ],
+  },
+
+  "1 Thessalonians 4": {
+    setting:
+      "Paul answers questions the new church had sent him, about sexual conduct, about work, and about believers who had died before Christ returned. The last question takes six verses and produces the passage the church reads at funerals.",
+    genre:
+      "Epistle with three answers. The last two begin with a concerning formula, and the final one moves from instruction to a word of the Lord to a comfort, which is the shape of the chapter.",
+    terms: [
+      {
+        term: "sanctification",
+        original: "hagiasmos",
+        gloss: "being set apart",
+        note: "The word is about belonging to God before it is about behaviour, and Paul makes it the will of God rather than one item among many.",
+      },
+      {
+        term: "vessel",
+        original: "skeuos",
+        gloss: "container",
+        note: "The word can mean the body or the spouse, and readers have taken both; either way the point is self-control and honour.",
+      },
+      {
+        term: "fallen asleep",
+        original: "koimōmenōn",
+        gloss: "those sleeping",
+        note: "The early church's word for death, chosen because it implies waking; Paul uses it only of believers.",
+      },
+      {
+        term: "caught up",
+        original: "harpagēsometha",
+        gloss: "seized away",
+        note: "The Latin for this verb gave us rapture; the verse describes a meeting in the air, and the point is being with the Lord forever.",
+      },
+    ],
+    reception:
+      "Verses 13 through 18 are read at Christian funerals and gave the church its language for the hope of the dead in Christ. Verse 17 became the central text for teaching about the rapture, and its promise, “we will be with the Lord forever”, is what the passage is for.",
+    sources: [
+      "1 Thessalonians 4:1-18 (WEB)",
+      "1 Corinthians 15:51-58 (WEB)",
+      "BDAG, s.v. hagiasmos, harpazō",
+    ],
+  },
+
+  "Romans 3": {
+    setting:
+      "Paul has indicted both Gentile and Jew and now answers objections. The chapter quotes a chain of psalms and prophets to show that no one is righteous, then turns at verse 21 to the righteousness God gives, which is the letter's central announcement.",
+    genre:
+      "Epistle and a courtroom argument. Verses 1 through 20 close the case against humanity, verses 21 through 31 announce the verdict and its basis. The quotations are stacked deliberately, an Old Testament catena.",
+    terms: [
+      {
+        term: "righteousness of God",
+        original: "dikaiosynē theou",
+        gloss: "God's own justice, and the justice he gives",
+        note: "The phrase carries both senses, which is why the Reformation debate over it was so sharp.",
+      },
+      {
+        term: "atoning sacrifice",
+        original: "hilastērion",
+        gloss: "means of appeasing",
+        note: "The usual term for turning wrath aside; many also hear the mercy seat of the ark behind it, which is why the reception names both.",
+      },
+      {
+        term: "justified",
+        original: "dikaioumenoi",
+        gloss: "declared righteous",
+        note: "A legal verdict, not a moral improvement, and Paul adds freely to make clear it is not earned.",
+      },
+      {
+        term: "boasting",
+        original: "kauchēsis",
+        gloss: "grounds for pride",
+        note: "The argument ends by shutting the door on pride: if righteousness is received, no one has a claim.",
+      },
+    ],
+    reception:
+      "Verses 21 through 26 are the heart of the letter and became the centre of the Reformation's teaching on justification. “all have sinned, and fall short of the glory of God” is among the most quoted lines in the Bible, and verse 25's atonement language has been read as sacrifice, as ransom, and as the mercy seat.",
+    sources: [
+      "Psalms 14, 53 (WEB)",
+      "Romans 3:1-31 (WEB)",
+      "Leviticus 16 (WEB)",
+      "BDAG, s.v. hilastērion, dikaioō",
     ],
   },
 

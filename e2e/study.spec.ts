@@ -61,12 +61,12 @@ test("chapter notes arrive with the text and stay collapsed", async ({ page }) =
 });
 
 test("the notes marker shows only where notes exist", async ({ page }) => {
-  await page.goto("/questions/what-is-the-trinity");
-  await expect(page.getByRole("button", { name: /Hebrews 1/ }).first().getByText("Notes", { exact: true })).toBeVisible();
+  await page.goto("/questions/is-the-holy-spirit-god");
+  await expect(page.getByRole("button", { name: /Matthew 28/ }).first().getByText("Notes", { exact: true })).toBeVisible();
 
-  const matthew = page.getByRole("button", { name: /Matthew 28/ }).first();
-  await expect(matthew).toBeVisible();
-  await expect(matthew.getByText("Notes", { exact: true })).toHaveCount(0);
+  const acts = page.getByRole("button", { name: /Acts 5/ }).first();
+  await expect(acts).toBeVisible();
+  await expect(acts.getByText("Notes", { exact: true })).toHaveCount(0);
 });
 
 test("the study itself is server-rendered without JavaScript", async ({ browser }) => {

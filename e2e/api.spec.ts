@@ -21,7 +21,7 @@ test("chapter API carries reading notes when they exist", async ({ request }) =>
   const acts = await (await request.get("/api/chapter?book=Acts&chapter=2")).json();
   expect(acts.background.setting).toContain("Pentecost");
 
-  const genesis = await (await request.get("/api/chapter?book=Genesis&chapter=1")).json();
+  const genesis = await (await request.get("/api/chapter?book=Genesis&chapter=2")).json();
   expect(genesis.background).toBeNull();
 });
 

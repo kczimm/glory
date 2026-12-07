@@ -1,3 +1,6 @@
+> Cross-project context: read `~/context/me.md` and `~/context/projects/glory.md`
+> before work. Queue and gate rules: `~/context/README.md`.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know
