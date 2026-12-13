@@ -198,6 +198,29 @@ In Next 16, `params` and `searchParams` are **Promises**: `await params`.
   request" — it means exactly this. `npm run start:lan` (production) has no
   such guard.
 
+### Crawler policy (it is a cost control)
+
+Every reader and graph page is an ISR page, and an ISR read from the durable
+cache is billed per 8 KB — a 33 KB verse hub is ~4 read units, a 57 KB chapter
+~7, a 280 KB study page ~35. The free tier is 1M read units a month and a
+single walk of the ~5.6k-page corpus is ~25k units, so crawlers are the bill.
+Measured on 2026-12-13: 7.1k requests/day, 34% one Kingsoft Cloud scraper ASN,
+21% Meta's crawlers, ~1.3 full walks a day, 75% of the free tier consumed.
+
+Two places enforce this, and they must stay in sync:
+
+- `src/app/robots.ts` closes `/verses/`, `/bible/`, `/connections/` to `*`,
+  keeps link-preview fetchers (`facebookexternalhit`, `Twitterbot`, `Slackbot`,
+  …) allowed so `ShareButton` cards still render, and blocks Meta's AI crawler
+  outright. `tests/robots.test.ts` pins it.
+- The Vercel firewall on `glory` carries a live `deny` rule on ASN 137280
+  (`kingsoft-scraper`), the AI Bots ruleset `ai-crawlers` group set to `deny`,
+  and the per-IP `crawl-depth-limit` rate limit. Firewall state is **not** in
+  the repo: inspect it with `vercel firewall rules list --project glory`.
+
+Do not "fix" a 404 or a missing preview by re-allowing a whole family. Prefer
+narrowing at the ASN, JA4, or user-agent level.
+
 ## Data model (`src/data/types.ts`)
 
 - **Question** — the learner's step: `question`, `category`, `summary`,

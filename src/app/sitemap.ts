@@ -29,12 +29,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   /* The deep reader and graph pages are deliberately NOT listed.
-     /bible enumerates 1,189 chapters and /verses roughly 1,800 hubs; feeding
+     /bible enumerates 1,189 chapters and /verses roughly 3.4k hubs; feeding
      those lists to crawlers drove the crawl of the two heaviest route
      families on the site without bringing readers. Both indexes stay listed
      below, and every verse and chapter is still reachable by following links
-     from the studies, so the pages are discoverable without being advertised
-     as a corpus to enumerate. */
+     from the studies. `robots.ts` closes those families to crawlers outright;
+     an unlisted but crawlable page is still billed per read. */
 
   const trailRoutes: MetadataRoute.Sitemap = [...categories]
     .sort((a, b) => a.order - b.order)
