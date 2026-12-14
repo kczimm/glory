@@ -361,7 +361,7 @@ export const questions: Question[] = [
         heading: "He is fully human",
         body:
           "He was made in the likeness of men, born in the flesh, and in every respect tested as we are, yet without sin. He was hungry, weary, and wept. He is not a distant God; He is a brother who has walked our road.",
-        verses: ["Philippians 2:7-8", "Hebrews 4:15", "John 1:14"],
+        verses: ["Philippians 2:7-8", "Hebrews 4:15", "John 1:14", "Matthew 4:2", "John 4:6", "John 11:35"],
       },
       {
         heading: "He came to seek and save the lost",
@@ -424,8 +424,8 @@ export const questions: Question[] = [
       {
         heading: "He claimed the divine name: 'I AM'",
         body:
-          "'Before Abraham came into existence, I AM.' Not 'I was' but 'I AM,' the name God spoke from the burning bush in Exodus 3:14. The crowd understood perfectly; they picked up stones to kill Him for blasphemy. Jesus also said that unless you believe that He is, you will die in your sins.",
-        verses: ["John 8:58", "John 8:24"],
+          "'Before Abraham came into existence, I AM.' Not 'I was' but 'I AM,' the name God spoke from the burning bush in Exodus 3:14. The crowd took Him to be claiming deity, and they picked up stones. Jesus also said that unless you believe that He is, you will die in your sins.",
+        verses: ["John 8:58", "John 8:24", "John 8:59"],
       },
       {
         heading: "He does divine works",
@@ -683,7 +683,7 @@ export const questions: Question[] = [
         verses: ["1 Corinthians 15:20-22", "Romans 8:11", "1 Peter 1:3"],
       },
     ],
-    keyVerses: ["1 Corinthians 15:3-8", "1 Corinthians 15:20", "Luke 24:39", "Romans 8:11"],
+    keyVerses: ["1 Corinthians 15:3-8", "1 Corinthians 15:20", "Luke 24:39", "Romans 8:11", "1 Corinthians 15:17"],
     raises: ["how-can-i-be-saved", "where-is-jesus-now", "between-the-cross-and-the-resurrection", "why-did-the-disciples-not-recognize-him-after-he-rose", "what-was-it-like-to-see-the-risen-jesus", "why-does-only-paul-mention-the-five-hundred-witnesses"],
     followsFrom: ["why-did-jesus-have-to-die"],
     related: ["is-jesus-really-god"],
@@ -1066,7 +1066,7 @@ export const questions: Question[] = [
         heading: "No condemnation for those in Christ",
         body:
           "'There is therefore now no condemnation to those who are in Christ Jesus.' The Spirit, not the accuser, is the one who convicts, and He convicts to restore, not to destroy. God even works our failures for our good, making His grace sufficient in our weakness.",
-        verses: ["Romans 8:1", "Romans 8:26-27", "2 Corinthians 12:9"],
+        verses: ["Romans 8:1", "Romans 8:26-27", "2 Corinthians 12:9", "John 16:8", "Revelation 12:10"],
       },
     ],
     keyVerses: ["1 John 2:1-2", "1 John 1:9", "Hebrews 4:15-16", "Romans 8:1"],
@@ -1132,13 +1132,13 @@ export const questions: Question[] = [
         heading: "Concerning judgment: because the ruler of this world is judged",
         body:
           "Satan, the accuser, has been judged at the cross. The Spirit assures us that evil will not have the last word: that the powers behind the world's rebellion are already defeated. Judgment, promised and certain, is part of the good news that calls us to safety in Christ.",
-        verses: ["John 16:11", "John 12:31", "Colossians 2:15"],
+        verses: ["John 16:11", "John 12:31", "Colossians 2:15", "Revelation 12:10"],
       },
       {
         heading: "Conviction leads to life, not despair",
         body:
           "When the crowd was 'cut to the heart' under the Spirit's conviction, Peter did not leave them in guilt; he called them to repent and be baptized, and to receive the gift of the Spirit. God's kindness leads to repentance. The Spirit who convicts is the same Spirit who gives the new birth.",
-        verses: ["Acts 2:37-38", "Romans 2:4"],
+        verses: ["Acts 2:37-38", "Romans 2:4", "John 3:5-8"],
       },
     ],
     keyVerses: ["John 16:8-11", "Acts 2:37-38", "John 3:19-20"],
@@ -1206,7 +1206,7 @@ export const questions: Question[] = [
         heading: "Love is greater than all gifts",
         body:
           "Paul can imagine tongues, prophecy, and mountain-moving faith, and call them nothing without love. Gifts are for this age; love never fails. The most impressive gift exercised without love does not resemble Christ at all. So we pursue gifts, but we pursue love most of all.",
-        verses: ["1 Corinthians 13:1-3", "1 Corinthians 13:13"],
+        verses: ["1 Corinthians 13:1-3", "1 Corinthians 13:8-10", "1 Corinthians 13:13"],
       },
       {
         heading: "The fruit is the goal of the gifts",
@@ -1264,7 +1264,7 @@ export const questions: Question[] = [
         heading: "It comes from Daniel's vision of the One who rules",
         body:
           "Daniel saw 'one like a son of man' come with the clouds of heaven and receive dominion, glory, and a kingdom that will never be destroyed, words the Bible uses for God's own rule. Jesus took this title as His own, especially when speaking of His glory and return.",
-        verses: ["Daniel 7:13-14", "Matthew 26:64", "Revelation 1:13"],
+        verses: ["Daniel 7:13-14", "Matthew 26:64", "Revelation 1:13", "Daniel 4:34", "Daniel 6:26"],
       },
       {
         heading: "It is a claim to divine authority and to be the Messiah",
@@ -1288,7 +1288,7 @@ export const questions: Question[] = [
         heading: "Why both titles matter",
         body:
           "As the Son of God He is fully God; as the Son of Man He is fully man, able to stand in our place, represent us, suffer for us, and one day judge us. He is the bridge our humanity needed: the divine Son who became man so that man could be reconciled to God.",
-        verses: ["Hebrews 2:17-18", "1 Timothy 2:5", "Romans 5:19"],
+        verses: ["Hebrews 2:17-18", "1 Timothy 2:5", "Romans 5:19", "John 5:27", "Colossians 2:9"],
       },
     ],
     keyVerses: ["Daniel 7:13-14", "Mark 2:10", "Mark 10:45", "Hebrews 2:17"],
@@ -1346,7 +1346,7 @@ export const questions: Question[] = [
         heading: "He reigns as Lord now",
         body:
           "'He must reign until he has put all his enemies under his feet,' Peter preaching: 'God exalted him with his right hand… God has made him both Lord and Christ.' Raised 'far above all rule and authority,' He is head over all things, for the benefit of His church.",
-        verses: ["1 Corinthians 15:25", "Acts 2:33", "Ephesians 1:20-23"],
+        verses: ["1 Corinthians 15:25", "Acts 2:33", "Ephesians 1:20-23", "Acts 2:36"],
       },
       {
         heading: "He intercedes for His people",
@@ -1367,7 +1367,7 @@ export const questions: Question[] = [
         verses: ["Acts 1:11", "1 Thessalonians 4:16-17", "Revelation 22:20"],
       },
     ],
-    keyVerses: ["Acts 1:9-11", "Hebrews 7:25", "John 14:2-3", "Romans 8:34"],
+    keyVerses: ["Acts 1:9-11", "Hebrews 7:25", "John 14:2-3", "Romans 8:34", "Acts 10:36"],
     raises: ["will-jesus-return-literally", "what-is-the-church", "the-churchs-mission-in-the-world"],
     followsFrom: ["did-jesus-rise-from-the-dead"],
     related: ["what-happens-when-i-sin", "how-can-i-be-saved"],
@@ -1753,7 +1753,7 @@ export const questions: Question[] = [
         verses: ["Romans 1:16", "John 3:17", "1 Timothy 2:4"],
       },
     ],
-    keyVerses: ["1 Corinthians 15:3-4", "John 3:16", "Romans 3:24", "Romans 6:23"],
+    keyVerses: ["1 Corinthians 15:3-4", "John 3:16", "Romans 3:24", "Romans 6:23", "Romans 4:25"],
     raises: ["what-is-grace", "what-is-justification", "what-is-faith", "what-is-repentance", "how-can-i-be-saved", "what-is-the-kingdom-of-god", "what-are-the-parables-of-the-kingdom-about", "does-it-matter-which-jesus-i-believe-in", "how-wrong-can-i-be-and-still-be-saved"],
     followsFrom: [],
     related: ["who-is-jesus", "how-can-i-be-saved", "faith-or-works"],
@@ -1823,7 +1823,7 @@ export const questions: Question[] = [
         verses: ["Romans 5:20-21", "Romans 6:1-2", "Titus 2:12"],
       },
     ],
-    keyVerses: ["Ephesians 2:8-9", "Romans 3:24", "2 Corinthians 12:9", "Titus 2:11"],
+    keyVerses: ["Ephesians 2:8-9", "Romans 3:24", "2 Corinthians 12:9", "Titus 2:11", "Ephesians 1:5"],
     raises: ["what-is-justification", "does-grace-mean-live-how-i-want", "what-is-the-difference-between-grace-and-mercy", "how-does-god-change-me", "is-it-too-late-to-come-to-jesus"],
     followsFrom: ["what-is-the-gospel"],
     related: ["what-is-the-gospel", "how-can-i-be-saved"],
@@ -2255,7 +2255,7 @@ export const questions: Question[] = [
         heading: "God's moral will is already revealed: in the Word",
         body:
           "Your word is 'a lamp to my feet and a light for my path.' The Scriptures 'are able to make you wise for salvation' and make us 'thoroughly equipped for every good work.' What God has already said is the sure foundation for knowing what He wants; 'the secret things belong to Yahweh our God, but the things that are revealed belong to us.'",
-        verses: ["Psalm 119:105", "2 Timothy 3:16-17", "Deuteronomy 29:29"],
+        verses: ["Psalm 119:105", "2 Timothy 3:16-17", "Deuteronomy 29:29", "2 Timothy 3:15"],
       },
       {
         heading: "His will for your character is clear",
@@ -2314,7 +2314,7 @@ export const questions: Question[] = [
       {
         heading: "The Spirit helps us pray",
         body: "We often do not know how to pray as we should, but the Spirit Himself intercedes for us with groanings too deep for words. And Jesus invites us to ask the Father in His name, promising that He will give what we ask.",
-        verses: ["Romans 8:26-27", "John 14:13-14"],
+        verses: ["Romans 8:26-27", "John 14:13-14", "John 16:23"],
       },
       {
         heading: "Pray with thanksgiving, and peace guards your heart",
@@ -2364,7 +2364,7 @@ export const questions: Question[] = [
       {
         heading: "Forgiveness received and given",
         body: "Forgive us our debts, as we also forgive our debtors. Jesus underlines it: if you forgive others, your heavenly Father will also forgive you. The measure of our own forgiveness is the mercy we extend.",
-        verses: ["Matthew 6:12", "Matthew 6:14-15", "Ephesians 4:32"],
+        verses: ["Matthew 6:12", "Matthew 6:14-15", "Ephesians 4:32", "Matthew 18:32-35"],
       },
       {
         heading: "Deliverance and praise",
@@ -2873,7 +2873,7 @@ export const questions: Question[] = [
       {
         heading: "Every eye will see Him",
         body: "'Behold, he is coming with the clouds, and every eye will see him, including those who pierced him.' And 'they will see the Son of Man coming on the clouds of the sky with power and great glory.' His return is public, not private.",
-        verses: ["Revelation 1:7", "Matthew 24:30", "Titus 2:13"],
+        verses: ["Revelation 1:7", "Matthew 24:30", "Titus 2:13", "Matthew 25:31-32"],
       },
       {
         heading: "So we wait, watch, and work",
@@ -2947,7 +2947,7 @@ export const questions: Question[] = [
       {
         heading: "God's plan is renewal, not abandonment",
         body: "I saw a new heaven and a new earth, for the first heaven and the first earth had passed away. We look for new heavens and a new earth, in which righteousness dwells. God does not scrap His creation; He restores it.",
-        verses: ["Revelation 21:1-2", "2 Peter 3:13", "Isaiah 65:17"],
+        verses: ["Revelation 21:1-2", "2 Peter 3:13", "Isaiah 65:17", "Revelation 21:5"],
       },
       {
         heading: "God Himself will dwell with His people",
@@ -3002,7 +3002,7 @@ export const questions: Question[] = [
       {
         heading: "The image is marred by sin, not erased",
         body: "'All have sinned, and fall short of the glory of God,' and the fall distorted but did not destroy the image. 'God made man upright; but they search for many schemes.' Even fallen humanity still bears the imprint and the dignity.",
-        verses: ["Romans 3:23", "Genesis 3:6-7", "Ecclesiastes 7:29"],
+        verses: ["Romans 3:23", "Genesis 3:6-7", "Ecclesiastes 7:29", "Genesis 9:6"],
       },
       {
         heading: "Christ is the perfect image, and in Him we are restored",
@@ -3126,7 +3126,7 @@ export const questions: Question[] = [
       {
         heading: "His work: deceive, tempt, accuse",
         body: "In the garden he questioned God's word and lied about the consequence. He is the accuser of our brothers, who accuses them before our God day and night. The thief comes only to steal, kill, and destroy. His strategy is doubt, temptation, and accusation.",
-        verses: ["Genesis 3:1", "Genesis 3:4-5", "Revelation 12:10", "John 10:10"],
+        verses: ["Genesis 3:1", "Genesis 3:4-5", "Revelation 12:10", "John 10:10", "Revelation 12:9"],
       },
       {
         heading: "He is powerful but limited",
@@ -3173,7 +3173,7 @@ export const questions: Question[] = [
       {
         heading: "They minister to God's people",
         body: "Gabriel flew swiftly and touched Daniel and gave him insight and understanding. An angel was sent to Mary with the announcement of the Christ. To Elisha: do not fear, for those who are with us are more than those who are with them.",
-        verses: ["Hebrews 1:14", "Daniel 9:21-22", "2 Kings 6:16-17"],
+        verses: ["Hebrews 1:14", "Daniel 9:21-22", "2 Kings 6:16-17", "Luke 1:26-28"],
       },
       {
         heading: "They are not to be worshipped",
@@ -3364,7 +3364,7 @@ export const questions: Question[] = [
         heading: "He empowers God's servants for God's work",
         body:
           "The Spirit came on judges like Othniel and Gideon to deliver Israel. He came mightily on Saul and on David at their anointing. He filled Bezalel with wisdom and skill for the tabernacle, and He filled prophets like Micah with power to declare the word of God. The work of God has always been the work of the Spirit.",
-        verses: ["Judges 3:10", "Judges 6:34", "1 Samuel 10:6", "1 Samuel 16:13", "Exodus 31:3", "Micah 3:8", "2 Peter 1:21"],
+        verses: ["Judges 3:10", "Judges 6:34", "1 Samuel 10:6", "1 Samuel 16:13", "Exodus 31:3", "Micah 3:8", "2 Peter 1:21", "1 Samuel 10:10"],
       },
       {
         heading: "He could be grieved, and even depart",
@@ -3376,13 +3376,13 @@ export const questions: Question[] = [
         heading: "The prophets looked forward to a far greater gift",
         body:
           "Moses could only wish for a day when all God's people would have the Spirit. Joel saw it coming: a pouring out on all flesh, on sons and daughters and servants alike. Ezekiel promised a new heart and God's own Spirit put within His people, causing them to walk in His statutes, and breath filling dry bones with life. The Old Testament ends leaning forward, waiting.",
-        verses: ["Numbers 11:29", "Joel 2:28-29", "Ezekiel 36:26-27", "Ezekiel 37:14"],
+        verses: ["Numbers 11:29", "Joel 2:28-29", "Ezekiel 36:26-27", "Ezekiel 37:14", "Ezekiel 37:9-10"],
       },
       {
         heading: "With them then, in them now",
         body:
           "Jesus Himself marked the change: He told the disciples the Spirit 'lives with you, and will be in you,' and John explains that the Spirit was not yet given because Jesus was not yet glorified. The Old Testament knew the Spirit with God's people, upon leaders and prophets; Pentecost began the age when the Spirit would be poured out on all flesh and dwell within every believer.",
-        verses: ["John 14:17", "John 7:39", "Acts 2:16-18"],
+        verses: ["John 14:17", "John 7:39", "Acts 2:16-18", "Acts 2:39"],
       },
     ],
     keyVerses: ["Genesis 1:2", "Psalm 51:11", "Joel 2:28", "Ezekiel 36:26-27", "2 Peter 1:21"],
@@ -3530,7 +3530,7 @@ export const questions: Question[] = [
         heading: "The Spirit never leads against His own Word",
         body:
           "The Spirit who inspired Scripture does not contradict Scripture. John's test for any spirit is about Christ: every spirit that confesses Jesus Christ come in the flesh is of God. Paul urges us to test everything against the Word, and the Bereans were praised for examining the Scriptures to check what they were taught. A leading that fights the Bible is not the Spirit's leading.",
-        verses: ["2 Timothy 3:16", "1 John 4:1-2", "Acts 17:11", "Psalm 119:105"],
+        verses: ["2 Timothy 3:16", "1 John 4:1-2", "Acts 17:11", "Psalm 119:105", "1 Thessalonians 5:21"],
       },
       {
         heading: "He works through wisdom, prayer, and the Body",
@@ -3616,7 +3616,7 @@ export const questions: Question[] = [
         heading: "Jesus claimed to be the one God, not another god",
         body:
           "'Before Abraham came into existence, I AM,' He said, taking the name from the burning bush. 'I and the Father are one.' The crowd heard exactly what He meant: 'You, being a man, make yourself God.' Jesus did not announce a new deity; He revealed that the one God had come in the flesh.",
-        verses: ["John 8:58", "John 10:30", "John 10:33", "John 10:38"],
+        verses: ["John 8:58", "John 10:30", "John 10:33", "John 10:38", "Exodus 3:14"],
       },
       {
         heading: "A second god would be idolatry, and Scripture allows none",
@@ -4028,7 +4028,7 @@ export const questions: Question[] = [
         heading: "A new direction, not instant perfection",
         body:
           "Paul does not promise that a believer wakes up flawless. He says that in Christ you are a new creation: the old things have passed away, and in Christ they have truly become new, and are being renewed day by day. He who began a good work in you will carry it on, and even Paul himself said, 'Not that I have already obtained, or am already made perfect; but I press on.'",
-        verses: ["2 Corinthians 5:17", "Colossians 3:9-10", "Philippians 1:6", "Philippians 3:12"],
+        verses: ["2 Corinthians 5:17", "Colossians 3:9-10", "Philippians 1:6", "Philippians 3:12", "2 Corinthians 4:16"],
       },
       {
         heading: "The daily secret is abiding",
@@ -4193,8 +4193,8 @@ export const questions: Question[] = [
       {
         heading: "God has done this before",
         body:
-          "Joseph's brothers sold him into slavery, lied about it, and left him for dead; years later Joseph looked them in the eye and said, 'You meant evil against me, but God meant it for good.' It is one of the most hopeful sentences in the Bible, and it is not a theory: it is what had actually happened in a real family, over decades.",
-        verses: ["Genesis 50:20", "Genesis 37:26-28", "Genesis 39:21-23"],
+          "Joseph's brothers sold him into slavery and lied to their father about it; years later Joseph looked them in the eye and said, 'You meant evil against me, but God meant it for good.' It is one of the most hopeful sentences in the Bible, and it is not a theory: it is what had actually happened in a real family, over decades.",
+        verses: ["Genesis 50:20", "Genesis 37:26-28", "Genesis 39:21-23", "Genesis 37:31-33"],
       },
       {
         heading: "The promise is wide, and the good is specific",
@@ -4206,7 +4206,7 @@ export const questions: Question[] = [
         heading: "Our failures do not have the last word",
         body:
           "Peter swore he would never deny Jesus, and then did it three times, in the very courtyard Jesus had warned him about. But Jesus had prayed for him: 'that your faith wouldn't fail. You, when once you have turned again, establish your brothers.' The failure was real, and so was the grace. There is no condemnation for those in Christ, and confession brings cleansing.",
-        verses: ["Luke 22:31-32", "Romans 8:1", "1 John 1:9"],
+        verses: ["Luke 22:31-32", "Romans 8:1", "1 John 1:9", "Luke 22:33", "Luke 22:54-62"],
       },
       {
         heading: "Even our humbling is made to serve us",
@@ -4301,7 +4301,7 @@ export const questions: Question[] = [
         heading: "The way out is the Word, faith, and the escape He provides",
         body:
           "Jesus answered every temptation with 'It is written,' not by matching the devil's cleverness but by resting on the word. James urges: resist the devil, and he will flee. And Paul gives the anchor promise: God is faithful, He will not allow you to be tempted beyond what you can bear, and He will provide the way of escape. Watch and pray, and take up the shield of faith.",
-        verses: ["Matthew 4:4", "James 4:7", "1 Corinthians 10:13", "Mark 14:38", "Ephesians 6:16", "1 Peter 5:9"],
+        verses: ["Matthew 4:4", "James 4:7", "1 Corinthians 10:13", "Mark 14:38", "Ephesians 6:16", "1 Peter 5:9", "Matthew 4:7", "Matthew 4:10"],
       },
     ],
     keyVerses: ["James 1:13-15", "1 Corinthians 10:13", "Hebrews 4:15", "Matthew 4:4", "James 4:7"],
@@ -4559,7 +4559,7 @@ export const questions: Question[] = [
         verses: ["Romans 5:1", "Romans 3:27", "Romans 8:1", "Romans 4:7-8"],
       },
     ],
-    keyVerses: ["2 Corinthians 5:21", "Romans 4:3", "Philippians 3:9", "Isaiah 53:6", "Romans 5:1"],
+    keyVerses: ["2 Corinthians 5:21", "Romans 4:3", "Philippians 3:9", "Isaiah 53:6", "Romans 5:1", "Romans 5:19"],
     raises: ["what-price-can-buy-forgiveness"],
     followsFrom: ["what-is-justification", "faith-or-works", "what-is-grace"],
     related: ["what-is-justification", "faith-or-works", "how-can-i-be-saved", "what-is-grace"],
@@ -5956,7 +5956,7 @@ export const questions: Question[] = [
         heading: "God made the animals and called them good",
         body:
           "God called the living creatures into being out of the ground and the sea, blessed them, and when He finished, 'God saw everything that he had made, and behold, it was very good.' Animals are not an accident or an afterthought; they are God's deliberate, good creation, made before sin entered the world.",
-        verses: ["Genesis 1:24", "Genesis 1:25", "Genesis 1:31"],
+        verses: ["Genesis 1:22", "Genesis 1:24", "Genesis 1:25", "Genesis 1:31"],
       },
       {
         heading: "God cares for animals and keeps covenant with them",
@@ -6472,7 +6472,7 @@ export const questions: Question[] = [
         heading: "God sends them to guard His people",
         body:
           "Again and again in Scripture, angels are sent for protection. Daniel could say, 'My God has sent his angel, and has shut the lions' mouths.' An angel woke Peter and led him out of prison, his chains falling off. Paul was told in a storm by an angel of the God he served that he and all who sailed with him would be safe. This is the consistent pattern: God's care, carried by His holy angels.",
-        verses: ["Daniel 6:22", "Acts 12:7", "Acts 27:23-24", "Psalm 91:11-12"],
+        verses: ["Daniel 6:22", "Acts 12:7-10", "Acts 27:23-24", "Psalm 91:11-12"],
       },
       {
         heading: "Jesus speaks of angels watching over the little ones",
@@ -6561,7 +6561,7 @@ export const questions: Question[] = [
         heading: "Prayer is how the armor is worn",
         body:
           "Paul lists the whole armor of God, and then names what moves it all: praying at all times in the Spirit with all prayer and requests, watchful and persevering. Faith holds the shield, the word is the sword, and prayer is the breath of the battle. Lay the armor on and pray it on: the two belong together.",
-        verses: ["Ephesians 6:11", "Ephesians 6:16", "Ephesians 6:18", "2 Corinthians 10:4"],
+        verses: ["Ephesians 6:11", "Ephesians 6:16", "Ephesians 6:18", "2 Corinthians 10:4", "Ephesians 6:17"],
       },
       {
         heading: "The enemy is already defeated",
@@ -6736,13 +6736,13 @@ export const questions: Question[] = [
         heading: "You find it by serving",
         body:
           "Gift discovery is not primarily a revelation; it is discovery in action. In the parable, the master gave each servant something and then expected faithfulness with it; the faithful servant, not the idle one, heard 'well done, good and faithful servant.' Serve where the need is, use what is in your hand, try what Scripture names, and let the Body of Christ confirm what it sees in you. Gifts become known as they are used.",
-        verses: ["Matthew 25:21", "Romans 12:6", "1 Peter 4:10"],
+        verses: ["Matthew 25:21", "Romans 12:6", "1 Peter 4:10", "Matthew 25:26"],
       },
       {
         heading: "Love and character are the foundation",
         body:
           "Above all things, Peter says, be earnest in your love, for love covers a multitude of sins. The fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control, and Paul's whole chapter on gifts ends by turning from the list to the way that excels them: love. A gift without love is nothing. Pursue Christlikeness, and your gift will find its proper place in a life that loves.",
-        verses: ["1 Peter 4:8", "Galatians 5:22-23", "1 Corinthians 13:13", "1 Corinthians 14:1"],
+        verses: ["1 Peter 4:8", "Galatians 5:22-23", "1 Corinthians 13:2", "1 Corinthians 13:13", "1 Corinthians 14:1"],
       },
     ],
     keyVerses: ["1 Peter 4:10", "Romans 12:6-8", "1 Corinthians 12:7", "1 Corinthians 12:11", "1 Corinthians 14:12"],
@@ -6810,7 +6810,7 @@ export const questions: Question[] = [
         heading: "Jesus told His followers to expect the same",
         body:
           "There was no ambiguity in the warning. 'If the world hates you, you know that it has hated me before it hated you,' Jesus said, and 'if they persecuted me, they will also persecute you.' He prayed that His disciples would be kept from the evil one, and He said plainly that the world hates them because they are not of the world, even as He is not of the world. Following Christ means facing some measure of the world's disapproval.",
-        verses: ["John 15:18", "John 15:20", "John 17:14"],
+        verses: ["John 15:18", "John 15:20", "John 17:14", "John 17:15"],
       },
       {
         heading: "Because His people belong to another world",
@@ -7065,7 +7065,7 @@ export const questions: Question[] = [
         heading: "He came to take our place",
         body:
           "Paul puts it in a sentence: 'what the law couldn't do, in that it was weak through the flesh, God did, sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh.' The Son who had known no sin came into the world, as Hebrews says, to do the Father's will and to offer Himself. A true substitute must share our nature, and He did.",
-        verses: ["Romans 8:3", "2 Corinthians 5:21", "Hebrews 10:5", "Hebrews 10:7"],
+        verses: ["Romans 8:3", "2 Corinthians 5:21", "Hebrews 10:5", "Hebrews 10:7", "Hebrews 10:10"],
       },
       {
         heading: "He had to be truly man, and truly God",
@@ -7315,7 +7315,7 @@ export const questions: Question[] = [
         heading: "The Son of David comes with mercy and healing",
         body:
           "The Gospels show people crying to this King in their need: the blind beggar by the road cried, 'Jesus, you son of David, have mercy on me,' and Jesus gave him back his sight. The Messiah-King does not come to rule from a distance; He comes near to the broken, showing mercy and healing, and His kingdom is made of such rescue.",
-        verses: ["Luke 18:38", "Luke 18:40", "Matthew 9:27"],
+        verses: ["Luke 18:38", "Luke 18:40", "Matthew 9:27", "Luke 18:42"],
       },
       {
         heading: "Yet David's son is also David's Lord",
@@ -7555,7 +7555,7 @@ export const questions: Question[] = [
         heading: "Scripture's worst stories end in grace",
         body:
           "The Bible is honest about the depth of human failure: David, after adultery and murder, begs, 'Have mercy on me, God... Wash me thoroughly from my iniquity.' Peter, who denied the Lord three times, was forgiven and sent to strengthen his brothers. And Paul, who had persecuted the church, calls himself the chief of sinners. If grace can reach them, it can reach anyone, because it is made for sinners.",
-        verses: ["Psalm 51:1", "Psalm 51:2", "1 Timothy 1:15"],
+        verses: ["Psalm 51:1", "Psalm 51:2", "1 Timothy 1:15", "Luke 22:32", "John 21:15-17"],
       },
       {
         heading: "Grace is greater than our sin",
@@ -7579,7 +7579,7 @@ export const questions: Question[] = [
         heading: "Grace that covers also transforms",
         body:
           "Mercy is never a license to keep sinning. The same grace that forgives is the grace that changes: the chief of sinners became the apostle who preached Christ with his life, and David's prayer for a clean heart was a prayer for a renewed life. When we are forgiven much, we love much, and we confess our sins because we belong to the light, not because we fear losing the forgiveness. Grace covers the repentant, and it sets them walking toward Jesus.",
-        verses: ["1 Timothy 1:15", "1 Timothy 1:16", "1 John 1:7", "Romans 8:1"],
+        verses: ["1 Timothy 1:15", "1 Timothy 1:16", "1 John 1:7", "Romans 8:1", "Luke 7:47", "Psalm 51:10"],
       },
     ],
     keyVerses: ["1 Timothy 1:15", "Romans 5:20", "Hebrews 7:25", "1 John 1:9", "Psalm 103:12"],
@@ -7641,7 +7641,7 @@ export const questions: Question[] = [
         heading: "Jesus repeatedly silenced talk about who He was",
         body:
           "The pattern is unmistakable. Jesus did not allow the demons to speak 'because they knew him.' When the unclean spirits cried that He was the Son of God, 'he sternly warned them that they should not make him known.' He told the healed leper, 'See you say nothing to anybody.' And after Peter confessed Him as the Christ, Jesus 'commanded them that they should tell no one about him.'",
-        verses: ["Mark 1:34", "Mark 3:12", "Mark 1:44", "Mark 8:30"],
+        verses: ["Mark 1:34", "Mark 3:12", "Mark 3:11", "Mark 1:44", "Mark 8:30", "Mark 8:29"],
       },
       {
         heading: "Even the demons were silenced",
@@ -8785,7 +8785,7 @@ export const questions: Question[] = [
         heading: "It belongs with prayer and seeking the Lord",
         body:
           "In Scripture, fasting is rarely alone; it is joined to prayer, humility, and seeking. The church in Antioch 'served the Lord and fasted' when the Spirit spoke, and 'had fasted and prayed' when they sent out Barnabas and Saul. Elders were appointed after they 'had prayed with fasting.' Moses and Elijah fasted on the mountain as they drew near to God. Fasting empties us of distraction that we might be full of God, and so it pairs naturally with prayer.",
-        verses: ["Acts 13:2", "Acts 13:3", "Acts 14:23", "Matthew 4:2"],
+        verses: ["Acts 13:2", "Acts 13:3", "Acts 14:23", "Matthew 4:2", "Exodus 34:28", "1 Kings 19:8"],
       },
       {
         heading: "It is a sign of our dependence and hunger for God",
@@ -9292,7 +9292,7 @@ export const questions: Question[] = [
         heading: "It is full of types and patterns that point to Him",
         body:
           "The Old Testament is thick with anticipations of Christ. Paul could read the wilderness and say, 'the rock was Christ,' and speak of the exodus as a warning pointing to ourselves. John saw in the Passover lamb the one who takes away the sin of the world. Hebrews says the law had 'a shadow of the good to come,' and Colossians calls the festivals and holy days a shadow, 'but the body is Christ's.' The sacrifices of the tabernacle, the lamb, the rock, the bread: each is a finger pointing to Christ.",
-        verses: ["1 Corinthians 10:4", "John 1:29", "Hebrews 10:1", "Colossians 2:17", "1 Corinthians 10:1"],
+        verses: ["1 Corinthians 10:4", "John 1:29", "Hebrews 10:1", "Colossians 2:17", "1 Corinthians 10:1", "1 Corinthians 5:7"],
       },
       {
         heading: "It holds a lineage of expectation: King and Suffering Servant",
@@ -9439,7 +9439,7 @@ export const questions: Question[] = [
         heading: "He is fully man",
         body:
           "'The Word became flesh, and lived among us,' and the child grew, increasing in wisdom and stature and in favor with God and men. Hebrews says He shared in flesh and blood and was made like His brothers, so that He could become a merciful and faithful high priest. He was hungry after fasting, wept at a grave, and was 'in all points tempted like we are, yet without sin.' He is not a ghost in human clothing; He is a man.",
-        verses: ["John 1:14", "Luke 2:52", "Hebrews 2:14", "Hebrews 2:17", "Hebrews 4:15"],
+        verses: ["John 1:14", "Luke 2:52", "Hebrews 2:14", "Hebrews 2:17", "Hebrews 4:15", "Matthew 4:2", "John 11:35"],
       },
       {
         heading: "He emptied Himself without ceasing to be God",
@@ -9913,7 +9913,7 @@ export const questions: Question[] = [
         heading: "Is it for today? The text's priorities endure",
         body:
           "Paul says love never fails and that tongues 'will cease' when that which is complete has come. Whether that fullness has arrived now or awaits Christ's return is debated among faithful believers who read the same chapters. What is not debated is the text's priority: the gift must be tested, love must govern, and everything must build the church. So the practical answer is the biblical one: pursue love, desire the greater gifts, and let the Spirit's own order rule the church.",
-        verses: ["1 Corinthians 13:8-10", "1 Corinthians 12:11", "1 Corinthians 13:1", "Hebrews 2:4"],
+        verses: ["1 Corinthians 13:8-10", "1 Corinthians 12:11", "1 Corinthians 13:1", "Hebrews 2:4", "1 Thessalonians 5:20-21", "1 John 4:1"],
       },
     ],
     keyVerses: ["Acts 2:4-8", "1 Corinthians 14:2-4", "1 Corinthians 13:8-9", "1 Corinthians 12:11", "1 Corinthians 14:26"],
@@ -9990,7 +9990,7 @@ export const questions: Question[] = [
         verses: ["John 3:3", "John 3:5", "Matthew 18:3", "Matthew 5:3", "Luke 18:16-17"],
       },
     ],
-    keyVerses: ["Matthew 4:17", "Luke 17:20-21", "Matthew 13:31-33", "Matthew 18:3", "John 3:3"],
+    keyVerses: ["Matthew 4:17", "Luke 17:20-21", "Matthew 13:31-33", "Matthew 18:3", "John 3:3", "Matthew 25:31-34"],
     raises: ["what-is-the-kingdom-of-god", "will-jesus-return-literally", "what-is-the-final-judgment-and-who-will-be-there", "what-are-the-parables-of-the-kingdom-about"],
     followsFrom: ["who-is-jesus", "what-is-the-kingdom-of-god"],
     related: ["what-is-the-kingdom-of-god", "who-is-jesus", "what-does-it-mean-that-jesus-is-the-son-of-david", "is-the-son-of-man-title-judgment-or-mercy"],
@@ -10038,7 +10038,7 @@ export const questions: Question[] = [
         heading: "The old covenant: law on stone, broken by the people",
         body:
           "Moses read the book of the covenant and sprinkled the people with blood, saying, 'Look, this is the blood of the covenant, which Yahweh has made with you,' and the people answered, 'All that Yahweh has spoken will we do, and be obedient.' But Jeremiah records God's verdict over that history: 'my covenant they broke.' Paul calls that ministry one 'written engraved on stones,' the letter that kills because flesh cannot keep it. The old covenant showed what God requires; it did not give the power to do it.",
-        verses: ["Exodus 24:7-8", "Jeremiah 31:32", "2 Corinthians 3:6-7", "2 Corinthians 3:3"],
+        verses: ["Exodus 24:7-8", "Jeremiah 31:32", "2 Corinthians 3:6-7", "2 Corinthians 3:3", "Romans 8:3"],
       },
       {
         heading: "The promise: the law written on hearts",
@@ -10056,7 +10056,7 @@ export const questions: Question[] = [
         heading: "Sealed by blood: His blood, at the cross",
         body:
           "At the Supper Jesus took the cup and said, 'This cup is the new covenant in my blood, which is poured out for you,' and Paul repeats the words by the Lord's own authority. Hebrews explains the necessity: 'a death has occurred for the redemption of the transgressions that were under the first covenant,' for the law warns that 'apart from shedding of blood there is no remission.' The old covenant was sealed with the blood of animals; the new is sealed with the blood of the Son, and so its forgiveness is final: 'there is no more offering for sin.'",
-        verses: ["Luke 22:20", "1 Corinthians 11:25", "Hebrews 9:15", "Hebrews 9:22", "Hebrews 10:17-18"],
+        verses: ["Luke 22:20", "1 Corinthians 11:23", "1 Corinthians 11:25", "Hebrews 9:15", "Hebrews 9:22", "Hebrews 10:17-18"],
       },
       {
         heading: "What it gives us: a changed heart, boldness, and assurance",
@@ -10821,7 +10821,7 @@ export const questions: Question[] = [
         heading: "He appeared to chosen witnesses, and the testimony endures",
         body:
           "Paul hands down the earliest summary: 'that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve,' then to over five hundred at once, then to James, and 'last of all... he appeared to me also.' To the men who saw Him, He 'showed himself alive after he suffered, by many proofs... over a period of forty days.' These witnesses became the church's foundation, and their testimony is why we too can say, 'The Lord is risen indeed.'",
-        verses: ["1 Corinthians 15:4-8", "Acts 1:3", "John 20:30-31", "1 John 1:1-3", "Luke 24:34"],
+        verses: ["1 Corinthians 15:3-8", "Acts 1:3", "John 20:30-31", "1 John 1:1-3", "Luke 24:34", "Ephesians 2:20"],
       },
     ],
     keyVerses: ["Luke 24:39", "John 20:27-28", "1 Corinthians 15:5-6", "Luke 24:16", "John 20:29"],
@@ -10891,7 +10891,7 @@ export const questions: Question[] = [
         heading: "The appearances were for the foundation of the church",
         body:
           "The risen Christ's appearances served the founding of the church: they equipped apostles who, with the prophets, form the foundation on which the church is built, with Christ as the chief cornerstone. The season of seeing was forty days and then it closed, because the age of the Spirit's witness had begun; Paul, the last of the apostles, was 'last of all' to see Him, 'as to the child born at the wrong time.' The foundation was laid once, and the witnesses were commissioned, and then the sending continued through them.",
-        verses: ["Acts 1:3", "Ephesians 2:20", "1 Corinthians 15:8", "Matthew 28:19-20"],
+        verses: ["Acts 1:3", "Ephesians 2:20", "1 Corinthians 15:8", "Matthew 28:19-20", "Acts 1:8"],
       },
       {
         heading: "We now have their testimony and the Spirit",
@@ -11351,7 +11351,7 @@ export const questions: Question[] = [
         heading: "First commandment means first love",
         body:
           "The confession of one God immediately becomes a command: 'You shall love Yahweh your God with all your heart, with all your soul, and with all your might.' Jesus folds the whole law of love for God and neighbor out of the oneness of God. To believe in one God is not merely to win an argument; it is to give one undivided heart. When rivals are gone, the whole person can turn to the only God, and that is the shape of true worship and the beginning of rest.",
-        verses: ["Deuteronomy 6:5", "Mark 12:29-30", "Exodus 20:3", "Ephesians 4:4-6"],
+        verses: ["Deuteronomy 6:5", "Mark 12:29-30", "Exodus 20:3", "Ephesians 4:4-6", "Mark 12:31"],
       },
     ],
     keyVerses: ["Deuteronomy 6:4", "Mark 12:29", "1 Corinthians 8:6", "Isaiah 44:6", "Matthew 28:19"],
@@ -11586,7 +11586,7 @@ export const questions: Question[] = [
         heading: "The crowns belong to grace and are cast before the throne",
         body:
           "The Bible speaks of crowns: 'the crown of righteousness' for those who love His appearing, 'the crown of glory' for faithful shepherds, 'the crown of life' for those who endure. Yet in Revelation the elders who hold crowns 'fall down before him who sits on the throne... and throw their crowns before the throne, saying, Worthy are you, our Lord and God.' Even our rewards are a gift of grace, and in glory they redound to the worthiness of the Lamb, who won them for us.",
-        verses: ["2 Timothy 4:8", "1 Peter 5:4", "James 1:12", "Revelation 4:10-11"],
+        verses: ["2 Timothy 4:8", "1 Peter 5:4", "James 1:12", "Revelation 4:10-11", "Revelation 5:9-10"],
       },
       {
         heading: "So we serve with zeal, since our labor is not in vain",
@@ -11949,7 +11949,7 @@ export const questions: Question[] = [
       {
         heading: "Scripture maps the fight into three fronts",
         body: "The Bible names three sources of our struggles: the world, the flesh, and the devil. John writes that all that is in the world with its desires is passing away, James says each person is drawn away by his own desires, and Peter says the devil prowls like a roaring lion. Most of our daily battles are world-shaped or flesh-shaped. To call every temptation demonic is to misdiagnose it, and a misdiagnosed battle is fought with the wrong remedy.",
-        verses: ["1 John 2:16", "James 1:13-15", "1 Peter 5:8", "Ephesians 2:1-3"],
+        verses: ["1 John 2:16-17", "James 1:13-15", "1 Peter 5:8", "Ephesians 2:1-3"],
       },
       {
         heading: "The enemy's fingerprints are specific",
@@ -12094,7 +12094,7 @@ export const questions: Question[] = [
       {
         heading: "In glory, angels are overwhelming",
         body: "When angels appear in their heavenly glory, the usual human response is terror: the shepherds were terrified when the glory of the Lord shone around them, and the guards at the tomb shook with fear. The prophets describe cherubim and seraphim with wings covering face and feet, wheels full of eyes, and voices that shake the thresholds. That is the heavenly reality veiled from everyday sight, and it is not meant to be stared at casually.",
-        verses: ["Luke 2:9", "Isaiah 6:2", "Ezekiel 1:5-14", "Revelation 4:8", "Matthew 28:2-4"],
+        verses: ["Luke 2:9", "Isaiah 6:2-4", "Ezekiel 1:5-18", "Revelation 4:8", "Matthew 28:2-4"],
       },
       {
         heading: "In service, angels look like ordinary people",
@@ -12173,7 +12173,7 @@ export const questions: Question[] = [
       {
         heading: "It is bodily and whole, not disembodied",
         body: "The final hope is not escape from creation but its renewal: a new heaven and a new earth where righteousness dwells, and our lowly bodies are transformed to be like His glorious one. Paul says this perishable body must put on the imperishable, and creation itself waits for its liberation. Heaven begins at death as being with Christ, and it is completed at the resurrection in a whole new creation.",
-        verses: ["2 Peter 3:13", "Philippians 3:20-21", "1 Corinthians 15:53", "Romans 8:21-23", "Revelation 21:1"],
+        verses: ["2 Peter 3:13", "Philippians 3:20-21", "1 Corinthians 15:53", "Romans 8:21-23", "Revelation 21:1", "2 Corinthians 5:8"],
       },
       {
         heading: "It is rest, feasting, and restoration",
@@ -12765,7 +12765,7 @@ export const questions: Question[] = [
         heading: "The historic readings of the presence",
         body:
           "The church has described Christ's presence in four main ways. The Catholic view holds that the bread and wine become His body and blood (transubstantiation). Luther held Christ is truly present 'in, with, and under' the elements (consubstantiation). The Reformed view holds a spiritual presence received by faith, not in the physical elements. And the memorialist view sees the Supper chiefly as a remembrance of a Christ who is present in His church by His Spirit. And the text the views divide over most sharply is not in the upper room at all: in the synagogue at Capernaum, long before the Supper, Jesus said, 'unless you eat the flesh of the Son of Man and drink his blood, you don't have life in yourselves,' and 'my flesh is food indeed, and my blood is drink indeed.' Catholic and Lutheran readers hear the Supper in those words; the Reformed and memorialist readings take them as feeding on Christ by faith, which is how He explains the eating Himself: coming to Him is the eating, and believing in Him is the drinking. Each reading has honored the text and sought to guard the reality of Christ's presence and the once-for-allness of His sacrifice.",
-        verses: ["Luke 22:19-20", "Matthew 26:26-28", "1 Corinthians 11:24", "Luke 22:19", "John 6:53-58"],
+        verses: ["Luke 22:19-20", "Matthew 26:26-28", "1 Corinthians 11:24", "Luke 22:19", "John 6:53-58", "John 6:35"],
       },
       {
         heading: "What is beyond dispute: it is a communion with Christ",
@@ -13177,13 +13177,13 @@ export const questions: Question[] = [
         heading: "The heart: the center of the person",
         body:
           "In Scripture the heart is the inner wellspring of the person, where will, desire, and character meet. Proverbs says, 'Keep your heart with all diligence, for out of it is the wellspring of life,' and Jesus teaches that 'out of the heart come evil thoughts, murders, adulteries... false testimony.' Jeremiah warns that 'the heart is deceitful above all things,' and God's new-covenant promise is to write His law on the heart. The heart is who we truly are before God, and He looks on it.",
-        verses: ["Proverbs 4:23", "Matthew 15:18-19", "Jeremiah 17:9", "Matthew 15:19"],
+        verses: ["Proverbs 4:23", "Matthew 15:18-19", "Jeremiah 17:9", "Matthew 15:19", "Jeremiah 31:33"],
       },
       {
         heading: "The soul: the whole self, the living person",
         body:
           "The word for soul often means the whole person, one's very life. At creation 'man became a living soul,' and Jesus asks, 'What will it profit a man, if he gains the whole world, and forfeits his life?' He says those who lose their soul for His sake will save it, and He lays down His life a ransom for many. When the soul is at stake, the whole person is at stake, and God's care reaches to the whole person He made.",
-        verses: ["Genesis 2:7", "Matthew 16:26", "1 Thessalonians 5:23", "Mark 8:36"],
+        verses: ["Genesis 2:7", "Matthew 16:26", "1 Thessalonians 5:23", "Mark 8:36", "Mark 10:45"],
       },
       {
         heading: "The mind: the understanding and the thought life",
@@ -14055,7 +14055,7 @@ export const questions: Question[] = [
         heading: "Perseverance is what real faith looks like",
         body:
           "John describes the difference between belonging and passing through: 'They went out from us, but they didn't belong to us; for if they had belonged to us, they would have continued with us.' Faith that is real continues; faith that evaporates shows itself to have been something else. The seed on the rock springs up and withers, while the good soil holds the word and 'produces fruit with patience.' So endurance does not earn assurance; it is assurance's shape, the visible life of the promise.",
-        verses: ["1 John 2:19", "Luke 8:15", "Hebrews 10:39"],
+        verses: ["1 John 2:19", "Luke 8:15", "Hebrews 10:39", "Luke 8:6", "Luke 8:13"],
       },
       {
         heading: "Our effort and His working are not rivals",
@@ -14118,7 +14118,7 @@ export const questions: Question[] = [
         heading: "Christ is a title, not a surname",
         body:
           "'Christ' (Greek christos) translates the Hebrew word for Messiah: 'anointed one.' In Israel, anointing with oil marked someone out for office: Saul and David were anointed king, Aaron and his sons were anointed priest, Elisha was anointed prophet. To call Jesus the Christ is to say He is the Anointed One, set apart and empowered by God's Spirit for His saving office.",
-        verses: ["1 Samuel 16:13", "Exodus 29:7", "1 Kings 19:16"],
+        verses: ["1 Samuel 16:13", "Exodus 29:7", "1 Kings 19:16", "1 Samuel 10:1", "Exodus 30:30"],
       },
       {
         heading: "The Old Testament promised one final Anointed King",
@@ -14136,7 +14136,7 @@ export const questions: Question[] = [
         heading: "Anointed as Prophet, Priest, and King",
         body:
           "The three anointed offices of the Old Testament converge on Jesus. As Prophet He reveals God perfectly, greater than Moses. As Priest He offered not an animal but Himself, entering not an earthly sanctuary but heaven itself. As King He reigns now at God's right hand, and 'of the increase of his government and of peace there shall be no end.' He is anointed not with oil but 'with the Holy Spirit and with power.'",
-        verses: ["Acts 3:22", "Hebrews 9:11-14", "Hebrews 7:25-26", "Isaiah 9:7", "Acts 10:38"],
+        verses: ["Acts 3:22", "Hebrews 9:11-14", "Hebrews 7:25-26", "Isaiah 9:7", "Acts 10:38", "Hebrews 1:1-2", "Hebrews 3:3", "Acts 2:34-35"],
       },
       {
         heading: "The resurrection is God's declaration",
@@ -14223,7 +14223,7 @@ export const questions: Question[] = [
         heading: "One Almighty, and His Son shares His nature",
         body:
           "The picture Scripture gives is not a committee of gods with one chairman. It is one Creator, without equal or competitor, who has revealed Himself as Father, Son, and Holy Spirit. That is why the New Testament can heap divine titles on Jesus without ever counting a second god: the Son creates all things and is worshipped by angels, because He is the one God's own Word made flesh.",
-        verses: ["Isaiah 46:9", "Hebrews 1:2", "John 1:1", "Colossians 2:9"],
+        verses: ["Isaiah 46:9", "Hebrews 1:2", "John 1:1", "Colossians 2:9", "Hebrews 1:6"],
       },
     ],
     keyVerses: ["Deuteronomy 4:35", "Isaiah 45:5", "Psalms 82:1", "1 Corinthians 8:4-6", "Isaiah 44:8"],
@@ -14286,7 +14286,7 @@ export const questions: Question[] = [
         heading: "Reading two: the powers behind the thrones",
         body:
           "Other passages suggest spiritual rulers stand behind human injustice, and some readers take Psalm 82's assembly to include them. Note that Deuteronomy 32:8 says God fixed the nations' boundaries 'according to the number of the children of Israel,' while some ancient manuscripts read 'according to the number of the sons of God.' Even if unseen powers are in view, nothing changes: they rebel, they fail the poor, and God sentences them to die. They are never objects of worship and never creators.",
-        verses: ["Deuteronomy 32:8", "Psalms 82:6-7", "Psalms 82:8"],
+        verses: ["Deuteronomy 32:8", "Psalms 82:6-7", "Psalms 82:8", "Psalms 82:2-4"],
       },
       {
         heading: "Jesus' argument: from lesser to greater",
@@ -14586,7 +14586,7 @@ export const questions: Question[] = [
         verses: ["1 Peter 2:5", "1 Peter 2:9", "Revelation 1:5-6"],
       },
     ],
-    keyVerses: ["1 Timothy 2:5", "Hebrews 10:19-20", "Hebrews 4:16", "1 Peter 2:9"],
+    keyVerses: ["1 Timothy 2:5", "Hebrews 10:19-20", "Hebrews 4:16", "1 Peter 2:9", "Hebrews 7:25"],
     raises: ["who-can-forgive-sins", "where-is-jesus-now"],
     followsFrom: ["why-did-jesus-have-to-die", "where-is-jesus-now"],
     related: ["why-did-jesus-have-to-die", "how-is-the-new-covenant-different-from-the-old-one"],
@@ -14921,7 +14921,7 @@ export const questions: Question[] = [
         heading: "Blessed because she believed",
         body:
           "Gabriel's greeting troubled her, not inflated her. Her greatness, by her cousin's own Spirit-filled explanation, is located in her faith: 'Blessed is she who believed, for there will be a fulfillment of the things which have been spoken to her from the Lord!' Mary's response to staggering news is the model believer's response: behold, the handmaid of the Lord; be it to me according to your word.",
-        verses: ["Luke 1:38", "Luke 1:45", "Luke 1:48"],
+        verses: ["Luke 1:38", "Luke 1:45", "Luke 1:48", "Luke 1:28-29", "Luke 1:41"],
       },
       {
         heading: "She rejoiced in God her Savior",
@@ -15009,7 +15009,7 @@ export const questions: Question[] = [
         heading: "Our intercessor already lives",
         body:
           "Christians are never told to recruit additional intercessors in heaven, because the decisive One is on duty: 'he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.' Paul asks, who intercedes for us? And answers: Christ Jesus, at the right hand of God. The Spirit helps us pray; the Son presents us; the Father receives us.",
-        verses: ["Hebrews 7:25", "Romans 8:34", "Romans 8:26-27"],
+        verses: ["Hebrews 7:25", "Romans 8:34", "Romans 8:26-27", "1 Timothy 2:5"],
       },
       {
         heading: "Even angels decline the honor",
@@ -15487,8 +15487,8 @@ export const questions: Question[] = [
       {
         heading: "Confession never wears out",
         body:
-          "God's forgiveness is not a limited-use coupon: 'If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.' Jesus told Peter to forgive seventy times seven precisely because the Father's own patience overflows. If your brother may return seven times in one day saying 'I repent,' how much more will your Father receive you?",
-        verses: ["1 John 1:9", "Matthew 18:21-22", "Luke 17:4"],
+          "God's forgiveness is not a limited-use coupon: 'If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.' Jesus told Peter to forgive seventy times seven because the Father has forgiven us the greater debt. If your brother may return seven times in one day saying 'I repent,' how much more will your Father receive you?",
+        verses: ["1 John 1:9", "Matthew 18:21-22", "Luke 17:4", "Matthew 18:32-35"],
       },
       {
         heading: "But repetition deserves examination, not excuses",
@@ -15776,7 +15776,7 @@ export const questions: Question[] = [
         heading: "The affirming buddy omits the Judge",
         body:
           "Another popular portrait approves everything and confronts nothing. Jesus was merciful: to the woman dragged before Him He said, “Neither do I condemn you. Go your way. From now on, sin no more.” But mercy came with a command, and He warned hearers that unless they believed who He is, they would die in their sins. The same Lord appeared to John in glory and said, “Don’t be afraid. I am the first and the last, and the Living one.” Scripture assigns Him the judgment seat: “he has given all judgment to the Son,” and before Him “all the nations will be gathered, and he will separate them one from another.” A Jesus with no judgment to give is not the Jesus who saves from it.",
-        verses: ["John 8:11", "Revelation 1:17-18", "John 5:22", "Matthew 25:31-32"],
+        verses: ["John 8:11", "Revelation 1:17-18", "John 5:22", "Matthew 25:31-32", "John 8:24"],
       },
       {
         heading: "The life-improvement portrait cannot explain the cross",
@@ -16030,7 +16030,7 @@ export const questions: Question[] = [
         heading: "The feeling is ancient, and Scripture does not scold you for it",
         body:
           "'How long, Yahweh? Will you forget me forever? How long will you hide your face from me?' That is not unbelief talking; that is an inspired psalmist. Even Jesus prayed Psalm 22's opening from the cross: 'My God, my God, why have you forsaken me?' The Bible gives you language for the ache instead of pretending that faithful people never feel abandoned.",
-        verses: ["Psalms 13:1", "Psalms 22:1"],
+        verses: ["Psalms 13:1", "Psalms 22:1", "Matthew 27:46"],
       },
       {
         heading: "Feeling far is not the same as being far",
@@ -16705,8 +16705,8 @@ export const questions: Question[] = [
       {
         heading: "The pattern repeats all through Scripture",
         body:
-          "The prophets appeal back to the Exodus when they describe forgiveness, as when Micah asks, 'Who is a God like you, who pardons iniquity?'; Isaiah recalls the God 'who makes a way in the sea'; the Psalms sing it; and Paul says our fathers 'were all baptized into Moses in the cloud and in the sea.' When Jesus set His face toward Jerusalem, Luke says that at the transfiguration Moses and Elijah spoke of His departure: literally, His exodus. The greater deliverance, accomplished at another Passover.",
-        verses: ["Micah 7:18", "Isaiah 43:16", "1 Corinthians 10:1-2", "Luke 9:31"],
+          "The prophets appeal back to the Exodus when they describe forgiveness, as when Micah asks, 'Who is a God like you, who pardons iniquity?' and says God 'will cast all their sins into the depths of the sea'; Isaiah recalls the God 'who makes a way in the sea'; the Psalms sing it; and Paul says our fathers 'were all baptized into Moses in the cloud and in the sea.' When Jesus set His face toward Jerusalem, Luke says that at the transfiguration Moses and Elijah spoke of His departure: literally, His exodus. The greater deliverance, accomplished at another Passover.",
+        verses: ["Micah 7:18-19", "Isaiah 43:16", "1 Corinthians 10:1-2", "Luke 9:31"],
       },
     ],
     keyVerses: ["Exodus 12:13", "Exodus 14:31", "Exodus 6:7", "1 Corinthians 5:7"],
@@ -17035,7 +17035,7 @@ export const questions: Question[] = [
         heading: "They would not listen, but hardened like their fathers",
         body:
           "Second Kings' verdict is patient and devastating: Yahweh testified against Israel and Judah 'by every prophet, and every seer,' but 'they would not listen, but hardened their neck.' Judgment fell 'until there was no remedy.' Persistent refusal of God's voice eventually meets a silence that lets consequences speak.",
-        verses: ["2 Kings 17:13-14", "2 Chronicles 36:16"],
+        verses: ["2 Kings 17:13-14", "2 Chronicles 36:16", "2 Kings 25:8-9"],
       },
       {
         heading: "Discipline was severe but not final",
@@ -17168,7 +17168,7 @@ export const questions: Question[] = [
         heading: "He is the Seed promised to Abraham",
         body:
           "Paul notices the singular: the promises spoke to Abraham's 'seed,' and Paul argues they point not to many but to One, 'to your seed,' who is Christ. Everyone united to Jesus inherits what was sworn to Abraham, and the blessing of Abraham comes to the nations in Him. The Abrahamic story reaches its destination at the manger and the cross.",
-        verses: ["Galatians 3:16", "Galatians 3:14", "Genesis 12:3"],
+        verses: ["Galatians 3:16", "Galatians 3:14", "Genesis 12:3", "Galatians 3:29"],
       },
       {
         heading: "He is the Lamb the Passover foreshadowed",
@@ -17180,19 +17180,19 @@ export const questions: Question[] = [
         heading: "He is the Son of David who reigns forever",
         body:
           "The angel's annunciation quotes the Davidic covenant almost verbatim: the throne of His father David, reigning over the house of Jacob, of whose kingdom there will be no end. What Psalm 89 mourned as a fallen crown, Matthew presents as restored in Jesus, son of David, son of Abraham.",
-        verses: ["Luke 1:32-33", "Matthew 1:1", "Isaiah 9:7"],
+        verses: ["Luke 1:32-33", "Matthew 1:1", "Isaiah 9:7", "2 Samuel 7:12-16", "Psalms 89:39-44"],
       },
       {
         heading: "He ended the longest exile",
         body:
-          "Zechariah blesses God because He 'has visited and worked redemption for his people'; Simeon waits for the consolation of Israel; Anna speaks of the child 'to all those who were looking for redemption in Jerusalem.' In Christ, God gathered His people, forgave their sins, and wrote His law on hearts: the return from exile completed at a deeper level.",
-        verses: ["Luke 1:68", "Luke 2:38", "Hebrews 8:10"],
+          "Zechariah blesses God because He 'has visited and worked redemption for his people'; Simeon waits for the consolation of Israel; Anna speaks of the child 'to all those who were looking for redemption in Jerusalem.' In Christ God worked redemption for His people, forgave their sins, and wrote His law on hearts: the return from exile completed at a deeper level.",
+        verses: ["Luke 1:68", "Luke 2:25", "Luke 2:38", "Hebrews 8:10", "Hebrews 8:12"],
       },
       {
         heading: "And He carries the story to its ending",
         body:
           "The fullness of time came once; the fullness of all things is coming next. The same Jesus will appear a second time, and the story closes with the serpent crushed, the curse undone, the nations healed, and God dwelling with His people forever. Reading the Bible as one story means reading your own life as a chapter inside it.",
-        verses: ["Hebrews 9:28", "Revelation 21:3-4", "Romans 16:20"],
+        verses: ["Hebrews 9:28", "Revelation 21:3-4", "Romans 16:20", "Revelation 22:2-3"],
       },
     ],
     keyVerses: ["Galatians 4:4-5", "John 1:29", "Luke 1:32-33", "Hebrews 9:28"],
@@ -17417,7 +17417,7 @@ export const questions: Question[] = [
         heading: "Pentecost began undoing Babel",
         body:
           "At Babel many languages meant confusion and scattering; at Pentecost the crowd was \"bewildered, because everyone heard them speaking in his own language.\" The sign announced the direction of history: not one empire forcing one tongue, but one Spirit gathering every tongue. What Babel divided, Pentecost starts to heal, and Revelation pictures its completion when a multitude from every nation sings one song.",
-        verses: ["Acts 2:6", "Acts 2:11", "Revelation 7:9"],
+        verses: ["Acts 2:6", "Acts 2:11", "Revelation 7:9-10"],
       },
     ],
     keyVerses: ["Genesis 11:4", "Genesis 11:7", "Genesis 11:9", "Acts 2:6", "Acts 17:26-27"],
@@ -18022,7 +18022,7 @@ export const questions: Question[] = [
         heading: "The betrayal was real, and Scripture does not soften it",
         body:
           "Judah's logic is chillingly practical: 'Come, and let's sell him to the Ishmaelites.' They pulled seventeen-year-old Joseph out of the pit and sold him for twenty pieces of silver, then dipped his robe in blood and told their father a lie. The Bible never pretends the brothers were secretly doing God's will; what they did was evil, and Genesis records it as evil.",
-        verses: ["Genesis 37:26-28", "Genesis 37:36"],
+        verses: ["Genesis 37:26-28", "Genesis 37:36", "Genesis 50:20"],
       },
       {
         heading: "The refrain: Yahweh was with Joseph",
@@ -18304,7 +18304,7 @@ export const questions: Question[] = [
         heading: "Sin costs a life",
         body:
           "Before anything else, the altar taught the price tag: 'the life of the flesh is in the blood', and God gave that life 'to make atonement for your souls', 'for it is the blood that makes atonement by reason of the life.' Every morning sacrifice said the same thing over breakfast fires across the camp. Forgiveness was never cheap; someone innocent always bled so the guilty could keep living.",
-        verses: ["Leviticus 17:11"],
+        verses: ["Leviticus 17:11", "Exodus 29:38-42"],
       },
       {
         heading: "Substitution: an innocent life for the guilty",
@@ -18372,7 +18372,7 @@ export const questions: Question[] = [
         heading: "A people far from home",
         body:
           "The story opens in Susa, the citadel of a pagan empire, decades after some Jews returned to Judah. Mordecai had been carried from Jerusalem with the exiles, and Esther is his orphaned cousin. God's people are scattered and not safe, and still under His care.",
-        verses: ["Esther 2:5-6"],
+        verses: ["Esther 2:5-7"],
       },
       {
         heading: "Relief and deliverance would come from another place",
@@ -18452,7 +18452,7 @@ export const questions: Question[] = [
         heading: "Positioned before the crisis",
         body:
           "Esther becomes queen in the seventh year of the king, years before Haman's plot. The crown is given long before it is needed, which is how providence usually works: God seats His person, then the moment arrives.",
-        verses: ["Esther 2:16-17"],
+        verses: ["Esther 2:16-17", "Esther 3:7"],
       },
     ],
     keyVerses: ["Esther 2:17", "Esther 2:7"],
@@ -18612,7 +18612,7 @@ export const questions: Question[] = [
         heading: "What shall be done for the man the king delights to honor?",
         body:
           "Just then Haman enters to ask for Mordecai's death. The king asks him how to honor a favored man, and Haman, sure it is himself, describes royal robes, a horse, and a herald crying through the city. He has written the script for his own rival's glory.",
-        verses: ["Esther 6:6-9"],
+        verses: ["Esther 6:4", "Esther 6:6-9"],
       },
       {
         heading: "Do this for Mordecai the Jew",
@@ -18662,7 +18662,7 @@ export const questions: Question[] = [
         heading: "Let my life be given me, and my people",
         body:
           "At the banquet the king offers Esther up to half his kingdom. She answers that if she has found favor, let her life be given her at her petition, and her people at her request, for they are sold to be destroyed, to be slain, and to perish. She names the enemy by naming the crime.",
-        verses: ["Esther 7:3-4"],
+        verses: ["Esther 7:2", "Esther 7:3-4"],
       },
       {
         heading: "Will he even assault the queen in front of me?",
@@ -18717,7 +18717,7 @@ export const questions: Question[] = [
         heading: "The day the enemies hoped to conquer them",
         body:
           "On the thirteenth of Adar, the day the enemies hoped to overcome the Jews, it turned the other way, and the Jews conquered those who hated them. The date Haman chose for their death became the day of their victory.",
-        verses: ["Esther 9:1"],
+        verses: ["Esther 9:1", "Esther 9:24"],
       },
       {
         heading: "No one could withstand them",
@@ -18729,7 +18729,7 @@ export const questions: Question[] = [
         heading: "From sorrow to gladness, and from mourning into a good day",
         body:
           "Mordecai writes to all the Jews to keep the fourteenth and fifteenth of Adar yearly, as the days in which they had rest from their enemies, and the month which was turned to them 'from sorrow to gladness, and from mourning into a good day.'",
-        verses: ["Esther 9:22"],
+        verses: ["Esther 9:21", "Esther 9:22"],
       },
       {
         heading: "Days of feasting, and gifts to the needy",
@@ -18784,8 +18784,8 @@ export const questions: Question[] = [
       {
         heading: "A bride whose favor shields her household",
         body:
-          "The king set the crown on Esther and made her queen, and her position becomes the protection of her people. So 'Christ also loved the assembly, and gave himself up for it,' that He might present it to Himself a pure bride. The queen's place foreshadows the Bridegroom's.",
-        verses: ["Esther 2:17", "Ephesians 5:25"],
+          "The king set the crown on Esther and made her queen, and her position becomes the protection of her people. So 'Christ also loved the assembly, and gave himself up for it,' that He might present the assembly to Himself 'holy and without defect.' The queen's place foreshadows the Bridegroom's.",
+        verses: ["Esther 2:17", "Ephesians 5:25-27"],
       },
       {
         heading: "The greater Deliverer",
@@ -18797,7 +18797,7 @@ export const questions: Question[] = [
         heading: "Her victory becomes a feast",
         body:
           "The days of deliverance become Purim, a feast of gladness and gifts. The final feast is 'the marriage supper of the Lamb,' to which every rescued people is invited. Esther's table is a shadow of the wedding banquet of the King.",
-        verses: ["Esther 9:22", "Revelation 19:9"],
+        verses: ["Esther 9:22", "Esther 9:26", "Revelation 19:9"],
       },
     ],
     keyVerses: ["Esther 4:16", "John 15:13", "Revelation 5:9"],
@@ -18854,8 +18854,8 @@ export const questions: Question[] = [
       {
         heading: "Haman's decree is a new Pharaoh's decree, and the grudge is older than Persia",
         body:
-          "Pharaoh's first strategy was a decree: “You shall cast every son who is born into the river.” Haman's is broader and colder: “Letters were sent by couriers into all the king’s provinces, to destroy, to kill, and to cause to perish, all Jews, both young and old, little children and women, in one day.” And this is not a random politician's spite. Haman is “the Agagite,” heir to Amalek, the nation that ambushed Israel on the way out of Egypt, against whom God swore, “Yahweh will have war with Amalek from generation to generation.” The enemy is the same enemy, with the same aim, wearing new clothes.",
-        verses: ["Exodus 1:22", "Esther 3:13", "Esther 3:8-9", "Esther 3:1", "Exodus 17:16", "Deuteronomy 25:17"],
+          "Pharaoh's first strategy was a decree: “You shall cast every son who is born into the river.” Haman's is broader and colder: “Letters were sent by couriers into all the king’s provinces, to destroy, to kill, and to cause to perish, all Jews, both young and old, little children and women, in one day.” And this is not a random politician's spite. Haman is “the Agagite,” a name that points back to Agag, king of Amalek, the nation that ambushed Israel on the way out of Egypt, against whom God swore, “Yahweh will have war with Amalek from generation to generation.” The enemy is the same enemy, with the same aim, wearing new clothes.",
+        verses: ["Exodus 1:22", "Esther 3:13", "Esther 3:8-9", "Esther 3:1", "Exodus 17:16", "Deuteronomy 25:17", "1 Samuel 15:8"],
       },
       {
         heading: "Esther is the mediator who steps into the gap",
@@ -19187,7 +19187,7 @@ export const questions: Question[] = [
         heading: "The man who wrote this had dropped everything before",
         body:
           "Peter is not lecturing from a pedestal. This is the disciple who boasted he would never fall and then denied Jesus three times in one night, who was asked three times by the risen Lord whether he loved him, and restored to service. When he tells suffering believers to hand their fears to God, it carries the accent of experience: the man knows both directions, the sinking and the catching.",
-        verses: ["Luke 22:54-62", "John 21:15-17"],
+        verses: ["Luke 22:54-62", "John 21:15-17", "Matthew 26:33"],
       },
       {
         heading: "Anxiety lives next door to the war",
@@ -19395,7 +19395,7 @@ export const questions: Question[] = [
         heading: "Restoration ends in purpose and companionship",
         body:
           "God does not pension Elijah off in the cave. He sends him back with three tasks, including anointing Elisha 'to be prophet in your place', which means sharing the burden, not carrying it alone to the end. Like a father, 'Yahweh has compassion on those who fear him. For he knows how we are made. He remembers that we are dust.' The way through a weight that will not lift usually includes being handed work again, and someone to carry it alongside.",
-        verses: ["1 Kings 19:15-17", "Psalms 103:13-14"],
+        verses: ["1 Kings 19:15-17", "Psalms 103:13-14", "1 Kings 19:21"],
       },
     ],
     keyVerses: ["1 Kings 19:7", "1 Kings 19:12", "Psalms 103:14"],
@@ -19504,7 +19504,7 @@ export const questions: Question[] = [
         heading: "Jesus wept at a tomb He was about to open",
         body:
           "Jesus knew He was going to raise Lazarus; He had said so before He arrived. Yet standing at the grave He 'groaned in the spirit, and was troubled', and then came the shortest verse: 'Jesus wept.' The bystanders drew the right conclusion from those tears: 'See how much affection he had for him!' Weeping at a funeral is not unbelief, even from someone holding resurrection power.",
-        verses: ["John 11:32-36"],
+        verses: ["John 11:4", "John 11:32-36"],
       },
       {
         heading: "God gave sorrow inspired words",
@@ -19516,7 +19516,7 @@ export const questions: Question[] = [
         heading: "Hope changes grief's destination, not its honesty",
         body:
           "Paul ends the passage with a command: 'Therefore comfort one another with these words.' The words are about the dead being with Christ and rising again. Notice the direction of travel: comfort comes from speaking resurrection truth to each other while the tears are still wet, not from pretending they are already dry.",
-        verses: ["1 Thessalonians 4:18"],
+        verses: ["1 Thessalonians 4:14", "1 Thessalonians 4:16", "1 Thessalonians 4:18"],
       },
     ],
     keyVerses: ["John 11:35", "1 Thessalonians 4:13", "Psalms 88:1"],
@@ -19575,7 +19575,7 @@ export const questions: Question[] = [
         heading: "Compassion came before the miracle",
         body:
           "At Nain, Jesus meets a widow burying her only son. Luke records what moved Him first: 'he had compassion on her'. Only then does He speak, touch the coffin, and hand the young man back to his mother alive. When you wonder where God is in grief, this scene answers: close enough to feel it first, acting even before you ask.",
-        verses: ["Luke 7:13-15"],
+        verses: ["Luke 7:12", "Luke 7:13-15"],
       },
       {
         heading: "When grief steals your words, the Spirit prays",
@@ -19629,7 +19629,7 @@ export const questions: Question[] = [
         heading: "Jesus puts no waiting room between death and paradise",
         body:
           "The dying thief asks to be remembered later, when Jesus comes into His Kingdom. Jesus answers now instead: 'Assuredly I tell you, today you will be with me in Paradise.' Not someday, not after a long pause: that very day, and together with Him. For the believer, the moment of death is the moment of arrival.",
-        verses: ["Luke 23:43"],
+        verses: ["Luke 23:42-43"],
       },
       {
         heading: "Away from the body is home with the Lord",
@@ -19695,7 +19695,7 @@ export const questions: Question[] = [
         heading: "Old Testament saints died trusting a promise they never held",
         body:
           "Hebrews sums up Abel through the prophets: 'These all died in faith, not having received the promises, but having seen them and embraced them from afar'. Their salvation was real but pending completion, so much so that God provided 'some better thing concerning us, so that apart from us they should not be made perfect'. They were with God, awaiting fullness.",
-        verses: ["Hebrews 11:13", "Hebrews 11:39-40"],
+        verses: ["Hebrews 11:13", "Hebrews 11:39-40", "Hebrews 9:15"],
       },
       {
         heading: "Abraham's bosom: conscious rest within covenant care",
@@ -19779,7 +19779,7 @@ export const questions: Question[] = [
         heading: "Together is the point",
         body:
           "Paul's comfort builds to one word: 'then we who are alive, who are left, will be caught up together with them in the clouds... So we will be with the Lord forever.' Together with them: the ones we buried, whom God brings back with Jesus. Only then does the command follow, comfort one another with these words.",
-        verses: ["1 Thessalonians 4:17", "1 Thessalonians 4:18"],
+        verses: ["1 Thessalonians 4:14", "1 Thessalonians 4:16", "1 Thessalonians 4:17", "1 Thessalonians 4:18"],
       },
     ],
     keyVerses: ["Job 19:26-27", "John 11:25", "1 Thessalonians 4:17"],
@@ -19838,7 +19838,7 @@ export const questions: Question[] = [
         heading: "Night has a length",
         body:
           "David sang it after his own near-death season: 'Weeping may stay for the night, but joy comes in the morning.' The promise is not that night is short; it is that night is bounded. Jesus' beatitude confirms the pattern: 'Blessed are those who mourn, for they shall be comforted.' Mourning is a residence, not a permanent address.",
-        verses: ["Psalms 30:5", "Matthew 5:4"],
+        verses: ["Psalms 30:2-3", "Psalms 30:5", "Matthew 5:4"],
       },
       {
         heading: "Keep preaching to your soul",
@@ -19892,7 +19892,7 @@ export const questions: Question[] = [
         heading: "Presence precedes speech",
         body:
           "When Job's friends arrived, 'they sat down with him on the ground seven days and seven nights, and no one spoke a word to him, for they saw that his grief was very great.' Seven days of silence was the most eloquent ministry of their entire visit; nearly everything they said afterward made it worse. Sitting on the ground with someone is theology before words.",
-        verses: ["Job 2:12-13"],
+        verses: ["Job 2:12-13", "Job 42:7"],
       },
       {
         heading: "Comfort is a relay race, not a possession",
@@ -19910,7 +19910,7 @@ export const questions: Question[] = [
         heading: "Say the true words, gently",
         body:
           "There is something to say, but Paul defines it: 'Therefore comfort one another with these words.' The words are resurrection words, that the dead in Christ are with Him and will come back with Him. Spoken too early they sound like dismissal; spoken late, after tears, beside the grave, over the following months, they are exactly the medicine the verse intends.",
-        verses: ["1 Thessalonians 4:18"],
+        verses: ["1 Thessalonians 4:14", "1 Thessalonians 4:18"],
       },
     ],
     keyVerses: ["Job 2:13", "2 Corinthians 1:4", "Romans 12:15"],
@@ -20187,7 +20187,7 @@ export const questions: Question[] = [
         heading: "God defines the terms of approach",
         body:
           "Uzzah's impulse looked noble: the cart lurched, the ark tipped, he steadied it. But the ark was to be carried on poles, never on a cart, and never touched, and God had said so. 'Yahweh's anger was kindled against Uzzah; and God struck him there for his error; and there he died by the ark of God.' The warning is not that God is unpredictable; it is that He is exactly as holy as He says, and we are never entitled to handle Him on our terms.",
-        verses: ["2 Samuel 6:6-7"],
+        verses: ["2 Samuel 6:6-7", "1 Chronicles 15:13-15"],
       },
       {
         heading: "David learned the fear first, then danced",
@@ -20199,13 +20199,13 @@ export const questions: Question[] = [
         heading: "The new covenant holds both: awe and access",
         body:
           "Hebrews refuses to let us pick a side: 'let us have grace, through which we serve God acceptably, with reverence and awe, for our God is a consuming fire.' This was God's own word when Nadab and Abihu died for approaching wrongly: 'I will show myself holy to those who come near me.' Notice that acceptable service comes through grace, not through our performance of holiness. Yet the fire has not cooled. Familiarity that forgets He is fire is not intimacy; it is irreverence wearing intimacy's clothes.",
-        verses: ["Hebrews 12:28-29"],
+        verses: ["Hebrews 12:28-29", "Leviticus 10:3"],
       },
       {
         heading: "Because Jesus opened the way, we draw near boldly",
         body:
           "The same letter that calls God a consuming fire says: 'Let us therefore draw near with boldness to the throne of grace, that we may receive mercy, and may find grace for help in time of need.' Boldness here is not casualness; it is confidence in the blood of Christ that opened the way. We do not approach like Uzzah, grabbing at God uninvited, nor like Israel at Sinai, backing away terrified. We walk right up, because we were invited, at terrible cost.",
-        verses: ["Hebrews 4:16", "Leviticus 10:3"],
+        verses: ["Hebrews 4:16", "Hebrews 10:19"],
       },
     ],
     keyVerses: ["2 Samuel 6:7", "Hebrews 12:28-29", "Hebrews 4:16"],
@@ -20245,7 +20245,7 @@ export const questions: Question[] = [
         heading: "Every creature may not be worshiped",
         body:
           "Twice in Revelation, John falls at an angel's feet and twice he is stopped: 'Look! Don't do it! I am a fellow bondservant with you... Worship God.' Peter has the same reflex when Cornelius kneels: 'Stand up! I myself am also a man.' The rule could not be clearer, and it runs through the whole Bible: worship belongs to God alone, and every faithful servant of God refuses it.",
-        verses: ["Revelation 19:10", "Acts 10:25-26"],
+        verses: ["Revelation 19:10", "Revelation 22:8-9", "Acts 10:25-26"],
       },
       {
         heading: "Jesus received worship without correction",
@@ -20486,7 +20486,7 @@ export const questions: Question[] = [
         heading: "God's own list of requirements is almost entirely weekday material",
         body:
           "When Micah's Israel asks what God wants, the answer contains no festival calendar: 'to act justly, to love mercy, and to walk humbly with your God.' Justice at the gate, mercy in relationships, humility before God. This is why hollow-ceremony passages like Isaiah 1 hit so hard: God never accepted ritual as a substitute for the ordinary obedience it was supposed to express.",
-        verses: ["Micah 6:8"],
+        verses: ["Micah 6:8", "Isaiah 1:16-17"],
       },
       {
         heading: "Ordinary faithfulness preaches to outsiders",
@@ -21098,7 +21098,7 @@ export const questions: Question[] = [
         heading: "He sold an inheritance for a meal",
         body:
           "Esau came in from the field famished and asked for the red stew; Jacob named his price, and Esau swore the oath and sold his birthright. The chapter does not soften the verdict: 'So Esau despised his birthright.' Hunger is real, but the trade reveals what he actually valued, and it was not the promise given to his grandfather Abraham.",
-        verses: ["Genesis 25:29-34"],
+        verses: ["Genesis 25:29-34", "Genesis 28:4"],
       },
       {
         heading: "A blessing cannot be unsaid",
@@ -21116,7 +21116,7 @@ export const questions: Question[] = [
         heading: "God's purpose stood, and Jacob still paid",
         body:
           "The oracle had already said the elder would serve the younger before either twin was born, so that God's purpose in election would stand apart from works. God's plan was never at risk from Jacob's deceit. And yet Jacob paid for it: he fled, was deceived by Laban in return, and spent twenty years in a household of manipulation. Grace overrules our sin without making it cheap.",
-        verses: ["Genesis 25:23", "Romans 9:11-12", "Genesis 29:25"],
+        verses: ["Genesis 25:23", "Romans 9:11-12", "Genesis 29:25", "Genesis 31:41"],
       },
     ],
     keyVerses: ["Genesis 25:33-34", "Genesis 27:34", "Hebrews 12:16-17", "Romans 9:12"],
@@ -21252,7 +21252,7 @@ export const questions: Question[] = [
         heading: "The loneliness is corrected, and the work continues",
         body:
           "Twice God asks, 'What are you doing here, Elijah?', and twice Elijah answers that he alone is left. God's reply is not comfort alone but fact and mission: He has left seven thousand in Israel whose knees have not bowed to Baal, and Elijah is to anoint Hazael, Jehu, and Elisha. Despair had shrunk the prophet's world; God widened it again.",
-        verses: ["1 Kings 19:14-18"],
+        verses: ["1 Kings 19:9-18"],
       },
       {
         heading: "Paul reads the same story as proof of grace",
@@ -21397,7 +21397,7 @@ export const questions: Question[] = [
         heading: "It pleased Yahweh to bruise him",
         body:
           "The chapter does not present the servant's death as an accident or a tragedy that God regrets. It pleased Yahweh to bruise him, and when his soul is made an offering for sin he sees his offspring and prolongs his days. He is numbered with the transgressors, bears the sin of many, and makes intercession for them, which is exactly how the Gospels describe the cross.",
-        verses: ["Isaiah 53:10-12", "Luke 22:37", "Mark 10:45"],
+        verses: ["Isaiah 53:10-12", "Luke 22:37", "Mark 10:45", "Luke 23:32-33"],
       },
       {
         heading: "The righteous servant justifies many",
@@ -21473,7 +21473,7 @@ export const questions: Question[] = [
         heading: "Two sticks, one nation, one shepherd",
         body:
           "The second half of the chapter joins two sticks into one, and promises one nation under one king: 'My servant David shall be king over them; and they all shall have one shepherd.' God makes an everlasting covenant of peace, sets His sanctuary among them, and says He will be their God and they will be His people. A scattered people is given a single future.",
-        verses: ["Ezekiel 37:21-27"],
+        verses: ["Ezekiel 37:15-27"],
       },
       {
         heading: "The resurrection behind the picture",
@@ -21679,7 +21679,7 @@ export const questions: Question[] = [
         heading: "The mediator offers himself",
         body:
           "Moses breaks the tablets, burns the calf, grinds it to powder, and goes back up the mountain with a startling offer: 'if not, please blot me out of your book.' He is willing to be cut off with the guilty rather than see them destroyed. The plea is refused, since guilt is personal, but it is the shape of a mediator who truly intercedes, and it points forward to One who was not refused.",
-        verses: ["Exodus 32:19-20", "Exodus 32:30-32"],
+        verses: ["Exodus 32:19-20", "Exodus 32:30-32", "Exodus 32:33-34"],
       },
       {
         heading: "God answers with His own name",
@@ -22315,7 +22315,7 @@ export const questions: Question[] = [
         heading: "The love does not end at the cradle; it reaches the cross and the tomb",
         body:
           "The same Father who sent the Son to be born also raised Him from the dead. The love that entered the world at Christmas accomplishes its work at Easter. Paul writes that Christ was 'who was delivered up for our trespasses, and was raised for our justification.' The full arc of incarnation, death, and resurrection is one act of love.",
-        verses: ["Romans 4:25", "1 Corinthians 15:3-4", "John 3:16"],
+        verses: ["Romans 4:25", "1 Corinthians 15:3-4", "John 3:16", "Galatians 1:1"],
       },
     ],
     keyVerses: ["John 3:16", "Philippians 2:6-8", "Romans 5:8", "1 John 4:9-10"],
@@ -22378,7 +22378,7 @@ export const questions: Question[] = [
         heading: "The Lion is worthy to open God's plan",
         body:
           "Only the Lamb who was slain can take the scroll and open its seals. The title 'Lion of Judah' is not about political conquest or military might; it is about the One who, by His death and resurrection, has authority over all history and all creation.",
-        verses: ["Revelation 5:7-9", "Revelation 5:12-14"],
+        verses: ["Revelation 5:2-4", "Revelation 5:7-9", "Revelation 5:12-14"],
       },
       {
         heading: "It means Jesus rules with both power and compassion",
@@ -22748,14 +22748,14 @@ export const questions: Question[] = [
       {
         heading: "God promised this would expand to all nations",
         body:
-          "Even in the Old Testament, God hinted that His chosen people would one day include the nations. He told Israel, 'I will move them to jealousy with those who are not a people. I will provoke them to anger with a foolish nation.' Hosea prophesied that those who were 'not my people' would be called 'sons of the living God.' The expansion was always part of the plan.",
-        verses: ["Deuteronomy 32:21", "Hosea 1:10", "Hosea 2:23", "Isaiah 49:6"],
+          "Even in the Old Testament, God hinted that His chosen people would one day include the nations. He told Israel, 'I will move them to jealousy with those who are not a people. I will provoke them to anger with a foolish nation.' Hosea prophesied, over Israel, that those who were 'not my people' would be called 'sons of the living God,' words Paul applies to the Gentiles. The expansion was always part of the plan.",
+        verses: ["Deuteronomy 32:21", "Hosea 1:10", "Hosea 2:23", "Isaiah 49:6", "Romans 9:25-26", "Romans 10:19"],
       },
       {
         heading: "The mystery hidden for ages was revealed in Christ",
         body:
-          "Paul calls this the mystery that was hidden for ages and generations but now revealed: that Gentiles in Christ are fellow heirs, fellow members of the body, and fellow partakers of the promise. This was not a change of plan; it was the unveiling of what was always intended. The door that was opened to Israel through Abraham is now open to all who come by faith.",
-        verses: ["Ephesians 3:4-6", "Colossians 1:26-27"],
+          "Paul calls this the mystery that was hidden for ages and generations but now revealed: that Gentiles in Christ are fellow heirs, fellow members of the body, and fellow partakers of the promise. This was not a change of plan; it was 'the eternal purpose which he purposed in Christ Jesus our Lord.' The door that was opened to Israel through Abraham is now open to all who come by faith.",
+        verses: ["Ephesians 3:4-6", "Colossians 1:26-27", "Ephesians 3:11"],
       },
       {
         heading: "The wall of division was broken down in Christ",
@@ -22767,7 +22767,7 @@ export const questions: Question[] = [
         heading: "Gentiles are grafted into Israel's tree, not replacing it",
         body:
           "Paul's olive tree metaphor makes it clear: wild olive branches (Gentiles) are grafted into the good olive tree (Israel), becoming partakers of the root and its richness. But he warns Gentiles not to boast over the natural branches, for it is not you who support the root, but the root supports you. God has not cast away His people. The church is one tree, one people, built on Israel's covenants and promises.",
-        verses: ["Romans 11:17-18", "Romans 11:24-25"],
+        verses: ["Romans 11:17-18", "Romans 11:24-25", "Romans 11:1-2"],
       },
     ],
     keyVerses: ["Exodus 19:6", "1 Peter 2:9-10", "Ephesians 2:14", "Ephesians 3:6", "Romans 11:17"],
@@ -22836,6 +22836,7 @@ export const questions: Question[] = [
         body:
           "Paul is willing to follow the logic all the way down. \"If Christ has not been raised, your faith is vain; you are still in your sins.\" If the dead are not raised, then the witnesses are false and those who have fallen asleep in Christ have perished. That is why denying the resurrection is not a difference of emphasis: it removes the thing faith rests on. John draws the same boundary around the incarnation, saying that the spirit which does not confess Jesus Christ come in the flesh is not of God, and that \"Whoever transgresses and doesn't remain in the teaching of Christ, doesn't have God.\" These errors do not merely wound a believer. They leave a person with a different Christ.",
         verses: [
+          "1 Corinthians 15:15",
           "1 Corinthians 15:17",
           "1 Corinthians 15:18",
           "1 John 4:2-3",
@@ -22955,7 +22956,7 @@ export const questions: Question[] = [
         heading: "Each one wrote to a different reader",
         body:
           "Matthew opens with a genealogy and the title “the son of David, the son of Abraham,” writing for readers who knew the promises. Mark begins in a single sentence with action and the confession “the Son of God.” Luke addresses a Gentile official and traces the story back to Adam. John goes back before creation itself and writes so that readers might believe. The same Jesus, four doorways.",
-        verses: ["Matthew 1:1", "Mark 1:1", "Luke 1:3", "Luke 3:38", "John 20:31"],
+        verses: ["Matthew 1:1", "Mark 1:1", "Luke 1:3", "Luke 3:38", "John 1:1-2", "John 20:31"],
       },
       {
         heading: "Eyewitness testimony, not legend",
@@ -23716,7 +23717,7 @@ export const questions: Question[] = [
         heading: "Scripture had said so",
         body:
           "Peter reaches for two psalms of David, applying them to the one man: “Let their habitation be desolate. Let no one dwell in their tents,” and “Let another take his office.” That is why the church chose Matthias. Zechariah had drawn the same portrait: a shepherd Israel priced at “thirty pieces of silver,” wages thrown “to the potter” in Yahweh's house. Matthew sees the priests spend that silver on a potter's field and says it fulfilled “that which was spoken through Jeremiah the prophet”; the silver is Zechariah's, the potter's house and burial ground are Jeremiah's.",
-        verses: ["Acts 1:20", "Psalms 69:25", "Psalms 109:8", "Zechariah 11:12-13", "Matthew 27:9-10"],
+        verses: ["Acts 1:20", "Psalms 69:25", "Psalms 109:8", "Zechariah 11:12-13", "Matthew 27:9-10", "Jeremiah 18:1-6", "Jeremiah 19:1-2", "Jeremiah 19:11"],
       },
       {
         heading: "Remorse is not repentance",
