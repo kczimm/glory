@@ -2146,6 +2146,13 @@ export const connections: Record<string, Connection[]> = {
       "The gathering is where the profit of all happens: each brings a psalm, a teaching, a revelation.",
     ),
   ],
+  "1 Corinthians 14:29": [
+    c(
+      "1 Corinthians 14:34",
+      "theme",
+      "The weighing of prophecy is the activity the sentence interrupts, which is why some read the next verses as a rule about joining that judgment.",
+    ),
+  ],
   "1 Corinthians 14:33": [
     c(
       "1 Corinthians 14:40",
@@ -2157,12 +2164,12 @@ export const connections: Record<string, Connection[]> = {
     c(
       "1 Timothy 2:11-12",
       "parallel",
-      "The same instruction carried into the church's ordinary life: a woman is not to teach or to exercise authority over a man.",
+      "A related ruling written to a different church, about teaching and authority rather than about speaking in the assembly.",
     ),
     c(
       "1 Corinthians 11:5",
       "contrast",
-      "Paul has already assumed women praying and prophesying in the assembly, so this silence concerns the teaching office rather than a woman's voice existing at all.",
+      "Paul has already assumed women praying and prophesying, so this silence is narrower than all speech, and what it covers is the disputed part.",
     ),
   ],
   "1 Corinthians 11:3": [
@@ -2174,24 +2181,24 @@ export const connections: Record<string, Connection[]> = {
     c(
       "1 Timothy 2:13",
       "parallel",
-      "Paul's other word on men and women in the church reaches back to the same ground, the order of Adam and Eve.",
+      "Paul's other word on men and women in the church reaches back to the same ground, the priority of Adam and Eve.",
     ),
     c(
       "John 14:28",
       "theme",
-      "Headship inside the Trinity: the Son is fully God and still says the Father is greater, so order is not inferiority.",
+      "The Son says the Father is greater in His sending and incarnate obedience, and Paul still calls God the head of Christ, so distinction in the Godhead is not a difference in worth.",
     ),
   ],
   "1 Timothy 2:12": [
     c(
       "1 Corinthians 14:34",
       "parallel",
-      "The ruling given to Corinth and the standing order given to Timothy are one ruling, and Paul grounds both in creation.",
+      "A related ruling to a different church, argued from creation rather than from the law, so the two are compared rather than identified.",
     ),
     c(
       "1 Timothy 3:2",
       "theme",
-      "The office in view is the overseer's, and its qualification is that he be good at teaching.",
+      "The office answerable for the teaching is the overseer's, and its qualification is that he be good at teaching.",
     ),
   ],
   "1 Corinthians 10:31": [

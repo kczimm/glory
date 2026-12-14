@@ -3038,7 +3038,7 @@ export const questions: Question[] = [
       },
       {
         heading: "It entered through one man's disobedience",
-        body: "Through one man sin entered into the world, and death through sin, and so death passed to all men, because all sinned. The woman saw that the tree was desirable, and she took it and gave it to her husband, and the world broke.",
+        body: "Through one man sin entered into the world, and death through sin, and so death passed to all men, because all sinned. The woman saw that the tree was desirable, and she took it and gave it to her husband, and he ate; the disobedience Paul counts in this same letter is Adam's, and death came through him.",
         verses: ["Romans 5:12", "Genesis 3:6-7", "Romans 5:19"],
       },
       {
@@ -5065,6 +5065,82 @@ export const questions: Question[] = [
     related: ["how-do-i-know-gods-will", "who-is-the-father", "what-the-new-life-looks-like"],
     planned: ["What makes a marriage glorify God?"],
     order: 33,
+  },
+
+  {
+    slug: "how-should-a-husband-and-wife-relate-in-marriage",
+    question: "How should a husband and wife relate in marriage?",
+    category: "suffering-will",
+    summary:
+      "Scripture answers this with a covenant before it answers it with roles. A husband is commanded to love his wife the way Christ gave Himself up for the church, a wife is called to a submission that is first a Christian posture shared by everyone, the marriage bed is mutual, and the domination the curse predicted is what the cross came to undo. The heavier burden in these texts falls on the one holding more power, not on the one holding less.",
+    passages: [
+      {
+        book: "Genesis",
+        chapter: 2,
+        title: "The making of the woman and the one flesh",
+        lookFor: "God builds the woman from the man's side, brings her to him, and the two become one flesh in a bond the rest of the Bible keeps quoting.",
+        focus: "18-25",
+      },
+      {
+        book: "Ephesians",
+        chapter: 5,
+        title: "Mutual submission and a husband who gives himself",
+        lookFor: "The section opens with everyone subject to everyone, and the longest command lands on husbands, measured by Christ giving Himself up.",
+        focus: "21-33",
+      },
+      {
+        book: "Colossians",
+        chapter: 3,
+        title: "Wives and husbands in the shorter form",
+        lookFor: "The same instruction at its briefest, with love commanded and bitterness forbidden in the same breath.",
+        focus: "18-19",
+      },
+      {
+        book: "1 Peter",
+        chapter: 3,
+        title: "Honor grounded in a shared inheritance",
+        lookFor: "A wife's conduct aimed at winning a husband, then a husband's honor for his wife grounded in what the two inherit together.",
+        focus: "1-7",
+      },
+    ],
+    points: [
+      {
+        heading: "Marriage is a covenant of companionship before it is a structure",
+        body:
+          "Scripture describes marriage first as a bond God makes, not as an arrangement of duties: 'Therefore a man will leave his father and his mother, and will join with his wife, and they will be one flesh,' and Jesus treats that joining as God's own work: 'What therefore God has joined together, don't let man tear apart.' Malachi has God testify of the wife of a man's youth, 'she is your companion, and the wife of your covenant,' and the charge there is treachery against a companion rather than a breach of rank. Companion is the older word, and covenant is the frame. The household instructions of the New Testament are written inside that covenant, between two people who already belong to each other, not between strangers negotiating rights. Read them as a structure first and they look like a ladder; read them as a covenant first and they read as obligations of love, which is how the same letters tell husbands and wives to treat one another everywhere else.",
+        verses: ["Genesis 2:24", "Malachi 2:14", "Matthew 19:6"],
+      },
+      {
+        heading: "The heavier command falls on the husband",
+        body:
+          "Count the imperatives in the household section and the weight lands where the power is. The wife's instruction is one sentence; the husband's runs on, and every command given to him is the same command: 'Husbands, love your wives, even as Christ also loved the assembly, and gave himself up for it.' The measure of that love is not authority but self-giving, and Paul says it again at once so that no one can miss it: 'Even so husbands also ought to love their own wives as their own bodies. He who loves his own wife loves himself.' Colossians puts it in one line, 'Husbands, love your wives, and don't be bitter against them,' and the only prohibition attached is against bitterness, which shows where the danger was thought to lie. Peter grounds the same duty in what the two share rather than in what separates them: 'You husbands, in the same way, live with your wives according to knowledge, giving honor to the woman, as to the weaker vessel, as being also joint heirs of the grace of life; that your prayers may not be hindered.' Honor her, he argues, because she inherits the same grace you do; withhold it and your own prayers are the casualty. However these texts are arranged, the heavier burden falls on the party with more power.",
+        verses: ["Ephesians 5:25", "Ephesians 5:28", "Ephesians 5:33", "Colossians 3:19", "1 Peter 3:7"],
+      },
+      {
+        heading: "Submission is a Christian posture before it is a household rule",
+        body:
+          "The passage does not begin with wives. It begins with the whole congregation: 'subjecting yourselves one to another in the fear of Christ.' That is the heading over everything that follows, and it supplies the verb that the wife's sentence needs. In the oldest manuscripts verse 22 has no verb of its own; it names wives and their own husbands, and the sentence borrows its verb from verse 21, where the subjecting is mutual. Paul's summary of the Christian instinct is the same instinct: 'doing nothing through rivalry or through conceit, but in humility, each counting others better than himself.' Peter then applies it to the hardest case, a wife whose husband does not believe: 'In the same way, wives, be in subjection to your own husbands; so that, even if any don't obey the Word, they may be won by the behavior of their wives without a word; seeing your pure behavior in fear.' The goal named there is winning a husband, and the means named is conduct, not argument and not pressure. Taken in that order, submission is a posture Christians owe one another, and the wife's share of it is a calling rather than a verdict on her standing.",
+        verses: ["Ephesians 5:21", "Ephesians 5:22", "Philippians 2:3", "1 Peter 3:1", "1 Peter 3:2"],
+      },
+      {
+        heading: "The marriage bed is mutual",
+        body:
+          "Paul states the duty without assigning it: 'Let the husband render to his wife the affection owed her, and likewise also the wife to her husband.' Then he removes the asymmetry in the strongest terms he has: 'The wife doesn't have authority over her own body, but the husband. Likewise also the husband doesn't have authority over his own body, but the wife.' Note the shape of that sentence. The authority runs both directions or it does not exist, and there is no version of it in which one spouse owns the other's body while keeping his own. The next verse makes consent the rule of practice: 'Don't deprive one another, unless it is by consent for a season, that you may give yourselves to fasting and prayer, and may be together again, that Satan doesn't tempt you because of your lack of self-control.' Nothing here leaves room for the idea that a body is owed by force; the whole paragraph assumes two people who agree.",
+        verses: ["1 Corinthians 7:3", "1 Corinthians 7:4", "1 Corinthians 7:5"],
+      },
+      {
+        heading: "The curse predicts domination, and the cross answers it",
+        body:
+          "Genesis closes the garden with a sentence about marriage, and it is judgment speech: 'To the woman he said, I will greatly multiply your pain in childbirth. In pain you will bear children. Your desire will be for your husband, and he will rule over you.' That is a prediction, not a command. God is telling the woman what life in a fallen world will do to her, in the same breath as thorns for the ground and sweat for the man. It describes domination as a fruit of sin, and it does not authorize it, any more than the thorns authorize hard farming. What a husband is told to imitate is Christ giving Himself up: 'Husbands, love your wives, even as Christ also loved the assembly, and gave himself up for it.' What Peter asks of him is honor rather than command, living with his wife 'according to knowledge,' because she shares the same inheritance of grace. A husband who takes headship as a license to dominate has not read the rest of the New Testament, and has mistaken the curse for the calling.",
+        verses: ["Genesis 3:16", "Ephesians 5:25", "1 Peter 3:7"],
+      },
+    ],
+    keyVerses: ["Ephesians 5:21", "Ephesians 5:25", "Ephesians 5:33", "1 Peter 3:7", "Genesis 2:24", "1 Corinthians 7:4"],
+    raises: ["does-god-have-one-plan-for-my-marriage"],
+    followsFrom: ["what-is-paul-saying-about-men-and-women-in-the-church"],
+    related: ["does-god-have-one-plan-for-my-marriage", "what-is-paul-saying-about-men-and-women-in-the-church", "made-for-relationship"],
+    planned: ["What does a wife do when her husband is not following Christ?"],
+    order: 41,
   },
 
   // ------------------------------------------------------------------
@@ -12757,8 +12833,8 @@ export const questions: Question[] = [
       {
         heading: "Qualified character above any gift",
         body:
-          "Scripture's lists for leaders are lists of character, not of ability. An overseer 'must be without reproach, the husband of one wife, temperate, sensible, modest, hospitable, good at teaching... not greedy for money, but gentle, not quarrelsome,' and 'not a new convert.' Titus adds 'blameless, as God's steward; not self-pleasing, not easily angered... given to hospitality, sober minded, fair, holy, self-controlled.' The church needs leaders you can trust to be what they claim: people whose lives match the gospel they teach.",
-        verses: ["1 Timothy 3:2-3", "1 Timothy 3:6", "Titus 1:7-8", "1 Timothy 3:4-5"],
+          "Scripture's lists for leaders are lists of character, not of ability. An overseer 'must be without reproach, the husband of one wife, temperate, sensible, modest, hospitable, good at teaching... not greedy for money, but gentle, not quarrelsome,' and 'not a new convert.' Titus adds 'blameless, as God's steward; not self-pleasing, not easily angered... given to hospitality, sober minded, fair, holy, self-controlled.' The church needs leaders you can trust to be what they claim: people whose lives match the gospel they teach. One detail in that list deserves honesty. The qualification 'the husband of one wife' presumes a male incumbent, and no verse anywhere contains a separate sentence barring a woman from the office, so a male-only eldership is an inference from that qualification together with the creation-order texts rather than a single proof text. That is worth saying plainly, both for those who hold the reading and for those who do not.",
+        verses: ["1 Timothy 3:2-3", "1 Timothy 3:6", "Titus 1:7-8", "1 Timothy 3:4-5", "Titus 1:6"],
       },
       {
         heading: "Shepherds who lead by feeding and example",
@@ -20498,14 +20574,14 @@ export const questions: Question[] = [
     question: "What is Paul saying about men and women in the church?",
     category: "worship",
     summary:
-      "Paul says two things at once, and both are load-bearing. Men and women are equally God's image, equally redeemed, and equally gifted by the Spirit; both pray and prophesy in the assembly. And God has still given the gathered church an order: the teaching office belongs to men, and the meeting is not run by whoever speaks loudest. Paul grounds this not in Corinthian custom but in Genesis, and then refuses to let anyone treat it as his own opinion.",
+      "Men and women are equally God's image, equally redeemed, and equally gifted by the Spirit: both pray and prophesy in the assembly, and Paul tells the whole church to want that gift. The same chapters also set how the gathered church speaks. Not everyone speaks at once, the prophets are weighed by others, and one instruction in chapter 14 puts a stop on some speech by wives in the assembly. What exactly it stops is the disputed part, and chapter 11 already rules out the reading that women may never speak at all. The teaching office and the household are separate questions, taken up in their own studies.",
     passages: [
       {
         book: "Genesis",
         chapter: 2,
         title: "Where the argument actually starts",
         lookFor:
-          "The order God built into humanity before sin and before any culture: the woman taken from the man and brought to the man.",
+          "What is said before sin and before any culture: the woman taken from the man and brought to the man, a helper comparable to him.",
         focus: "18-25",
       },
       {
@@ -20513,7 +20589,7 @@ export const questions: Question[] = [
         chapter: 11,
         title: "Headship, glory, and a woman praying out loud",
         lookFor:
-          "Paul grounding headship in creation, and then assuming women will pray and prophesy in the gathering.",
+          "Paul grounding headship in creation, then assuming that women pray and prophesy, and regulating how rather than whether.",
         focus: "2-16",
       },
       {
@@ -20521,56 +20597,139 @@ export const questions: Question[] = [
         chapter: 14,
         title: "Order in a room full of speech",
         lookFor:
-          "How Paul regulates a genuinely supernatural meeting, and how he answers the objection before anyone raises it.",
+          "How Paul regulates a meeting where several people speak, and how he ends the paragraph on his own apostolic authority.",
         focus: "26-40",
       },
       {
         book: "1 Timothy",
         chapter: 2,
-        title: "The same teaching, as standing orders",
+        title: "The same restriction, to a different church",
         lookFor:
-          "Paul saying the same thing to a different church, and reaching past Corinth all the way back to Adam and Eve.",
+          "Paul giving a related ruling to a different church, and reaching past Corinth all the way back to Adam and Eve.",
         focus: "8-15",
       },
     ],
     points: [
       {
-        heading: "He argues from Genesis, not from Corinth, and headship is order rather than worth",
+        heading: "He argues from Genesis, not from Corinth, and headship is not a measure of worth",
         body:
-          "The first thing to notice is where Paul goes for his reasoning. He does not reach for local custom, and he never says that women in that city happened to be uneducated. He reaches past Corinth entirely: 'For man is not from woman, but woman from man; for neither was man created for the woman, but woman for the man.' That is Genesis 2, not first-century Greece, the chapter where the woman is made for the man as 'a helper comparable to him.' He makes the same move writing to Timothy: 'For Adam was first formed, then Eve.' Ground a practice in creation rather than culture, and you cannot retire it by announcing that culture changed. Corinth is gone; Genesis is not. Now look at what he actually claims: 'the head of every man is Christ, and the head of the woman is the man, and the head of Christ is God.' Read that last clause again. If headship meant inferiority, the eternal Son would be inferior to the Father and the gospel would collapse. Paul puts Christ and the woman in one sentence and insults neither, and he does not deny what Scripture says elsewhere: 'male and female he created them,' both in His image. Order and worth are not enemies in God's design, because they are not enemies in God Himself.",
-        verses: ["1 Corinthians 11:3", "1 Corinthians 11:8-9", "1 Timothy 2:13", "Genesis 1:27", "Genesis 2:18"],
+          "The first thing to notice is where Paul goes for his reasoning. He does not reach for local custom, and he never says that women in that city happened to be uneducated. He reaches past Corinth entirely: 'For man is not from woman, but woman from man; for neither was man created for the woman, but woman for the man.' That is Genesis 2, not first-century Greece, the chapter that calls her 'a helper comparable to him.' The claim that she was made for him is Paul's own step in the verse that follows, not the wording of Genesis. He makes the same move writing to Timothy: 'For Adam was first formed, then Eve.' An argument from creation cannot be retired by announcing that culture changed, though what the creation account requires of us is the disputed question, not a settled one. Now look at what he actually claims: 'the head of every man is Christ, and the head of the woman is the man, and the head of Christ is God.' Read that last clause again. If headship meant inferiority, the Son would be inferior to the Father, which Scripture will not allow us to say. Paul puts Christ and the woman in one sentence and insults neither, and he does not deny what Scripture says elsewhere: 'male and female he created them,' both in His image. Distinction and worth are not enemies in God's design, because they are not enemies in God Himself. The same Scripture says it from the other side: 'There is neither male nor female; for you are all one in Christ Jesus,' and Peter calls wives 'joint heirs of the grace of life.'",
+        verses: ["1 Corinthians 11:3", "1 Corinthians 11:8-9", "1 Timothy 2:13", "Genesis 1:27", "Genesis 2:18", "Galatians 3:28", "1 Peter 3:7"],
       },
       {
         heading: "Paul assumes a woman will pray and prophesy, so 'silent' cannot mean 'never speak'",
         body:
-          "Chapter 14 is the passage everyone quotes; chapter 11 is the key that unlocks it. There Paul assumes 'every woman praying or prophesying' in the assembly, and he regulates how she does it, not whether she may. He told the whole church to want exactly that gift: 'earnestly desire spiritual gifts, but especially that you may prophesy,' because 'he who prophesies speaks to men for their edification, exhortation, and consolation.' And he says plainly that 'you all can prophesy one by one, that all may learn, and all may be exhorted.' Whatever 14:34 forbids, then, it is not the sound of a woman's voice existing in the gathering. Paul does not contradict himself three chapters apart, and God does not pour out a gift in Joel's promise ('your sons and your daughters will prophesy') and then forbid half of it to be used.",
-        verses: ["1 Corinthians 11:5", "1 Corinthians 14:1", "1 Corinthians 14:3", "1 Corinthians 14:31", "Acts 2:17"],
+          "Chapter 14 is the passage everyone quotes; chapter 11 is the key that unlocks it. There Paul assumes 'every woman praying or prophesying,' and he regulates how she does it, not whether she may. The setting is the gathered church, though that verse does not say so and the inference is worth naming. He told the whole church to want exactly that gift: 'earnestly desire spiritual gifts, but especially that you may prophesy,' because 'he who prophesies speaks to men for their edification, exhortation, and consolation.' And he says plainly that 'you all can prophesy one by one, that all may learn, and all may be exhorted,' and closes the chapter with 'desire earnestly to prophesy, and don't forbid speaking with other languages.' The same word for silence is used twice in that chapter of men: the tongue-speaker with no interpreter must keep silent, and a prophet must keep silent when another receives a revelation. Whatever 14:34 forbids, then, it is not the sound of a woman's voice existing in the gathering. Paul does not contradict himself three chapters apart, and God does not pour out a gift in Joel's promise ('your sons and your daughters will prophesy') and then forbid half of it to be used. What the verse stops is therefore a specific kind of speech, and naming that kind is exactly where careful readers divide.",
+        verses: ["1 Corinthians 11:5", "1 Corinthians 14:1", "1 Corinthians 14:3", "1 Corinthians 14:26", "1 Corinthians 14:28", "1 Corinthians 14:30", "1 Corinthians 14:31", "1 Corinthians 14:39", "Acts 2:17"],
       },
       {
-        heading: "The silence is about the teaching office and the judging of prophets, and Paul says the Lord commands it",
+        heading: "The sentence itself: what it says, what it does not, and why readers divide",
         body:
-          "Set 14:34 inside the chapter. The room is full of speech, and Paul's worry is that it runs over itself: 'Let the prophets speak, two or three, and let the others discern.' The instruction about the wives comes in the middle of that regulating, and 1 Timothy states the same rule for the church's ordinary life: 'But I don't permit a woman to teach, nor to exercise authority over a man, but to be in quietness.' Notice what that describes: authoritative teaching and the public weighing of doctrine, which is the elders' work. An overseer must be 'good at teaching' and hold the faithful word; the leaders are the ones who 'watch on behalf of your souls,' and they give an account. The issue is not a woman's ability; it is an office, and the office carries the accountability. Then Paul answers the objection before anyone makes it: 'What? Was it from you that the word of God went out?' And the sentence that settles the question of authority: 'the things which I write to you' are 'the commandment of the Lord.' This is not Paul's cultural preference, and it is not overruled by ours.",
-        verses: ["1 Corinthians 14:29", "1 Corinthians 14:34", "1 Timothy 2:12", "1 Timothy 3:2", "Titus 1:9", "Hebrews 13:17", "1 Corinthians 14:36", "1 Corinthians 14:37"],
+          "Set 14:34 inside the chapter. The room is full of speech, and Paul's worry is that it runs over itself: 'Let the prophets speak, two or three, and let the others discern.' The instruction about the wives comes in the middle of that regulating. As it stands it says three things: 'let your wives keep silent in the assemblies, for it has not been permitted for them to speak; but let them be in subjection, as the law also says.' Verse 35 then names the behavior: 'If they desire to learn anything, let them ask their own husbands at home, for it is shameful for a woman to chatter in the assembly.' Three details matter. The critical text of verse 34 has no possessive pronoun; the Byzantine text behind our translation adds your, which is why it reads your wives, while the oldest codices read the women. The verb is present tense and passive, it is not permitted, with nobody named as the one who forbids. Verse 35's verb is the ordinary New Testament verb for speaking, the same one verse 34 uses, and chatter carries a classical nuance that the word does not have here. Two readings take the paragraph seriously and disagree about what it stops. One says the silence covers the weighing of prophecy, the activity of verse 29: wives may prophesy, as chapter 11 assumes, but may not join in judging what is prophesied. Its strength is the context, and its cost is that the text says speak rather than judge, and that verse 35 names learning and asking rather than judging. The other says a local disorder is in view, wives interrupting the meeting with questions in a culture where a woman's public speech was itself counted a disgrace. Its strength is verse 35, and its cost is that the text never says only some women, or only some questions, were the problem. A third proposal, that the verses were added later, has no manuscript that omits them, and a fourth, that Paul is quoting the Corinthians and refuting them in verse 36, has no quotation marker and no support among the early fathers. What the paragraph does not say matters just as much: nothing here calls anyone less able or less discerning, and nothing here names an office. Then Paul turns on the whole congregation, not on the wives: 'What? Was it from you that the word of God went out? Or did it come to you alone?' The parallel he writes to Timothy is a separate question and a separate study, because it speaks of teaching and authority rather than of speaking in the assembly. And the sentence that settles the question of authority: 'the things which I write to you' are 'the commandment of the Lord.' This is not Paul's cultural preference, and it is not overruled by ours.",
+        verses: ["1 Corinthians 14:29", "1 Corinthians 14:34", "1 Corinthians 14:35", "1 Corinthians 14:36", "1 Corinthians 14:37", "1 Timothy 2:12"],
       },
       {
         heading: "What this does not take away, and the women Scripture names",
         body:
-          "Nothing above makes a woman less. Both are redeemed on the same terms: 'for you are all one in Christ Jesus.' Both inherit the same promise, which is why Peter calls wives 'joint heirs of the grace of life' and warns a husband that dishonoring his wife hinders his own prayers. Scripture then hands women real, named work. Paul commands older women to be 'teachers of that which is good.' Priscilla and Aquila together 'took him aside, and explained to him the way of God more accurately' when Apollos needed correcting. He commends Phoebe as 'a servant of the assembly that is at Cenchreae,' and names Mary, Tryphaena, Tryphosa, and Persis among those who labored in the Lord. Philip had 'four virgin daughters who prophesied,' and Deborah is called 'a prophetess' and judged Israel. And the first witness of the resurrection sent to the disciples was Mary Magdalene: 'Mary Magdalene came and told the disciples that she had seen the Lord.' Anyone told that Scripture never lets a woman speak for God should feel the misrepresentation. Those women are not the church's teaching office: God spoke through Deborah and Anna by direct revelation, and Paul's rule concerns who holds the office answerable for the doctrine of the assembly. What is reserved for men is the office of elder, not the voice, the mind, or the worth.",
-        verses: ["Galatians 3:28", "1 Peter 3:7", "Titus 2:3", "Romans 16:1", "Romans 16:6", "Romans 16:12", "Acts 18:26", "Acts 21:9", "Judges 4:4", "Luke 2:36", "John 20:18"],
+          "Nothing above makes a woman less. Both are redeemed on the same terms: 'for you are all one in Christ Jesus.' Both inherit the same promise, which is why Peter calls wives 'joint heirs of the grace of life' and warns a husband that dishonoring his wife hinders his own prayers. Scripture then hands women real, named work. Paul commands older women to be 'teachers of that which is good.' Priscilla and Aquila together 'took him aside, and explained to him the way of God more accurately' when Apollos needed correcting. He commends Phoebe as 'a servant of the assembly that is at Cenchreae,' and names Mary, Tryphaena, Tryphosa, and Persis among those who labored in the Lord. Philip had 'four virgin daughters who prophesied,' and Deborah is called 'a prophetess' and judged Israel. And the first witness of the resurrection sent to the disciples was Mary Magdalene: 'Mary Magdalene came and told the disciples that she had seen the Lord.' Anyone told that Scripture never lets a woman speak for God should feel the misrepresentation. God spoke through Deborah and Anna as prophets, which settles what He may do through a woman and leaves a different question open: who holds an office answerable for a congregation's doctrine. The Spirit's gifting is not divided by sex either: 'to each one is given the manifestation of the Spirit for the profit of all,' and discerning of spirits is listed among the gifts with no restriction attached. What no reading of chapter 14 can take away is the voice, the mind, or the worth.",
+        verses: ["Galatians 3:28", "1 Peter 3:7", "Titus 2:3", "Romans 16:1", "Romans 16:6", "Romans 16:12", "Acts 18:26", "Acts 21:9", "Judges 4:4", "Luke 2:36", "John 20:18", "1 Corinthians 12:7", "1 Corinthians 12:10"],
       },
       {
         heading: "Headship is measured by the cross",
         body:
-          "A man who reads all of this and concludes he has been handed a license to be harsh has not read the rest of the New Testament. Headship in Scripture is defined by Christ, and Christ defines it by dying: 'Husbands, love your wives, even as Christ also loved the assembly, and gave himself up for it.' The one holding the authority is the one who goes first into the suffering. Peter adds that a husband lives with his wife 'according to knowledge, giving honor to the woman, as to the weaker vessel,' and warns that mistreating her will hinder his prayers. And Paul, in this same letter to this same church, insists that a husband has no authority over his own body either: 'The wife doesn't have authority over her own body, but the husband. Likewise also the husband doesn't have authority over his own body, but the wife.' Headship that does not look like the cross is not the headship Paul taught.",
+          "A man who reads all of this and concludes he has been handed a license to be harsh has not read the rest of the New Testament. Headship in Scripture is defined by Christ, and Christ defines it by dying: 'Husbands, love your wives, even as Christ also loved the assembly, and gave himself up for it.' The one holding the authority is the one who goes first into the suffering. Peter adds that a husband lives with his wife 'according to knowledge, giving honor to the woman, as to the weaker vessel,' and warns that mistreating her will hinder his prayers. Weaker vessel is honor language for the physically weaker party, and the command that surrounds it is honor, not dominance; the reason given is that the two are 'joint heirs of the grace of life.' And Paul, in this same letter to this same church, insists that a husband has no authority over his own body either: 'The wife doesn't have authority over her own body, but the husband. Likewise also the husband doesn't have authority over his own body, but the wife.' Headship that does not look like the cross is not the headship Paul taught. The household rules themselves, and what submission looks like when a husband is not following Christ, belong with the marriage question rather than here.",
         verses: ["Ephesians 5:25", "1 Peter 3:7", "1 Corinthians 7:4", "Colossians 3:19", "Ephesians 5:33"],
       },
     ],
-    keyVerses: ["1 Corinthians 11:3", "1 Corinthians 11:11-12", "1 Corinthians 14:37", "1 Timothy 2:12", "Ephesians 5:25"],
-    raises: ["does-god-have-one-plan-for-my-marriage", "does-god-still-speak-today", "what-does-it-mean-to-be-made-in-gods-image"],
+    keyVerses: ["1 Corinthians 11:3", "1 Corinthians 11:11-12", "1 Corinthians 14:31", "1 Corinthians 14:34", "1 Corinthians 14:36", "1 Timothy 2:12"],
+    raises: ["what-does-it-mean-that-the-women-were-told-to-keep-silent", "how-should-a-husband-and-wife-relate-in-marriage", "does-god-have-one-plan-for-my-marriage", "does-god-still-speak-today", "what-does-it-mean-to-be-made-in-gods-image"],
     followsFrom: ["what-is-the-spirits-role-in-public-worship", "what-does-a-church-need-from-its-leaders"],
-    related: ["what-is-the-spirits-role-in-public-worship", "what-does-a-church-need-from-its-leaders", "does-god-have-one-plan-for-my-marriage", "made-for-relationship"],
-    planned: ["How should a husband and wife relate in marriage?"],
+    related: ["what-does-it-mean-that-the-women-were-told-to-keep-silent", "how-should-a-husband-and-wife-relate-in-marriage", "what-is-the-spirits-role-in-public-worship", "what-does-a-church-need-from-its-leaders", "made-for-relationship"],
+    planned: [],
     order: 121,
+  },
+
+  // ------------------------------------------------------------------
+  // TRAIL: Worship (continued: the hard text on its own)
+  // ------------------------------------------------------------------
+  {
+    slug: "what-does-it-mean-that-the-women-were-told-to-keep-silent",
+    question: "What does it mean that the women were told to keep silent?",
+    category: "worship",
+    summary:
+      "One paragraph in 1 Corinthians 14 tells wives to keep silent in the assemblies, and read alone it sounds like a verdict on women. Set in its chapter it is narrower than that: the same word silences men twice, chapter 11 assumes women praying and prophesying, and the whole church is told to want the gift of prophecy. What the sentence stops is disputed, and the dispute is worth following rather than dodging.",
+    passages: [
+      {
+        book: "1 Corinthians",
+        chapter: 14,
+        title: "A meeting with several speakers",
+        lookFor:
+          "The rules around the hard sentence: two or three prophets, the others weighing, and everything done decently and in order.",
+        focus: "26-40",
+      },
+      {
+        book: "1 Corinthians",
+        chapter: 11,
+        title: "The chapter that assumes women praying out loud",
+        lookFor:
+          "Paul correcting how a woman prays and prophesies, never whether she may, and then denying that either sex is independent of the other.",
+        focus: "2-16",
+      },
+      {
+        book: "Genesis",
+        chapter: 2,
+        title: "The text Paul reaches for",
+        lookFor:
+          "The making of the woman, the helper who corresponds to him, and the one flesh that the New Testament keeps quoting.",
+        focus: "18-25",
+      },
+      {
+        book: "Genesis",
+        chapter: 3,
+        title: "The sentence that predicts domination",
+        lookFor:
+          "The judgment speech, where the man's rule over the woman is announced as a consequence rather than commanded as a pattern.",
+        focus: "8-19",
+      },
+    ],
+    points: [
+      {
+        heading: "The paragraph is about who speaks, when, in one room",
+        body:
+          "Set the sentence inside its unit. Paul is answering a practical question: what happens when the whole church comes together. The answer is an arrangement, not a free-for-all. 'When you come together, each one of you has a psalm, has a teaching, has a revelation, has another language, has an interpretation,' and the languages are limited to two or three, 'and let one interpret,' with silence where there is no interpreter. The prophets speak two or three, and 'let the others discern.' The paragraph ends on the same concern: 'Let all things be done decently and in order.' The word order there is sequence and decorum in a meeting, not rank among people, and it is the only place in these chapters where that word is used.",
+        verses: ["1 Corinthians 14:26", "1 Corinthians 14:27", "1 Corinthians 14:28", "1 Corinthians 14:29", "1 Corinthians 14:30", "1 Corinthians 14:33", "1 Corinthians 14:40"],
+      },
+      {
+        heading: "What the sentence says, and what the translation adds",
+        body:
+          "Here is the sentence as our translation prints it: 'let your wives keep silent in the assemblies, for it has not been permitted for them to speak; but let them be in subjection, as the law also says.' The next verse names the behavior: 'If they desire to learn anything, let them ask their own husbands at home, for it is shameful for a woman to chatter in the assembly.' Four details are easy to miss. The critical text of verse 34 has no word for your, so the oldest codices read the women; the Byzantine text behind our translation adds your, which is why it reads your wives. The verb behind has not been permitted is present tense and passive, it is not permitted, with no one named as the one who forbids. The verb behind chatter is the ordinary New Testament word for speaking, the same one verse 34 uses. And the appeal to the law names no passage: no Old Testament text tells women to be silent, and Paul calls Isaiah the law in verse 21, so the citation is looser than it looks. What follows is aimed at the congregation rather than at the wives: 'What? Was it from you that the word of God went out? Or did it come to you alone?' Then the paragraph is grounded in apostolic authority: 'the things which I write to you' are 'the commandment of the Lord.'",
+        verses: ["1 Corinthians 14:34", "1 Corinthians 14:35", "1 Corinthians 14:36", "1 Corinthians 14:37", "1 Corinthians 14:21"],
+      },
+      {
+        heading: "The four readings, and what each one costs",
+        body:
+          "The first reading takes the silence to cover the weighing of prophecy, the activity of verse 29: wives may prophesy, as chapter 11 assumes, but may not join in judging what is prophesied. Its strength is the context, and its cost is that the text says speak rather than judge, and that verse 35 names learning and asking rather than judging. The second reading takes a local disorder to be in view, wives interrupting the meeting with questions in a culture where a woman's public speech was itself counted a disgrace. Its strength is verse 35, and its cost is that the text never says only some women, or only some questions, were the problem. The third reading takes the verses as a later addition. Every Greek manuscript that contains this part of 1 Corinthians also contains them; the witnesses that differ, chiefly Western, among them D and 88* plus Old Latin and Ambrosiaster, put them after verse 40 instead, and Tertullian quotes them as Paul's around the year 200. The fourth reading takes them as the Corinthians' own position, quoted so that verse 36 can refute it. It has no quotation marker, and Origen, answering the objection from the prophesying women, did not read it that way: he argued that Philip's daughters did not speak in the assembly. The earliest readers we can consult took the sentence as a restriction, and none of them took it as a quotation.",
+        verses: ["1 Corinthians 14:29", "1 Corinthians 14:34", "1 Corinthians 14:35", "1 Corinthians 14:36", "1 Corinthians 11:5", "1 Timothy 2:12"],
+      },
+      {
+        heading: "What it cannot mean, on the canon's own evidence",
+        body:
+          "It cannot mean that women never speak in the church. Chapter 11 assumes women praying and prophesying and corrects only the manner, chapter 14 says 'you all can prophesy one by one, that all may learn, and all may be exhorted,' and it closes by telling the church to desire prophecy and not to forbid languages. Peter quotes Joel on the day the Spirit is poured out on sons and daughters, and Scripture names women who spoke for God: Deborah judged Israel, Anna spoke of Jesus to everyone looking for redemption, and Philip's four daughters prophesied. Nor can it mean that women are less able or less discerning: 'to each one is given the manifestation of the Spirit for the profit of all,' and discerning of spirits is a gift distributed as the Spirit wills, with no sex attached. It cannot mean that women are more easily deceived as a class, since Paul fears the same deception for the whole congregation and warns the Corinthians that the serpent might corrupt their minds. And it cannot mean that women are worth less: 'male and female he created them' in His image, 'there is neither male nor female; for you are all one in Christ Jesus,' and wives are 'joint heirs of the grace of life.'",
+        verses: ["1 Corinthians 11:5", "1 Corinthians 14:26", "1 Corinthians 14:31", "1 Corinthians 14:39", "Acts 2:17-18", "Judges 4:4", "Luke 2:36-38", "Acts 21:9", "1 Corinthians 12:7", "1 Corinthians 12:10", "1 Corinthians 12:11", "2 Corinthians 11:3", "Genesis 1:27", "Galatians 3:28", "1 Peter 3:7"],
+      },
+      {
+        heading: "How to hold a text that has been used to wound",
+        body:
+          "Say the harm first, because it is real: this sentence has been used to silence, shame, and dismiss women, and no reading of it makes that misuse into interpretation. Then say plainly what is not being claimed, because silence lets a reader infer the worst. Then the context above, and then the cross. What the paragraph does establish is a real stop on some speech in the assembly, spoken with the Lord's authority, and what it does not establish is any verdict on a woman's mind, gift, or worth. The chapter's own balance is the way to hold it: 'Don't despise prophesies,' and 'Test all things, and hold firmly that which is good.' Verse 36 forbids using the passage to dominate, since the word of God did not start with us; verse 37 forbids dismissing it, since Paul writes as the Lord's command. The office that is answerable for doctrine is a separate question, and the household rules are a separate question again; both have their own studies.",
+        verses: ["1 Thessalonians 5:20", "1 Thessalonians 5:21", "1 Corinthians 14:36", "1 Corinthians 14:37", "1 Corinthians 14:40", "Ephesians 5:25"],
+      },
+    ],
+    keyVerses: ["1 Corinthians 14:34", "1 Corinthians 14:35", "1 Corinthians 14:36", "1 Corinthians 11:5", "1 Corinthians 14:31"],
+    raises: ["does-god-still-speak-today", "what-is-the-spirits-role-in-public-worship"],
+    followsFrom: ["what-is-paul-saying-about-men-and-women-in-the-church"],
+    related: ["what-is-paul-saying-about-men-and-women-in-the-church", "what-is-the-spirits-role-in-public-worship", "does-god-still-speak-today"],
+    planned: [],
+    order: 122,
   },
 
   // ------------------------------------------------------------------

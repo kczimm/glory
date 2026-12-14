@@ -245,6 +245,12 @@ For the full authoring procedure and the list of traps that only fail late
 the audio side effects of editing `raises`), see
 `.agents/skills/glory-study/SKILL.md`.
 
+Quotation is checked mechanically; meaning is not. To audit whether a study's
+sentences actually match the verses they cite, and to keep contested passages
+from being asserted as settled, use `.agents/skills/glory-scripture-audit/SKILL.md`
+(claim inventory, the five claim classes, the doctrine ledger, and the failure
+modes that surfaced in the 1 Corinthians 14 rewrite).
+
 ### The knowledge graph
 
 Beyond questions, Glory has **typed cross-reference edges between verses**

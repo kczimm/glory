@@ -473,6 +473,48 @@ export const background: Record<string, ChapterBackground> = {
     ],
   },
 
+  "1 Corinthians 14": {
+    setting:
+      "Paul writes from Ephesus in the early fifties to a church proud of its spiritual gifts and full of questions for him. First Corinthians 12 and 13 have sorted the gifts and named love as the way; this chapter answers the congregation's own question about tongues and prophecy by turning the comparison into practice for the gathering. The church meets in a house, everyone arrives with something to contribute, and visitors can walk in, so the meeting itself is the subject.",
+    genre:
+      "Epistle, and a single argument in two movements. Verses 1 through 25 compare tongues and prophecy by their effect on the assembly, and verses 26 through 40 turn the comparison into rules for the meeting: how many may speak, who interprets, and when someone must yield. It ends with the summary that “all things be done decently and in order.”",
+    terms: [
+      {
+        term: "keep silent",
+        original: "sigaō",
+        gloss: "stop speaking",
+        note: "The same imperative silences the tongue-speaker who has no interpreter in verse 28 and the prophet interrupted by another revelation in verse 30. Both stops are specific and situational, so the verb does not by itself mean a permanent gag.",
+      },
+      {
+        term: "discern",
+        original: "diakrinō",
+        gloss: "weigh, sift",
+        note: "Weighing prophecy is a congregational task here, done by the others after the prophets speak. That is why the later sentence about wives is argued over: whether the weighing is open to them.",
+      },
+      {
+        term: "in order",
+        original: "kata taxin",
+        gloss: "in arrangement, by sequence",
+        note: "This is the arrangement of the meeting, its sequence and decorum, not a rank among people. The same verse supplies the summary, and the chapter's earlier rules are what it summarizes.",
+      },
+      {
+        term: "subjection",
+        original: "hypotassō",
+        gloss: "be placed under",
+        note: "The verb has no stated object in verse 34: the text does not say to whom they are subject, which is one of the open questions in the paragraph.",
+      },
+    ],
+    reception:
+      "Chrysostom read the silence as a general rule for women's speech in the assembly. Origen took a different route to the same conclusion, answering the objection from the prophesying women by denying that the daughters of Philip spoke in the congregation. Modern readers divide four ways: the silence concerns the weighing of prophecy, a local disruption, a quotation refuted in verse 36, or a later addition. All four are argued, and no Greek manuscript omits the verses, though Western witnesses relocate them after verse 40.",
+    sources: [
+      "1 Corinthians 14:1-40 (WEB)",
+      "1 Corinthians 11:2-16 (WEB)",
+      "BDAG, s.v. sigaō, diakrinō, hypotassō",
+      "Chrysostom, Homilies on 1 Corinthians 37",
+      "Origen, Fragments on 1 Corinthians 36",
+    ],
+  },
+
   "1 Corinthians 15": {
     setting:
       "Paul writes from Ephesus in the early fifties to a church he founded and that now doubts the resurrection of the dead. This is his longest single argument, moving from the tradition he received, to the witnesses, to the body of the resurrection, to the final victory.",
