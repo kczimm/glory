@@ -588,8 +588,8 @@ export const questions: Question[] = [
       {
         heading: "Faith is trust, not mere agreement",
         body:
-          "Even demons believe God exists; they shudder. Saving faith is not intellectual assent; it is the trust of the whole heart. 'Whoever believes in him should not perish, but have eternal life.' Believe, and the life is already yours.",
-        verses: ["John 3:16", "Acts 16:31", "John 6:47"],
+          "Even the demons believe: 'The demons also believe, and shudder.' Saving faith is not intellectual assent; it is the trust of the whole heart. 'Whoever believes in him should not perish, but have eternal life.' Believe, and the life is already yours.",
+        verses: ["John 3:16", "Acts 16:31", "John 6:47", "James 2:19"],
       },
       {
         heading: "It begins with repentance: turning to God",
@@ -1211,7 +1211,7 @@ export const questions: Question[] = [
       {
         heading: "The fruit is the goal of the gifts",
         body:
-          "The Spirit's gifts build the church, and the Spirit's fruit in your character, love, joy, peace, patience, kindness, goodness, faith, gentleness, self-control, shows Christ. 'Earnestly desire the best gifts,' Paul says, and then shows the way that is still more excellent: love.",
+          "The Spirit's gifts build the church, and the Spirit's fruit in your character, love, joy, peace, patience, kindness, goodness, faith, gentleness, self-control, shows Christ. 'Earnestly desire the best gifts,' Paul says, and then turns from the list to the way that excels them: love.",
         verses: ["Galatians 5:22-23", "1 Corinthians 12:31", "Romans 12:6-8"],
       },
     ],
@@ -1749,7 +1749,7 @@ export const questions: Question[] = [
       {
         heading: "It is for everyone",
         body:
-          "The gospel is 'the power of God for salvation for everyone who believes.' God did not send the Son into the world to condemn the world, but that the world through Him might be saved. It is good news for all: the worst and the best alike.",
+          "The gospel is 'the power of God for salvation for everyone who believes.' 'God didn't send his Son into the world to judge the world, but that the world should be saved through him.' It is good news for all: the worst and the best alike.",
         verses: ["Romans 1:16", "John 3:17", "1 Timothy 2:4"],
       },
     ],
@@ -1877,7 +1877,7 @@ export const questions: Question[] = [
       {
         heading: "Its ground is Christ, not our record",
         body:
-          "We are 'justified freely by his grace through the redemption that is in Christ Jesus.' God set Him forth as a propitiation, and 'being now justified by his blood, we will be saved from God's wrath through him.' The basis is the blood and righteousness of Christ, not anything in us.",
+          "We are 'justified freely by his grace through the redemption that is in Christ Jesus.' 'Whom God sent to be an atoning sacrifice,' and 'being now justified by his blood, we will be saved from God's wrath through him.' The basis is the blood and righteousness of Christ, not anything in us.",
         verses: ["Romans 3:24-25", "Romans 5:9", "2 Corinthians 5:21"],
       },
       {
@@ -2184,7 +2184,7 @@ export const questions: Question[] = [
       {
         heading: "He works all things according to His will",
         body:
-          "We were 'foreordained according to the purpose of him who works all things after the counsel of his will.' From Him and through Him and to Him are all things; the whole course of history answers to His purpose.",
+          "We were 'foreordained according to the purpose of him who works all things after the counsel of his will.' 'For of him, and through him, and to him, are all things'; the whole course of history answers to His purpose.",
         verses: ["Ephesians 1:11", "Romans 11:36", "Proverbs 21:1"],
       },
       {
@@ -2260,19 +2260,19 @@ export const questions: Question[] = [
       {
         heading: "His will for your character is clear",
         body:
-          "'This is the will of God: your sanctification.' Rejoice always, pray without ceasing, give thanks in all circumstances: 'for this is the will of God in Christ Jesus toward you.' Much of what we call guidance is simply obedience to what God has already plainly commanded.",
+          "'This is the will of God: your sanctification.' 'Rejoice always. Pray without ceasing. In everything give thanks, for this is the will of God in Christ Jesus toward you.' Much of what we call guidance is simply obedience to what God has already plainly commanded.",
         verses: ["1 Thessalonians 4:3", "1 Thessalonians 5:16-18", "1 Peter 2:15"],
       },
       {
         heading: "Be transformed, and you will discern it",
         body:
-          "Don't be conformed to this world, but be transformed by the renewing of your mind, 'that you may prove what is the good, well-pleasing, and perfect will of God.' The mind renewed by the Spirit and the Word is the mind that learns to sense God's direction.",
+          "'Don't be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.' The mind renewed by the Spirit and the Word is the mind that learns to sense God's direction.",
         verses: ["Romans 12:2", "Psalm 25:12", "Colossians 1:9"],
       },
       {
         heading: "Ask for wisdom: He gives it generously",
         body:
-          "'If any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.' Trust in the Lord with all your heart, lean not on your own understanding; in all your ways acknowledge Him, and He will make your paths straight.",
+          "'If any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.' 'Trust in Yahweh with all your heart, and don't lean on your own understanding.' In all your ways acknowledge Him, and He will make your paths straight.",
         verses: ["James 1:5", "Proverbs 3:5-6", "Proverbs 16:3"],
       },
       {
@@ -2318,7 +2318,7 @@ export const questions: Question[] = [
       },
       {
         heading: "Pray with thanksgiving, and peace guards your heart",
-        body: "In everything, by prayer and supplication with thanksgiving, let your requests be made known to God, and the peace of God, which surpasses all understanding, will guard your hearts and minds in Christ Jesus.",
+        body: "'In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.'",
         verses: ["Philippians 4:6-7", "1 Thessalonians 5:17-18"],
       },
       {
@@ -2348,12 +2348,12 @@ export const questions: Question[] = [
     points: [
       {
         heading: "It starts with God, not us",
-        body: "Our Father in heaven, hallowed be your name. We come as children to a Father, and we begin with His glory, not our agenda. Prayer puts God first, and then everything else falls into place.",
+        body: "'Our Father in heaven, may your name be kept holy.' We come as children to a Father, and we begin with His glory, not our agenda. Prayer puts God first, and then everything else falls into place.",
         verses: ["Matthew 6:9", "John 17:1"],
       },
       {
         heading: "His kingdom and His will come first",
-        body: "Your kingdom come, your will be done, on earth as it is in heaven. Prayer aligns us with God's purposes before it asks anything for ourselves, and Jesus Himself modeled it in the garden: not my will, but yours.",
+        body: "'Let your Kingdom come. Let your will be done, as in heaven, so on earth.' Prayer aligns us with God's purposes before it asks anything for ourselves, and Jesus Himself modeled it in the garden: 'not what I desire, but what you desire.'",
         verses: ["Matthew 6:10", "Matthew 26:39"],
       },
       {
@@ -2368,7 +2368,7 @@ export const questions: Question[] = [
       },
       {
         heading: "Deliverance and praise",
-        body: "Lead us not into temptation, but deliver us from evil, for yours is the kingdom, the power, and the glory. It ends where it began: with God. He is able to keep us, and to Him belongs the praise.",
+        body: "'Bring us not into temptation, but deliver us from the evil one. For yours is the Kingdom, the power, and the glory forever. Amen.' It ends where it began: with God. He is able to keep us, and to Him belongs the praise.",
         verses: ["Matthew 6:13", "1 Corinthians 10:13"],
       },
     ],
@@ -2410,7 +2410,7 @@ export const questions: Question[] = [
       },
       {
         heading: "Faith and persistence are the posture",
-        body: "Let him ask in faith, without doubting. Whatever you ask in prayer, believe that you have received it, and it will be yours. We keep what we ask in alignment with God's revealed will, and we ask in faith, because He rewards those who seek Him.",
+        body: "Let him ask in faith, without doubting. Whatever you ask in prayer, believe that you have received it, and it will be yours. Whatever we ask, we receive from him, 'because we keep his commandments and do the things that are pleasing in his sight,' so let him 'ask in faith, without any doubting.'",
         verses: ["James 1:6-7", "Mark 11:24", "1 John 3:22"],
       },
     ],
@@ -2437,17 +2437,17 @@ export const questions: Question[] = [
     points: [
       {
         heading: "Silence is not absence; the Psalms say so",
-        body: "How long, Lord? Will you forget me forever? Even the psalmist felt God's distance. But the psalm does not end in the silence; it ends in trust: I have trusted in your loving kindness; my heart will rejoice in your salvation.",
+        body: "'How long, Yahweh? Will you forget me forever?' Even the psalmist felt God's distance. But the psalm does not end in the silence; it ends in trust: 'But I trust in your loving kindness. My heart rejoices in your salvation.'",
         verses: ["Psalm 13:1-2", "Psalm 13:5-6", "Psalm 22:1-2"],
       },
       {
         heading: "Sometimes the answer is wait, or no, I have something better",
-        body: "The vision awaits its appointed time; though it tarries, wait for it, for it will surely come. Paul asked three times to remove the thorn, and the answer was: my grace is sufficient for you. A no can be a deeper yes.",
+        body: "'The vision is yet for the appointed time, and it hurries toward the end, and won't prove false. Though it takes time, wait for it; because it will surely come. It won't delay.' Paul asked three times to remove the thorn, and the answer was: my grace is sufficient for you. A no can be a deeper yes.",
         verses: ["Habakkuk 2:3", "2 Corinthians 12:8-9", "Isaiah 55:8-9"],
       },
       {
         heading: "Delay grows faith and purifies desire",
-        body: "Wait for the Lord; be strong, and let your heart take courage. The testing of your faith produces steadfastness, so that you may be perfect and complete. God often works in the waiting, not just in the answer.",
+        body: "'Wait for Yahweh. Be strong, and let your heart take courage.' 'The testing of your faith produces endurance. Let endurance have its perfect work, that you may be perfect and complete, lacking in nothing.' God often works in the waiting, not just in the answer.",
         verses: ["Psalm 27:14", "James 1:2-4", "1 Peter 1:6-7"],
       },
       {
@@ -2482,7 +2482,7 @@ export const questions: Question[] = [
     points: [
       {
         heading: "Scripture claims to be God's word",
-        body: "All Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for training in righteousness. No prophecy of Scripture came by the will of man, but men spoke from God, being carried along by the Holy Spirit.",
+        body: "'Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness.' No prophecy of Scripture came by the will of man, but men spoke from God, being carried along by the Holy Spirit.",
         verses: ["2 Timothy 3:16-17", "2 Peter 1:20-21"],
       },
       {
@@ -2492,7 +2492,7 @@ export const questions: Question[] = [
       },
       {
         heading: "Its testimony is coherent and true",
-        body: "The law of the Lord is perfect, restoring the soul; the testimony of the Lord is sure, making wise the simple. The words of the Lord are pure words, like silver refined in a furnace. Every word of God proves true.",
+        body: "The law of the Lord is perfect, restoring the soul; the testimony of the Lord is sure, making wise the simple. 'Yahweh's words are flawless words, as silver refined in a clay furnace.' Every word of God proves true.",
         verses: ["Psalm 19:7-9", "Psalm 12:6", "Proverbs 30:5"],
       },
       {
@@ -2524,27 +2524,27 @@ export const questions: Question[] = [
     points: [
       {
         heading: "Read to know the God who speaks",
-        body: "You search the Scriptures because you think that in them you have eternal life, and these are they which testify about me. Jesus is the goal of the Book. Open my eyes, that I may see wonderful things out of your law.",
-        verses: ["John 5:39", "Psalm 119:18"],
+        body: "'You search the Scriptures, because you think that in them you have eternal life; and these are they which testify about me. Yet you will not come to me, that you may have life.' Jesus is the goal of the Book. 'Open my eyes, that I may see wondrous things out of your law.'",
+        verses: ["John 5:39-40", "Psalm 119:18"],
       },
       {
         heading: "Come with humility and prayer",
-        body: "If any of you lacks wisdom, let him ask of God, who gives generously to all. Be diligent to present yourself approved to God, a worker who doesn't need to be ashamed, rightly handling the word of truth.",
+        body: "'If any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach; and it will be given to him.' 'Give diligence to present yourself approved by God, a workman who doesn't need to be ashamed, properly handling the Word of Truth.'",
         verses: ["James 1:5", "2 Timothy 2:15", "Psalm 119:105"],
       },
       {
         heading: "Look for Jesus on every page",
-        body: "Beginning with Moses and all the prophets, Jesus explained to them what was in all the Scriptures concerning Himself. The prophets searched and inquired carefully about this salvation that was to come, revealed in Christ.",
+        body: "'Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself.' 'Concerning this salvation, the prophets sought and searched diligently, who prophesied of the grace that would come to you,' grace now revealed in Christ.",
         verses: ["Luke 24:27", "1 Peter 1:10-12", "Colossians 1:28"],
       },
       {
         heading: "Be a Berean: search and verify",
-        body: "The Bereans received the word with all eagerness, examining the Scriptures daily to see whether these things were so. Test all things; hold fast that which is good. What you hear from any teacher is checked against the Word.",
+        body: "The Bereans 'received the word with all readiness of the mind, examining the Scriptures daily to see whether these things were so.' 'Test all things, and hold firmly that which is good.' What you hear from any teacher is checked against the Word.",
         verses: ["Acts 17:11", "1 Thessalonians 5:21", "2 Timothy 3:16"],
       },
       {
         heading: "Do what it says",
-        body: "Be doers of the word, and not hearers only, deceiving your own selves. The blessing is not in the reading but in the doing, for blessed are those who hear the word of God and keep it.",
+        body: "'But be doers of the word, and not only hearers, deluding your own selves.' The blessing is not in the reading but in the doing, for 'blessed are those who hear the word of God, and keep it.'",
         verses: ["James 1:22-25", "Luke 11:28", "John 14:21"],
       },
     ],
@@ -2571,8 +2571,8 @@ export const questions: Question[] = [
     points: [
       {
         heading: "Jesus said the Scriptures are about Him",
-        body: "You search the Scriptures, and these are they which testify about me. Beginning from Moses and all the prophets, He interpreted the things concerning Himself, and He said everything written about Him must be fulfilled.",
-        verses: ["John 5:39", "Luke 24:27", "Luke 24:44"],
+        body: "Jesus said, 'You search the Scriptures, because you think that in them you have eternal life; and these are they which testify about me. Yet you will not come to me, that you may have life.' Beginning from Moses and all the prophets, He interpreted the things concerning Himself, and He said everything written about Him must be fulfilled.",
+        verses: ["John 5:39-40", "Luke 24:27", "Luke 24:44"],
       },
       {
         heading: "The Old Testament promised Him",
@@ -2603,7 +2603,7 @@ export const questions: Question[] = [
     question: "What are the greatest promises God made before Christ?",
     category: "word-of-god",
     summary:
-      "God did not wait until Bethlehem to start promising. In Eden He promised an offspring who would crush the serpent; to Abraham He swore a seed and a blessing for every family on earth; through Moses He promised a prophet like Moses; to David He swore an eternal throne; and through the prophets He promised a new covenant, a new heart, His own Spirit, and a servant who would carry sin away. Every one of those promises finds its yes in Christ, which is why the New Testament keeps reporting that the old promises were kept in Him.",
+      "God did not wait until Bethlehem to start promising. In Eden He promised an offspring who would bruise the serpent; to Abraham He swore a seed and a blessing for every family on earth; through Moses He promised a prophet like Moses; to David He swore an eternal throne; and through the prophets He promised a new covenant, a new heart, His own Spirit, and a servant who would carry sin away. Every one of those promises finds its yes in Christ, which is why the New Testament keeps reporting that the old promises were kept in Him.",
     passages: [
       {
         book: "Genesis",
@@ -2702,7 +2702,7 @@ export const questions: Question[] = [
       },
       {
         heading: "God's gifts are given for the church",
-        body: "As each has received a gift, use it to serve one another, as good stewards of God's varied grace. To each is given the manifestation of the Spirit for the common good. Your gift was given to build the body, not to sit unused.",
+        body: "As each has received a gift, use it to serve one another, as good stewards of God's varied grace. 'But to each one is given the manifestation of the Spirit for the profit of all.' Your gift was given to build the body, not to sit unused.",
         verses: ["1 Peter 4:10", "1 Corinthians 12:7", "Ephesians 4:12"],
       },
       {
@@ -2734,12 +2734,12 @@ export const questions: Question[] = [
     points: [
       {
         heading: "Jesus commanded it",
-        body: "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit. The early church obeyed immediately, baptizing three thousand on the day of Pentecost, and the Ethiopian asked for baptism the moment he believed.",
+        body: "Jesus sent His church: 'make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.' The early church obeyed immediately, baptizing three thousand on the day of Pentecost, and the Ethiopian asked for baptism the moment he believed.",
         verses: ["Matthew 28:19", "Acts 2:41", "Acts 8:36", "Acts 8:38"],
       },
       {
         heading: "It pictures union with Christ",
-        body: "We who were baptized into Christ Jesus were baptized into his death, so that just as Christ was raised from the dead, we too might walk in newness of life. It is the visible picture of dying with Him and rising with Him.",
+        body: "Baptism joins us to Christ's own death and rising: we die with Him, are buried with Him, and rise with Him to live new lives. It is the visible picture of dying with Him and rising with Him.",
         verses: ["Romans 6:3-5", "Colossians 2:12", "Galatians 3:27"],
       },
       {
@@ -2820,17 +2820,17 @@ export const questions: Question[] = [
     points: [
       {
         heading: "To be absent from the body is to be at home with the Lord",
-        body: "We are always confident, and are willing rather to be absent from the body and at home with the Lord. For me to live is Christ, and to die is gain: my desire is to depart and be with Christ, which is far better.",
+        body: "'We are courageous, I say, and are willing rather to be absent from the body, and to be at home with the Lord.' 'For to me to live is Christ, and to die is gain': 'having the desire to depart and be with Christ, which is far better.'",
         verses: ["2 Corinthians 5:6-8", "Philippians 1:21-23"],
       },
       {
         heading: "Christ holds His own through death",
-        body: "I am the resurrection and the life. Whoever believes in me will live even if he dies. Jesus told the dying thief, today you will be with me in paradise, and He told His disciples, I go to prepare a place for you.",
+        body: "'I am the resurrection and the life. He who believes in me will still live, even if he dies. Whoever lives and believes in me will never die.' Jesus told the dying thief, 'today you will be with me in Paradise,' and He told His disciples, 'I am going to prepare a place for you.'",
         verses: ["John 11:25-26", "Luke 23:43", "John 14:2-3"],
       },
       {
         heading: "Death is not the end of the body; the resurrection is coming",
-        body: "We will all be changed, in a moment, in the twinkling of an eye, at the last trumpet, and the dead will be raised imperishable. God will bring with Jesus those who have fallen asleep in him. The body is not abandoned forever.",
+        body: "'We will all be changed, in a moment, in the twinkling of an eye, at the last trumpet… and the dead will be raised incorruptible, and we will be changed.' 'Even so God will bring with him those who have fallen asleep in Jesus.' The body is not abandoned forever.",
         verses: ["1 Corinthians 15:51-53", "1 Thessalonians 4:14", "Romans 8:11"],
       },
       {
@@ -2919,7 +2919,7 @@ export const questions: Question[] = [
       },
       {
         heading: "It means death is truly defeated",
-        body: "Death is swallowed up in victory. O death, where is your sting? The sting of death is sin, and the power of sin is the law, but thanks be to God, who gives us the victory through our Lord Jesus Christ. The last enemy is undone.",
+        body: "'Death is swallowed up in victory. Death, where is your sting? Hades, where is your victory? The sting of death is sin, and the power of sin is the law. But thanks be to God, who gives us the victory through our Lord Jesus Christ.' The last enemy is undone.",
         verses: ["1 Corinthians 15:54-57", "1 Corinthians 15:26", "Revelation 21:4"],
       },
     ],
@@ -2951,7 +2951,7 @@ export const questions: Question[] = [
       },
       {
         heading: "God Himself will dwell with His people",
-        body: "Behold, the tabernacle of God is with men, and he will dwell with them, and they will be his people. The Lord God Almighty and the Lamb are its temple, and the glory of God gives it light. The presence of God is the joy of the new creation.",
+        body: "'Behold, God's dwelling is with people, and he will dwell with them, and they will be his people.' The Lord God Almighty and the Lamb are its temple, and the glory of God gives it light. The presence of God is the joy of the new creation.",
         verses: ["Revelation 21:3", "Revelation 21:22-23", "Zechariah 14:9"],
       },
       {
@@ -2991,7 +2991,7 @@ export const questions: Question[] = [
     points: [
       {
         heading: "Humanity was created to mirror God",
-        body: "Let us make man in our image, after our likeness, and let them have dominion. Male and female he created them. You crowned him with glory and honor and made him ruler over the works of your hands. We were made to reflect God and represent Him on earth.",
+        body: "'Let us make man in our image, after our likeness: and let them have dominion.' 'Male and female he created them.' 'You have made him a little lower than God, and crowned him with glory and honor. You make him ruler over the works of your hands.' We were made to reflect God and represent Him on earth.",
         verses: ["Genesis 1:26-27", "Psalm 8:5-6", "Genesis 2:7"],
       },
       {
@@ -3001,7 +3001,7 @@ export const questions: Question[] = [
       },
       {
         heading: "The image is marred by sin, not erased",
-        body: "All have sinned and fall short of the glory of God, and the fall distorted but did not destroy the image. God made mankind upright, but they have sought out many schemes. Even fallen humanity still bears the imprint and the dignity.",
+        body: "'All have sinned, and fall short of the glory of God,' and the fall distorted but did not destroy the image. 'God made man upright; but they search for many schemes.' Even fallen humanity still bears the imprint and the dignity.",
         verses: ["Romans 3:23", "Genesis 3:6-7", "Ecclesiastes 7:29"],
       },
       {
@@ -3033,22 +3033,22 @@ export const questions: Question[] = [
     points: [
       {
         heading: "Sin is lawlessness and falling short",
-        body: "Sin is lawlessness: transgression of God's revealed will. All have sinned and fall short of the glory of God. Whoever knows the right thing to do and does not do it, for him it is sin: sin is both what we do against God and what we refuse to do for Him.",
+        body: "'Sin is lawlessness': transgression of God's revealed will. 'All have sinned, and fall short of the glory of God.' 'To him therefore who knows to do good, and doesn't do it, to him it is sin': sin is both what we do against God and what we refuse to do for Him.",
         verses: ["1 John 3:4", "Romans 3:23", "James 4:17"],
       },
       {
         heading: "It entered through one man's disobedience",
-        body: "Through one man sin entered into the world, and death through sin, and so death passed to all men, because all sinned. The woman saw that the tree was desirable, and she took it and gave it to her husband, and he ate; the disobedience Paul counts in this same letter is Adam's, and death came through him.",
+        body: "'As sin entered into the world through one man, and death through sin; and so death passed to all men, because all sinned.' The woman wanted what the tree offered, took its fruit, and gave some to her husband, and he ate; the disobedience Paul counts in this same letter is Adam's, and death came through him.",
         verses: ["Romans 5:12", "Genesis 3:6-7", "Romans 5:19"],
       },
       {
         heading: "Its wages are death and separation",
-        body: "The wages of sin is death. Your iniquities have separated you from your God, and your sins have hidden his face from you. You were dead in your trespasses and sins, children of wrath. Sin is not a small thing; it is cosmic rebellion with cosmic cost.",
+        body: "'The wages of sin is death.' 'Your iniquities have separated between you and your God, and your sins have hidden his face from you.' You were 'dead in transgressions and sins,' by nature 'children of wrath.' Sin is not a small thing; it is cosmic rebellion with cosmic cost.",
         verses: ["Romans 6:23", "Isaiah 59:2", "Ephesians 2:1-3"],
       },
       {
         heading: "But grace abounded more",
-        body: "Where sin increased, grace abounded all the more, so that grace might reign through righteousness to eternal life through Jesus Christ our Lord. If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness. There is no condemnation for those in Christ.",
+        body: "'Where sin abounded, grace abounded more exceedingly,' 'that as sin reigned in death, even so grace might reign through righteousness to eternal life through Jesus Christ our Lord.' 'If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness.' 'There is therefore now no condemnation to those who are in Christ Jesus.'",
         verses: ["Romans 5:20-21", "1 John 1:9", "Romans 8:1"],
       },
     ],
@@ -3075,22 +3075,22 @@ export const questions: Question[] = [
     points: [
       {
         heading: "Two natures at war",
-        body: "The flesh lusts against the Spirit, and the Spirit against the flesh, for these are contrary to one another. The mind of the flesh is death, but the mind of the Spirit is life and peace. Every believer knows the conflict from the inside.",
+        body: "'The flesh lusts against the Spirit, and the Spirit against the flesh; and these are contrary to one another, that you may not do the things that you desire.' 'For the mind of the flesh is death, but the mind of the Spirit is life and peace.' Every believer knows the conflict from the inside.",
         verses: ["Galatians 5:17", "Romans 8:6-8"],
       },
       {
         heading: "The works of the flesh",
-        body: "The works of the flesh are obvious: sexual immorality, idolatry, strife, jealousy, outbursts of anger, and the like. I warn you, as I did before, that those who practice such things will not inherit the kingdom of God. Paul names them so we can recognize the enemy.",
+        body: "'Now the works of the flesh are obvious, which are: adultery, sexual immorality, uncleanness, lustfulness, idolatry, sorcery, hatred, strife, jealousies, outbursts of anger, rivalries, divisions, heresies, envyings, murders, drunkenness, orgies, and things like these; of which I forewarn you, even as I also forewarned you, that those who practice such things will not inherit the Kingdom of God.' Paul names them so we can recognize the enemy.",
         verses: ["Galatians 5:19-21", "Mark 7:21-23", "1 Corinthians 6:9-10"],
       },
       {
         heading: "The fruit of the Spirit",
-        body: "The fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, self-control. Against such things there is no law. This is what the Spirit grows in a life that abides in Christ.",
+        body: "'But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law.' This is what the Spirit grows in a life that abides in Christ.",
         verses: ["Galatians 5:22-23", "John 15:4-5"],
       },
       {
         heading: "The battle is won by walking in the Spirit",
-        body: "Walk by the Spirit, and you will not fulfill the lust of the flesh. By the Spirit put to death the deeds of the body, and you will live. If anyone is in Christ, he is a new creation; the old things have passed away. The victory is His work in us.",
+        body: "'But I say, walk by the Spirit, and you won't fulfill the lust of the flesh.' 'If by the Spirit you put to death the deeds of the body, you will live.' 'If anyone is in Christ, he is a new creation. The old things have passed away.' The victory is His work in us.",
         verses: ["Galatians 5:16", "Romans 8:13", "2 Corinthians 5:17"],
       },
     ],
@@ -4051,7 +4051,7 @@ export const questions: Question[] = [
       {
         heading: "It is dressed in Christ's character, and it gets back up",
         body:
-          "Paul names the new clothes: compassion, kindness, humility, gentleness, patience, and, over them all, love. He puts away bitterness and slander, and he both receives and gives forgiveness: 'as Christ forgave you, so you also do.' And when a believer falls, the new life does not end: he who confesses is forgiven and cleansed. A righteous man falls seven times and rises again, and every morning God's mercies are new.",
+          "Paul names the new clothes: 'a heart of compassion, kindness, lowliness, humility, and perseverance,' and, over them all, love. He puts away bitterness and slander, and he both receives and gives forgiveness: 'as Christ forgave you, so you also do.' And when a believer falls, the new life does not end: he who confesses is forgiven and cleansed. A righteous man falls seven times and rises again, and every morning God's mercies are new.",
         verses: ["Colossians 3:12-14", "Ephesians 4:29", "Ephesians 4:31-32", "1 John 1:7-9", "Proverbs 24:16", "Lamentations 3:22-23"],
       },
     ],
@@ -4466,7 +4466,7 @@ export const questions: Question[] = [
       {
         heading: "Freedom is for love, not from love",
         body:
-          "The freedom grace gives is freedom to love, not freedom from God. Paul says you were called to freedom; only do not use your freedom to indulge the flesh, but through love serve one another. Peter echoes it: live as free people, 'and not using your freedom for a cloak of wickedness, but as bondservants of God.' Paul adds a guardrail: 'all things are lawful for me,' but not all things are expedient, and he will not be brought under the power of anything. The freest man in the world is the one who is free to serve.",
+          "The freedom grace gives is freedom to love, not freedom from God. Paul says, 'For you, brothers, were called for freedom. Only don't use your freedom for gain to the flesh, but through love be servants to one another.' Peter echoes it: live as free people, 'and not using your freedom for a cloak of wickedness, but as bondservants of God.' Paul adds a guardrail: 'all things are lawful for me,' but not all things are expedient, and he will not be brought under the power of anything. The freest man in the world is the one who is free to serve.",
         verses: ["Galatians 5:13", "1 Peter 2:16", "1 Corinthians 6:12"],
       },
       {
@@ -4537,7 +4537,7 @@ export const questions: Question[] = [
       {
         heading: "Left to our own record, we stand condemned",
         body:
-          "The account we bring to God on our own is a debt, not an asset: all have sinned and fall short of His glory, and the wages of sin is death. If we are judged on what we have done, no one is righteous, no not one. The clearing of that record is not something we can achieve; it must be done for us.",
+          "The account we bring to God on our own is a debt, not an asset: all have sinned and fall short of His glory, and the wages of sin is death. If we are judged on what we have done, 'There is no one righteous; no, not one.' The clearing of that record is not something we can achieve; it must be done for us.",
         verses: ["Romans 3:23", "Romans 6:23", "Romans 3:10"],
       },
       {
@@ -4782,7 +4782,7 @@ export const questions: Question[] = [
       {
         heading: "God draws near to the broken",
         body:
-          "The psalmist says it plainly: 'Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit.' God does not wait for you to be whole before He comes close; He is nearest when you are most broken. He heals the broken in heart and binds up their wounds, and He says He dwells with the contrite and humble to revive their spirit.",
+          "The psalmist says it plainly: 'Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit.' God does not wait for you to be whole before He comes close; He is nearest when you are most broken. 'He heals the broken in heart, and binds up their wounds,' and He says He dwells with the contrite and humble to revive their spirit.",
         verses: ["Psalm 34:18", "Psalm 147:3", "Isaiah 57:15"],
       },
       {
@@ -4806,7 +4806,7 @@ export const questions: Question[] = [
       {
         heading: "He is working it toward good, and one day He will wipe every tear",
         body:
-          "For those who love God, all things work together for good, even the things that feel nothing like good today. God is 'the Father of mercies and God of all comfort; who comforts us in all our affliction' so that we can comfort others. And the end is not vague; it is a promise: 'He will wipe away from them every tear from their eyes... The first things have passed away.' Even on the darkest day, He does not cast off forever; though He cause grief, He will have compassion, and He does not afflict willingly. Courage: in the world you have trouble, but He has overcome the world.",
+          "For those who love God, all things work together for good, even the things that feel nothing like good today. God is 'the Father of mercies and God of all comfort; who comforts us in all our affliction' so that we can comfort others. And the end is not vague; it is a promise: 'He will wipe away from them every tear from their eyes... The first things have passed away.' Even on the darkest day, He does not cast off forever; though He cause grief, He will have compassion, and He does not afflict willingly. Courage: 'In the world you have oppression; but cheer up! I have overcome the world.'",
         verses: ["Romans 8:28", "2 Corinthians 1:3-4", "Revelation 21:4", "John 16:33", "Lamentations 3:31-33"],
       },
     ],
@@ -4954,7 +4954,7 @@ export const questions: Question[] = [
       {
         heading: "God is sovereign over the outcome",
         body:
-          "You do not carry the weight of the future alone. For those who love God, all things work together for good. He who began a good work in you will carry it on to completion. Even God's word to exiled Israel in a season of their own failure was a plan for good: 'thoughts of peace, and not of evil, to give you hope and a future.' Your wrong turn is not the end of His purposes.",
+          "You do not carry the weight of the future alone. For those who love God, all things work together for good. 'He who began a good work in you will complete it.' Even God's word to exiled Israel in a season of their own failure was a plan for good: 'thoughts of peace, and not of evil, to give you hope and a future.' Your wrong turn is not the end of His purposes.",
         verses: ["Romans 8:28", "Philippians 1:6", "Jeremiah 29:11", "Genesis 50:20"],
       },
       {
@@ -4972,7 +4972,7 @@ export const questions: Question[] = [
       {
         heading: "The way forward after a mistake",
         body:
-          "When you realize you chose wrongly, do not spiral or freeze: own it before God, for He is faithful to forgive and cleanse when we confess. Ask for the wisdom you lacked, and then press on. Paul, who had made ruinously wrong choices in his past, said it best: forgetting what is behind and straining toward what is ahead, I press on toward the goal. One step of faithfulness after a fall is still faithfulness.",
+          "When you realize you chose wrongly, do not spiral or freeze: own it before God, for He is faithful to forgive and cleanse when we confess. Ask for the wisdom you lacked, and then press on. Paul, who had made ruinously wrong choices in his past, said it best: 'Forgetting the things which are behind, and stretching forward to the things which are before, I press on toward the goal.' One step of faithfulness after a fall is still faithfulness.",
         verses: ["1 John 1:9", "James 1:5", "Philippians 3:13-14", "Lamentations 3:22-23"],
       },
     ],
@@ -5294,7 +5294,7 @@ export const questions: Question[] = [
       {
         heading: "He confirms through wisdom, counsel, and peace",
         body:
-          "God's leading is not usually a lone, unverifiable impression. James says if you lack wisdom, ask. Paul tells us not to quench the Spirit, yet also to test all things and hold firmly to what is good. Plan to weigh an impression against the wisdom of mature believers, and notice the fruit: what is true, honorable, and pure, letting the peace of Christ rule in your heart.",
+          "God's leading is not usually a lone, unverifiable impression. James says if you lack wisdom, ask. Paul tells us not to quench the Spirit, yet also to test all things and hold firmly to what is good. Plan to weigh an impression against the wisdom of mature believers, and notice the fruit: what is true, honorable, and pure, letting 'the peace of God rule in your hearts.'",
         verses: ["James 1:5", "1 Thessalonians 5:19-21", "Philippians 4:8-9", "Colossians 3:15"],
       },
       {
@@ -5380,7 +5380,7 @@ export const questions: Question[] = [
       {
         heading: "Every rendering points to one Person",
         body:
-          "The whole book has a single subject. Jesus said, 'You search the Scriptures... and these are they which testify about me.' On the road to Emmaus, beginning from Moses and all the prophets, He explained the things concerning Himself in all the Scriptures. Translation can shift the shade of a word, but it cannot lose the central message: the Scriptures, in any faithful translation, are telling you about Jesus.",
+          "The whole book has a single subject. Jesus said, 'You search the Scriptures, because you think that in them you have eternal life; and these are they which testify about me.' On the road to Emmaus, beginning from Moses and all the prophets, He explained the things concerning Himself in all the Scriptures. Translation can shift the shade of a word, but it cannot lose the central message: the Scriptures, in any faithful translation, are telling you about Jesus.",
         verses: ["John 5:39", "Luke 24:27"],
       },
       {
@@ -6548,7 +6548,7 @@ export const questions: Question[] = [
       {
         heading: "Jesus made it an ordinary prayer",
         body:
-          "The battle is real, but the prayer is not exotic. In the prayer He taught, Jesus put it on our lips every day: lead us not into temptation, but deliver us from the evil one. And Paul grounds the whole fight in the Lord's faithfulness: 'the Lord is faithful, who will establish you, and guard you from the evil one.' John adds that the one born of God is kept, and the evil one does not touch him. We do not need a special ceremony; we need a daily, trusting cry.",
+          "The battle is real, but the prayer is not exotic. In the prayer He taught, Jesus put it on our lips every day: lead us not into temptation, but deliver us from the evil one. And Paul grounds the whole fight in the Lord's faithfulness: 'the Lord is faithful, who will establish you, and guard you from the evil one.' John adds, 'he who was born of God keeps himself, and the evil one doesn't touch him.' We do not need a special ceremony; we need a daily, trusting cry.",
         verses: ["Matthew 6:13", "2 Thessalonians 3:3", "1 John 5:18"],
       },
       {
@@ -6634,7 +6634,7 @@ export const questions: Question[] = [
       {
         heading: "The New Testament church was richly gifted",
         body:
-          "Paul describes a church in which the Spirit distributed a wide range of gifts: the word of wisdom, the word of knowledge, faith, gifts of healings, workings of miracles, prophecy, discerning of spirits, various kinds of languages, and the interpretation of languages. 'To each one is given the manifestation of the Spirit for the profit of all.' The same Spirit did the same at Pentecost, filling the believers and giving them to speak with other languages as He gave them utterance. These were normal enough that Paul could list them and expect the church to recognize them.",
+          "Paul describes a church in which the Spirit distributed a wide range of gifts: the word of wisdom, the word of knowledge, faith, gifts of healings, workings of miracles, prophecy, discerning of spirits, various kinds of languages, and the interpretation of languages. 'To each one is given the manifestation of the Spirit for the profit of all.' The same Spirit did the same at Pentecost: they were 'all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak.' These were normal enough that Paul could list them and expect the church to recognize them.",
         verses: ["1 Corinthians 12:8-10", "1 Corinthians 12:7", "1 Corinthians 12:11", "Acts 2:4"],
       },
       {
@@ -6717,7 +6717,7 @@ export const questions: Question[] = [
       {
         heading: "Every believer has received a gift",
         body:
-          "Peter assumes it: 'As each has received a gift, employ it in serving one another, as good managers of the grace of God in its various forms.' Paul says to each one is given the manifestation of the Spirit for the common good, and the same Spirit distributes to each one separately as He wills. Even receipt of the gift is grace: 'to each one of us was the grace given according to the measure of the gift of Christ.' You are not a bystander in the body.",
+          "Peter assumes it: 'As each has received a gift, employ it in serving one another, as good managers of the grace of God in its various forms.' Paul says, 'But to each one is given the manifestation of the Spirit for the profit of all,' and the same Spirit distributes to each one separately as he desires. Even receipt of the gift is grace: 'to each one of us was the grace given according to the measure of the gift of Christ.' You are not a bystander in the body.",
         verses: ["1 Peter 4:10", "1 Corinthians 12:7", "1 Corinthians 12:11", "Ephesians 4:7"],
       },
       {
@@ -6741,7 +6741,7 @@ export const questions: Question[] = [
       {
         heading: "Love and character are the foundation",
         body:
-          "Above all things, Peter says, be earnest in your love, for love covers a multitude of sins. The fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control, and Paul's whole chapter on gifts ends by showing the still more excellent way of love. A gift without love is nothing. Pursue Christlikeness, and your gift will find its proper place in a life that loves.",
+          "Above all things, Peter says, be earnest in your love, for love covers a multitude of sins. The fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control, and Paul's whole chapter on gifts ends by turning from the list to the way that excels them: love. A gift without love is nothing. Pursue Christlikeness, and your gift will find its proper place in a life that loves.",
         verses: ["1 Peter 4:8", "Galatians 5:22-23", "1 Corinthians 13:13", "1 Corinthians 14:1"],
       },
     ],
@@ -6847,7 +6847,7 @@ export const questions: Question[] = [
     question: "What is the fruit of the Spirit?",
     category: "holy-spirit",
     summary:
-      "The fruit of the Spirit is Christlike character grown in the believer by the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. It is not produced by anxious effort but grows as we walk by the Spirit, abide in Christ, and keep in step with Him. It is the character of the kingdom, and the evidence that the Spirit's life is at work in us.",
+      "The fruit of the Spirit is Christlike character grown in the believer by the Spirit: 'love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control.' It is not produced by anxious effort but grows as we walk by the Spirit, abide in Christ, and keep in step with Him. It is the character of the kingdom, and the evidence that the Spirit's life is at work in us.",
     passages: [
       {
         book: "Galatians",
@@ -6889,7 +6889,7 @@ export const questions: Question[] = [
       {
         heading: "It is the Spirit's work in our character",
         body:
-          "Paul names it as one fruit with many graces: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control, and adds, 'against such things there is no law.' Paul elsewhere calls it 'the fruit of the Spirit' in all goodness, righteousness, and truth. This is not a to-do list of behaviors we manufacture; it is the character Christ produces through His Spirit in those who belong to Him.",
+          "Paul names it as one fruit with many graces: 'love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control,' and adds, 'against such things there is no law.' Paul elsewhere calls it 'the fruit of the Spirit' in all goodness, righteousness, and truth. This is not a to-do list of behaviors we manufacture; it is the character Christ produces through His Spirit in those who belong to Him.",
         verses: ["Galatians 5:22", "Galatians 5:23", "Ephesians 5:9"],
       },
       {
@@ -6907,8 +6907,8 @@ export const questions: Question[] = [
       {
         heading: "It is cultivated by walking by the Spirit",
         body:
-          "Paul sets the fruit of the Spirit against the works of the flesh, and then tells us how it grows: 'walk by the Spirit, and you won't fulfill the lust of the flesh,' and 'if we live by the Spirit, let's also walk by the Spirit.' He pictures it as putting on Christlike character like clothes, with love as the binding, and letting the peace of Christ rule in the heart. The Spirit does the growing; our part is to keep in step with Him.",
-        verses: ["Galatians 5:16", "Galatians 5:19", "Galatians 5:21", "Galatians 5:25", "Colossians 3:12", "Colossians 3:14"],
+          "Paul sets the fruit of the Spirit against the works of the flesh, and then tells us how it grows: 'walk by the Spirit, and you won't fulfill the lust of the flesh,' and 'if we live by the Spirit, let's also walk by the Spirit.' He pictures it as putting on Christlike character like clothes, with love as the binding, and letting 'the peace of God rule in your hearts.' The Spirit does the growing; our part is to keep in step with Him.",
+        verses: ["Galatians 5:16", "Galatians 5:19", "Galatians 5:21", "Galatians 5:25", "Colossians 3:12", "Colossians 3:14", "Colossians 3:15"],
       },
       {
         heading: "It is the character of the kingdom and the evidence of the Spirit",
@@ -8526,7 +8526,7 @@ export const questions: Question[] = [
       {
         heading: "Suffering well follows Christ's example",
         body:
-          "Peter roots suffering well in Jesus: 'Christ also suffered for us, leaving you an example, that you should follow his steps.' When He was reviled, He did not revile; when He suffered, He did not threaten, 'but committed himself to him who judges righteously.' It is a gracious thing, mindful of God, to endure unjust suffering patiently. Suffering well looks like Jesus: unretaliating, patient, and entrusting the outcome to God.",
+          "Peter roots suffering well in Jesus: 'Christ also suffered for us, leaving you an example, that you should follow his steps.' 'When he was cursed, didn't curse back. When he suffered, didn't threaten, but committed himself to him who judges righteously.' It is a gracious thing, mindful of God, to endure unjust suffering patiently. Suffering well looks like Jesus: unretaliating, patient, and entrusting the outcome to God.",
         verses: ["1 Peter 2:21", "1 Peter 2:23", "1 Peter 2:19"],
       },
       {
@@ -8538,20 +8538,20 @@ export const questions: Question[] = [
       {
         heading: "Entrust yourself to the faithful Creator",
         body:
-          "The end of the posture is surrender to God. Peter says that those who suffer according to God's will 'entrust their souls to him, as to a faithful Creator,' and cast all their worries on Him because He cares for them. The God of all grace, after you have suffered a little while, will himself restore, establish, strengthen, and settle you. Suffering well holds its pain in the hands of a faithful, caring God, and waits for His strengthening.",
+          "The end of the posture is surrender to God. Peter says that those who suffer according to God's will 'entrust their souls to him, as to a faithful Creator,' and cast all their worries on Him because He cares for them. The God of all grace, after you have suffered a little while, will 'perfect, establish, strengthen, and settle you.' Suffering well holds its pain in the hands of a faithful, caring God, and waits for His strengthening.",
         verses: ["1 Peter 4:19", "1 Peter 5:7", "1 Peter 5:10"],
       },
       {
         heading: "Keep your eyes on the glory it is working",
         body:
-          "Paul gives suffering an eternal horizon: our outer man is wasting away, but our inner man is renewed day by day, for 'our light affliction, which is for the moment, works for us more and more exceedingly an eternal weight of glory,' as we look not at the seen but at the unseen. He even rejoices in sufferings because they produce endurance, character, and hope that will not disappoint. Suffering well looks through the pain to the glory God is working in us.",
+          "Paul gives suffering an eternal horizon: 'though our outward man is decaying, yet our inward man is renewed day by day,' for 'our light affliction, which is for the moment, works for us more and more exceedingly an eternal weight of glory,' as we look not at the seen but at the unseen. He even rejoices in sufferings because 'suffering works perseverance,' and perseverance yields character, and character, hope. Suffering well looks through the pain to the glory God is working in us.",
         verses: ["2 Corinthians 4:16", "2 Corinthians 4:17", "2 Corinthians 4:18", "Romans 5:3", "Romans 5:4"],
       },
       {
         heading: "And it is marked by patience and prayer",
         body:
-          "Suffering well is a sustained posture, not a single heroic moment. We are called to rejoice in hope, to be patient in tribulation, and to continue steadfastly in prayer. James says to count it all joy when we fall into trials, letting endurance have its perfect work, and to ask God for wisdom. Grace is sufficient in our weakness, and His strength is made perfect there. Suffering well is done one day at a time, in patience, in prayer, and in the daily strength He gives.",
-        verses: ["Romans 12:12", "James 1:2", "James 1:3", "James 1:5", "2 Corinthians 12:9"],
+          "Suffering well is a sustained posture, not a single heroic moment. We are called to rejoice in hope, to be 'enduring in troubles,' and to continue steadfastly in prayer. James says to count it all joy when we fall into trials, letting endurance have its perfect work, and to ask God for wisdom. Grace is sufficient in our weakness, and His strength is made perfect there. Suffering well is done one day at a time, in patience, in prayer, and in the daily strength He gives.",
+        verses: ["Romans 12:12", "James 1:2", "James 1:3", "James 1:4", "James 1:5", "2 Corinthians 12:9"],
       },
     ],
     keyVerses: ["1 Peter 2:23", "1 Peter 4:12-13", "2 Corinthians 4:17-18", "1 Peter 5:7", "1 Peter 5:10"],
@@ -8633,7 +8633,7 @@ export const questions: Question[] = [
       {
         heading: "What this means for us: pray boldly, trust forever",
         body:
-          "Because God responds, our prayers matter: Moses interceded and the Lord relented, and we are invited to bring our requests to a God who hears. Because God does not change, our hope is secure: 'the counsel of Yahweh stands fast forever,' and 'Jesus Christ is the same yesterday, today, and forever.' He who began a good work in you will complete it. We can pray with boldness to a God who is responsive, and trust without fear a God who is unchanging in His faithfulness and love.",
+          "Because God responds, our prayers matter: Moses interceded and the Lord relented, and we are invited to bring our requests to a God who hears. Because God does not change, our hope is secure: 'the counsel of Yahweh stands fast forever,' and 'Jesus Christ is the same yesterday, today, and forever.' 'He who began a good work in you will complete it.' We can pray with boldness to a God who is responsive, and trust without fear a God who is unchanging in His faithfulness and love.",
         verses: ["Exodus 32:14", "Psalm 33:11", "Hebrews 13:8", "Philippians 1:6", "James 1:17"],
       },
     ],
@@ -9279,7 +9279,7 @@ export const questions: Question[] = [
       {
         heading: "Jesus Himself told us where to find Him",
         body:
-          "The key to the Old Testament is Christ, and Jesus gave it to us Himself. He said, 'You search the Scriptures... and these are they which testify about me.' On the road to Emmaus, 'beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself.' And later He said that everything written in the law of Moses, the prophets, and the psalms concerning Him must be fulfilled. Jesus is the subject the whole book has been waiting for.",
+          "The key to the Old Testament is Christ, and Jesus gave it to us Himself. He said, 'You search the Scriptures, because you think that in them you have eternal life; and these are they which testify about me.' In John, the search itself had missed Him; the testimony still stands. On the road to Emmaus, 'beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself.' And later He said that everything written in the law of Moses, the prophets, and the psalms concerning Him must be fulfilled. Jesus is the subject the whole book has been waiting for.",
         verses: ["John 5:39", "Luke 24:27", "Luke 24:44"],
       },
       {
@@ -9830,7 +9830,7 @@ export const questions: Question[] = [
       {
         heading: "It disciplines for our good, which love must do",
         body:
-          "Hebrews quotes the Father's words: 'My son, don't take lightly the chastening of the Lord... For whom the Lord loves, he chastens, and scourges every son whom he receives,' and it warns that to be without discipline is to be treated as an intruder, not as a child. Human love that never corrects is indulgence, not love; God's love cares enough about who we become to train us in holiness. The same hand that holds us is the hand that shapes us.",
+          "Hebrews quotes the Father's words: 'My son, don't take lightly the chastening of the Lord... For whom the Lord loves, he chastens, and scourges every son whom he receives,' and it warns that to be without discipline is to be shown 'illegitimate, and not children.' Human love that never corrects is indulgence, not love; God's love cares enough about who we become to train us in holiness. The same hand that holds us is the hand that shapes us.",
         verses: ["Hebrews 12:5-6", "Hebrews 12:8", "Proverbs 3:11-12"],
       },
       {
@@ -11268,8 +11268,8 @@ export const questions: Question[] = [
       {
         heading: "The goal is transformation, not information",
         body:
-          "The psalmist's purpose for treasuring the word is obedience: 'I have hidden your word in my heart, that I might not sin against you,' and he prays in the law 'on his law he meditates day and night' so that he may observe all that is written. James warns against being 'doers of the word, and not only hearers, deluding your own selves.' Reading and studying both serve one end: that the word would dwell richly and change how we live.",
-        verses: ["Psalm 119:11", "Psalm 1:2", "Colossians 3:16", "James 1:22"],
+          "The psalmist's purpose for treasuring the word is obedience: 'I have hidden your word in my heart, that I might not sin against you,' and Psalm 1 blesses the man who meditates on Yahweh's law day and night, while Joshua 1:8 ties such meditation to doing: meditate on it 'day and night, that you may observe to do according to all that is written therein.' James warns against being 'doers of the word, and not only hearers, deluding your own selves.' Reading and studying both serve one end: that the word would dwell richly and change how we live.",
+        verses: ["Psalm 119:11", "Psalm 1:2", "Colossians 3:16", "James 1:22", "Joshua 1:8"],
       },
       {
         heading: "Both belong together in a healthy habit",
@@ -11667,8 +11667,8 @@ export const questions: Question[] = [
       {
         heading: "So baptism is obedience, not a magical act",
         body:
-          "Baptism is not to be despised or neglected: it is the Lord's own command, the visible pledge of our union with Him, and a public confession of faith. But it does not confer grace on the unrepentant, and it does not save apart from trust in Christ. The thief on the cross was promised paradise the same day, never having been baptized, while millions who were baptized in water stand condemned if they did not know the Savior. The water is real and meaningful; the gospel is the power of God unto salvation.",
-        verses: ["Luke 23:42-43", "Romans 10:13", "Mark 16:16", "Acts 2:38"],
+          "Baptism is not to be despised or neglected: it is the Lord's own command, the visible pledge of our union with Him, and a public confession of faith. But it does not confer grace on the unrepentant, and it does not save apart from trust in Christ. The thief on the cross was promised paradise the same day, never having been baptized, while millions who were baptized in water stand condemned if they did not know the Savior. The water is real and meaningful; the gospel is 'the power of God for salvation.'",
+        verses: ["Luke 23:42-43", "Romans 10:13", "Mark 16:16", "Acts 2:38", "Romans 1:16"],
       },
     ],
     keyVerses: ["Ephesians 2:8-9", "Acts 2:38", "1 Peter 3:21", "Mark 16:16", "Romans 6:3-4"],
@@ -12312,7 +12312,7 @@ export const questions: Question[] = [
       },
       {
         heading: "It also looks toward the last days",
-        body: "Paul warns that before the Lord's coming there will come a rebellion and the man of lawlessness, who opposes and exalts himself against every so-called god, taking his seat in the temple of God, proclaiming himself to be God. John's Revelation shows the same pattern: the beast and its image demanding worship, deceiving the earth with signs. The abomination is not only a past event; it is a pattern that ripens to its fullest at the end, when the world's last rebellion is embodied in one who claims the place of God.",
+        body: "Paul warns that before the Lord's coming there will come 'the departure,' a rebellion, and the man of lawlessness, who opposes and exalts himself against every so-called god, taking his seat in the temple of God, proclaiming himself to be God. John's Revelation shows the same pattern: the beast and its image demanding worship, deceiving the earth with signs. The abomination is not only a past event; it is a pattern that ripens to its fullest at the end, when the world's last rebellion is embodied in one who claims the place of God.",
         verses: ["2 Thessalonians 2:3-4", "Revelation 13:14-15", "Daniel 7:25", "Revelation 14:9-11"],
       },
       {
@@ -13793,7 +13793,7 @@ export const questions: Question[] = [
       {
         heading: "The same breadth runs through the letters",
         body:
-          "Paul tells Timothy to pray for all men and gives the reason: God 'desires all people to be saved and come to full knowledge of the truth,' and there is 'one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all.' He says the grace of God 'has appeared, bringing salvation to all men,' and calls God 'the Savior of all men, especially of those who believe.' Hebrews says Jesus was crowned with glory and honor 'that by the grace of God he should taste of death for everyone.' Paul's summary of the two Adams has the same shape: as one trespass led to condemnation for all, so one act of righteousness leads toward justification for all. Read together, these texts will not let us shrink the sacrifice into a private transaction for a nameless few.",
+          "Paul tells Timothy to pray for all men and gives the reason: God 'desires all people to be saved and come to full knowledge of the truth,' and there is 'one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all.' He says the grace of God 'has appeared, bringing salvation to all men,' and calls God 'the Savior of all men, especially of those who believe.' Hebrews says Jesus was crowned with glory and honor 'that by the grace of God he should taste of death for everyone.' Paul's summary of the two Adams has the same shape: 'as through one trespass, all men were condemned; even so through one act of righteousness, all men were justified to life.' Read together, these texts will not let us shrink the sacrifice into a private transaction for a nameless few.",
         verses: ["1 Timothy 2:4-6", "Titus 2:11", "1 Timothy 4:10", "Hebrews 2:9", "Romans 5:18"],
       },
       {
@@ -14083,7 +14083,7 @@ export const questions: Question[] = [
     question: "What does the title 'Christ' mean?",
     category: "jesus-christ",
     summary:
-      "'Christ' is not Jesus' last name: it is His title, the Greek word for Messiah, the Anointed One. Prophets, priests, and kings were anointed for their office; Jesus is the One anointed with the Spirit beyond measure to be Prophet, Priest, and King forever, and the resurrection is God's public declaration of it.",
+      "'Christ' is not Jesus' last name: it is His title, the Greek word for Messiah, the Anointed One. Prophets, priests, and kings were anointed for their office; Jesus is the One anointed with the Spirit 'without measure' to be Prophet, Priest, and King forever, and the resurrection is God's public declaration of it.",
     passages: [
       {
         book: "Psalms",
@@ -14151,7 +14151,7 @@ export const questions: Question[] = [
         verses: ["John 20:31", "Matthew 16:16", "1 John 5:1"],
       },
     ],
-    keyVerses: ["Psalm 2:2", "Luke 4:18-21", "Acts 2:36", "John 20:31"],
+    keyVerses: ["Psalm 2:2", "Luke 4:18-21", "Acts 2:36", "John 20:31", "John 3:34"],
     raises: ["is-jesus-really-god", "will-jesus-return-literally", "what-does-it-mean-that-jesus-is-the-son-of-god"],
     followsFrom: ["who-is-jesus", "why-did-jesus-call-himself-son-of-man"],
     related: ["who-is-jesus", "why-is-jesus-both-son-of-god-and-son-of-man"],
@@ -14291,7 +14291,7 @@ export const questions: Question[] = [
       {
         heading: "Jesus' argument: from lesser to greater",
         body:
-          "When the leaders accused Jesus of blasphemy for calling Himself God's Son, He answered: 'Isn't it written in your law, I said, you are gods?' If Scripture can give the title gods to those who merely carried God's word, then it cannot be blasphemy for the one 'whom the Father sanctified and sent into the world' to be called God's Son. Notice what Jesus is doing: He accepts the psalm's premise that its gods are small, and steps forward as Someone in a different category entirely.",
+          "When the leaders accused Jesus of blasphemy for calling Himself God's Son, He answered: 'Isn't it written in your law, I said, you are gods?' If Scripture can give the title gods to those who merely received God's word, then it cannot be blasphemy for the one 'whom the Father sanctified and sent into the world' to be called God's Son. Notice what Jesus is doing: He accepts the psalm's premise that its gods are small, and steps forward as Someone in a different category entirely.",
         verses: ["John 10:34-36", "John 10:33"],
       },
       {
@@ -14500,7 +14500,7 @@ export const questions: Question[] = [
       {
         heading: "The standard is the written Word",
         body:
-          "'Turn to the law and to the testimony!' Isaiah's rule stands: if teaching does not speak according to this word, it carries no light from God. The measure of a message is not the messenger's office, sincerity, miracles, or majority, but agreement with the God-breathed Scriptures, the sum of which is truth.",
+          "'Turn to the law and to the testimony!' Isaiah's rule stands: 'If they don't speak according to this word, surely there is no morning for them.' The measure of a message is not the messenger's office, sincerity, miracles, or majority, but agreement with the God-breathed Scriptures, for 'All of your words are truth.'",
         verses: ["Isaiah 8:20", "2 Timothy 3:16-17", "Psalm 119:160"],
       },
       {
@@ -14792,7 +14792,7 @@ export const questions: Question[] = [
       {
         heading: "Fellow elder, clothed with humility",
         body:
-          "Peter's parting instruction to church leadership is drawn from his own resume of failure and grace: 'I exhort the elders among you, as a fellow elder,' shepherd the flock, not lording it over those entrusted to you, and all of you bind on humility toward one another, because God resists the proud. The man some would later crown spent his letters insisting he was a brother among shepherds.",
+          "Peter's parting instruction to church leadership is drawn from his own resume of failure and grace: 'I exhort the elders among you, as a fellow elder,' shepherd the flock, not lording it over those entrusted to you, and all of you 'clothe yourselves with humility' toward one another, because God resists the proud. The man some would later crown spent his letters insisting he was a brother among shepherds.",
         verses: ["1 Peter 5:1-4", "1 Peter 5:5", "John 21:15-17"],
       },
     ],
@@ -14862,13 +14862,13 @@ export const questions: Question[] = [
       {
         heading: "The certificate of debt is cancelled, not installments owed",
         body:
-          "Paul describes forgiveness as a legal cancellation God performed Himself: He wiped out 'the handwriting in ordinances which was against us,' took it out of the way, and nailed it to the cross. Who shall bring a charge against God's chosen ones? It is God who justifies. A debt God declares cancelled cannot still be collected, and a record God nailed to the cross cannot be reissued.",
+          "Paul describes forgiveness as a legal cancellation God performed Himself: He wiped out 'the handwriting in ordinances which was against us,' took it out of the way, and nailed it to the cross. 'Who could bring a charge against God's chosen ones? It is God who justifies.' A debt God declares cancelled cannot still be collected, and a record God nailed to the cross cannot be reissued.",
         verses: ["Colossians 2:13-14", "Romans 8:33-34", "Colossians 2:10"],
       },
       {
         heading: "Received by faith, never earned",
         body:
-          "Because the payment is complete outside of us, it can only be received, not contributed to: 'by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.' To him who works, the reward is counted as debt; to him who does not work but believes in Him who justifies the ungodly, his faith is counted for righteousness. Salvation excludes boasting precisely because it excludes payment.",
+          "Because the payment is complete outside of us, it can only be received, not contributed to: 'by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.' To him who works, the reward is counted as debt; to him who does not work but believes in Him who justifies the ungodly, his faith is 'accounted for righteousness.' Salvation excludes boasting precisely because it excludes payment.",
         verses: ["Ephesians 2:8-9", "Romans 4:4-5", "Titus 3:5"],
       },
     ],
@@ -15002,7 +15002,7 @@ export const questions: Question[] = [
       {
         heading: "In my name, straight to the Father",
         body:
-          "On the night He was betrayed Jesus drew the route plainly: 'whatever you may ask of the Father in my name, he will give it to you.' Ask, and you will receive, that your joy may be made full. He even calls it love: the Father Himself loves you, because you have loved me and believed that I came from God. Asking in Jesus' name is not a formula tacked onto prayers; it is the road prayers travel.",
+          "On the night He was betrayed Jesus drew the route plainly: 'whatever you may ask of the Father in my name, he will give it to you.' Ask, and you will receive, that your joy may be made full. And the reason is love itself: 'the Father himself loves you, because you have loved me, and have believed that I came from God.' Asking in Jesus' name is not a formula tacked onto prayers; it is the road prayers travel.",
         verses: ["John 16:23-24", "John 16:27", "John 14:13-14"],
       },
       {
@@ -15066,7 +15066,7 @@ export const questions: Question[] = [
       {
         heading: "Appointed once to die, and after this, judgment",
         body:
-          "Hebrews fixes the sequence without wiggle room: death once, judgment next. There is no third appointment between the two, no interim where the verdict is still in play. This solemnity is exactly why the writer pairs it with Christ's return: to those who eagerly wait for Him He appears a second time for salvation, complete, without reference to anything still owed.",
+          "Hebrews fixes the sequence without wiggle room: death once, judgment next. There is no third appointment between the two, no interim where the verdict is still in play. This solemnity is exactly why the writer pairs it with Christ's return: to those who eagerly wait for Him Christ 'will appear a second time, without sin, to those who are eagerly waiting for him for salvation.'",
         verses: ["Hebrews 9:27-28"],
       },
       {
@@ -15142,8 +15142,8 @@ export const questions: Question[] = [
       {
         heading: "A rule Scripture calls demonic",
         body:
-          "Paul warns that in later times some will fall away, giving heed to deceiving spirits, 'forbidding marriage,' among other ascetic inventions, and he adds God's verdict: everything created is good, and nothing is to be rejected if it is received with thanksgiving. Whatever else celibacy rules are, Scripture labels mandatory abstinence from marriage a doctrine contrary to the faith once delivered.",
-        verses: ["1 Timothy 4:1-3", "Genesis 2:18", "Hebrews 13:4"],
+          "Paul warns that in later times some will fall away, giving heed to deceiving spirits, 'forbidding marriage,' among other ascetic inventions, and he adds God's verdict: 'Every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving.' Whatever else celibacy rules are, Scripture labels mandatory abstinence from marriage a doctrine of demons, set against the faith.",
+        verses: ["1 Timothy 4:1-4", "Genesis 2:18", "Hebrews 13:4"],
       },
       {
         heading: "Married ministry was the norm",
@@ -16457,7 +16457,7 @@ export const questions: Question[] = [
     question: "What went wrong in Eden?",
     category: "in-the-beginning",
     summary:
-      "Our first parents doubted God's word, seized what He had forbidden, and brought sin and death into a very good world. But even as He judged them, God promised that the woman's offspring would one day crush the serpent: the whole rest of the Bible is the story of that promise kept.",
+      "Our first parents doubted God's word, seized what He had forbidden, and brought sin and death into a very good world. But even as He judged them, God promised that the woman's offspring would one day bruise the serpent: the whole rest of the Bible is the story of that promise kept.",
     passages: [
       {
         book: "Genesis",
@@ -17110,8 +17110,8 @@ export const questions: Question[] = [
       {
         heading: "Be distinct where God has spoken, and stay in the room everywhere else",
         body:
-          "Daniel drew one clear line: “Daniel purposed in his heart that he would not defile himself with the king’s dainties.” Yet he did not withdraw. He learned the language and literature, served in the administration, and God gave him “knowledge and skill in all learning and wisdom.” Jesus prays the same balance over His people: “I pray not that you would take them from the world, but that you would keep them from the evil one.” Paul never asked the Corinthians to leave the world, only to stop being ruled by it. Exiles are not called to be strange where God has not spoken, but they must be unmistakable where He has.",
-        verses: ["Daniel 1:8", "Daniel 1:17", "John 17:15", "John 17:18", "1 Corinthians 5:10"],
+          "Daniel drew one clear line: “Daniel purposed in his heart that he would not defile himself with the king’s dainties.” Yet he did not withdraw. He learned “the learning and the language of the Chaldeans,” served in the administration, and God gave him “knowledge and skill in all learning and wisdom.” Jesus prays the same balance over His people: “I pray not that you would take them from the world, but that you would keep them from the evil one.” Paul never asked the Corinthians to leave the world, only to stop being ruled by it. Exiles are not called to be strange where God has not spoken, but they must be unmistakable where He has.",
+        verses: ["Daniel 1:4-5", "Daniel 1:8", "Daniel 1:17", "John 17:15", "John 17:18", "1 Corinthians 5:10"],
       },
       {
         heading: "Do good, submit where you can, and answer with hope rather than hostility",
@@ -19321,7 +19321,7 @@ export const questions: Question[] = [
       {
         heading: "Peace comes from safety kept by Another",
         body:
-          "The psalm's last line gives the reason rest is possible: 'for you, Yahweh alone, make me live in safety.' Notice the logic runs the opposite way from anxiety. Anxiety reasons that once everything is safe, then sleep becomes possible. David reasons that because God keeps him, he can lie down now. Watchmen were unnecessary in one sense, as Psalm 127 says, because unless the LORD keeps the city, the watchman wakes in vain; God's vigilance, not our vigilance, is what holds the night together.",
+          "The psalm's last line gives the reason rest is possible: 'for you, Yahweh alone, make me live in safety.' Notice the logic runs the opposite way from anxiety. Anxiety reasons that once everything is safe, then sleep becomes possible. David reasons that because God keeps him, he can lie down now. Watchmen were unnecessary in one sense, as Psalm 127 says, because 'unless Yahweh watches over the city, the watchman guards it in vain'; God's vigilance, not our vigilance, is what holds the night together.",
         verses: ["Psalms 4:8", "Psalms 127:1-2"],
       },
       {
@@ -20041,7 +20041,7 @@ export const questions: Question[] = [
     question: "Why does God want worship? Doesn't that seem needy?",
     category: "worship",
     summary:
-      "God does not want worship because He lacks anything. He owns the cattle on a thousand hills and is not served by human hands as though He needed anything. Worship is not God feeding His ego; it is the Creator insisting we live in reality, and inviting us into the only relationship where giving Him glory is what fills us.",
+      "God does not want worship because He lacks anything. He owns 'the livestock on a thousand hills' and is not served by human hands as though He needed anything. Worship is not God feeding His ego; it is the Creator insisting we live in reality, and inviting us into the only relationship where giving Him glory is what fills us.",
     passages: [
       {
         book: "Psalms",
@@ -20085,7 +20085,7 @@ export const questions: Question[] = [
         verses: ["1 Peter 2:9"],
       },
     ],
-    keyVerses: ["Psalms 50:12", "Acts 17:24-25", "Psalms 50:15"],
+    keyVerses: ["Psalms 50:12", "Acts 17:24-25", "Psalms 50:15", "Psalms 50:10"],
     raises: ["when-worship-rings-hollow", "how-do-i-approach-a-holy-god"],
     followsFrom: ["what-is-worship"],
     related: ["what-is-worship", "who-is-the-father", "why-did-god-create-us"],
@@ -20262,8 +20262,8 @@ export const questions: Question[] = [
       {
         heading: "So the question turns back on us",
         body:
-          "Jesus said that true worshipers worship the Father in spirit and truth, and truth includes everything the Father says about the Son: all things made through Him, the exact representation of God's nature, the name above every name. To admire Jesus while withholding the worship angels are forbidden to receive is not humility toward God; it is disobedience of heaven's clearest instinct. The question is not whether we may worship Jesus, but whether we will.",
-        verses: ["John 4:23", "Revelation 5:12"],
+          "Jesus said that true worshipers worship the Father in spirit and truth, and truth includes everything the Father says about the Son: 'all things were made through him,' He is 'the very image of his substance,' and He bears 'the name which is above every name.' To admire Jesus while withholding the worship angels are forbidden to receive is not humility toward God; it is disobedience of heaven's clearest instinct. The question is not whether we may worship Jesus, but whether we will.",
+        verses: ["John 4:23", "Revelation 5:12", "John 1:3", "Hebrews 1:3", "Philippians 2:9"],
       },
     ],
     keyVerses: ["Revelation 5:13", "John 20:28", "Revelation 19:10"],
@@ -22138,8 +22138,8 @@ export const questions: Question[] = [
       {
         heading: "The works of the flesh are what the self produces apart from God",
         body:
-          "Paul lists them without flinching: sexual immorality, impurity, lust, idolatry, sorcery, hatred, strife, jealousy, outbursts of anger, selfish ambitions, divisions, envy, drunkenness, and things like these. These are not occasional failures; they are the natural output of a life lived according to the desires of the flesh, apart from the Spirit's work.",
-        verses: ["Galatians 5:19-21"],
+          "Paul lists them without flinching: 'adultery, sexual immorality, uncleanness, lustfulness, idolatry, sorcery, hatred, strife, jealousies, outbursts of anger, rivalries, divisions, heresies, envyings, murders, drunkenness, orgies, and things like these.' These are not occasional failures; they are the natural output of a life lived according to 'the lust of the flesh,' apart from the Spirit's work, which is why Paul calls them works of the flesh.",
+        verses: ["Galatians 5:19-21", "Galatians 5:16-17"],
       },
       {
         heading: "The fruit of the Spirit is what God produces in you",
@@ -22226,7 +22226,7 @@ export const questions: Question[] = [
       {
         heading: "The evidence is different for each",
         body:
-          "Baptism places you in the body; filling empowers you for service. The result of filling is boldness, joy, wisdom, and the ability to speak God's word with power. It is not a second salvation, but a fresh empowering for the work ahead.",
+          "Baptism places you in the body; filling empowers you for service. The result of filling is joy, wisdom, and the ability to speak God's word with boldness. It is not a second salvation, but a fresh empowering for the work ahead.",
         verses: ["Acts 4:31", "Acts 6:3", "Acts 13:52"],
       },
       {

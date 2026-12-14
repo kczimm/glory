@@ -873,7 +873,7 @@ export const connections: Record<string, Connection[]> = {
     c(
       "Ephesians 5:9",
       "theme",
-      "The fruit of the light: goodness, righteousness, and truth.",
+      "The fruit of the Spirit: goodness, righteousness, and truth.",
     ),
     c(
       "Colossians 3:12",
