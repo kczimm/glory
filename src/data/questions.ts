@@ -984,7 +984,7 @@ export const questions: Question[] = [
       {
         heading: "The warnings are real, and they call us to abide",
         body:
-          "Scripture warns solemnly against falling away (Hebrews 6:4-6), and those warnings are meant to keep us clinging to Christ; genuine faith perseveres. John explains that those who left 'didn't belong to us; for if they had belonged to us, they would have continued with us.' Real children keep abiding.",
+          "One reading takes the warning as God's means of keeping His own, since those who leave show they never belonged (1 John 2:19); its cost is that the passage describes people who shared in the Holy Spirit. Another reading takes it as a real warning about real falling away. This study holds the first, because the Shepherd loses none the Father gives Him (John 6:39). John explains that those who left 'didn't belong to us; for if they had belonged to us, they would have continued with us.' Real children keep abiding.",
         verses: ["Hebrews 6:4-6", "1 John 2:19", "John 15:4-5"],
       },
       {
@@ -1664,7 +1664,7 @@ export const questions: Question[] = [
       {
         heading: "They both use Abraham: two sides of the same faith",
         body:
-          "Paul points to Abraham 'believed God, and it was counted to him for righteousness.' James points to the same man when he offered Isaac: 'faith worked with his works, and by works faith was perfected;' One shows the ground (faith received); the other shows the fruit (faith perfected through obedience).",
+          "Paul points to Abraham 'believed God, and it was counted to him for righteousness.' James points to the same man when he offered Isaac: 'faith worked with his works, and by works faith was perfected;' One shows the ground (faith received); the other shows the fruit (faith perfected through obedience). James says plainly, 'by works, a man is justified, and not only by faith.' This study takes 'justified' in James as shown and demonstrated, not counted righteous; the cost is that James uses the same verb Paul does, and the reading must say why he means it differently.",
         verses: ["Romans 4:1-3", "James 2:21-24"],
       },
       {
@@ -3962,7 +3962,7 @@ export const questions: Question[] = [
       {
         heading: "The sign points to the reality, it does not replace it",
         body:
-          "Peter explains: baptism is a symbol that saves you, 'not the putting away of the filth of the flesh, but the answer of a good conscience toward God.' The water does not wash away sin; it pictures the cleansing Christ gives through faith in His death and resurrection. When Paul speaks of being saved through the washing of regeneration and renewal by the Holy Spirit, it is the Spirit's renewing work, not the water, that washes. The sign is precious; the reality it declares is what saves.",
+          "Peter explains: baptism is a symbol that saves you, 'not the putting away of the filth of the flesh, but the answer of a good conscience toward God.' The water does not wash away sin; it pictures the cleansing Christ gives through faith in His death and resurrection. One reading takes the washing as the Spirit's renewing work; another takes it as the baptismal bath joined to that work. This study holds the first, at the cost that 'washing' most naturally names a visible act; see the study Does baptism save a person? The sign is precious; the reality it declares is what saves.",
         verses: ["1 Peter 3:21", "Romans 6:4", "Titus 3:5"],
       },
       {
@@ -6990,7 +6990,7 @@ export const questions: Question[] = [
       {
         heading: "It comes to believers as they receive the word",
         body:
-          "The gift belongs to the household of faith. Peter promised the Spirit to every one who repents and is baptized, 'for the promise is to you, and to your children, and to all who are far off.' The Samaritans who believed were baptized, and later received the Holy Spirit. And at Ephesus, disciples who knew only John's baptism heard of Jesus, believed, and the Holy Spirit came on them. The way to the Spirit's baptism is through faith in Christ.",
+          "The gift belongs to the household of faith. Peter promised the Spirit to every one who repents and is baptized, 'for the promise is to you, and to your children, and to all who are far off.' The Samaritans who believed were baptized, and later received the Holy Spirit. And at Ephesus, disciples who knew only John's baptism heard of Jesus, believed, and the Holy Spirit came on them. Acts 8 and 19 show the Spirit arriving through the apostles after faith, which is why some readers see a distinct later reception; this study reads those as transitional moments and takes 1 Cor 12:13 as the rule: in one Spirit we were all baptized into one body.",
         verses: ["Acts 2:38", "Acts 2:39", "Acts 8:14-17", "Acts 19:4", "Acts 19:6"],
       },
       {
@@ -9381,7 +9381,7 @@ export const questions: Question[] = [
       {
         heading: "Different roles do not mean unequal worth",
         body:
-          "When Jesus told the disciples, 'the Father is greater than I,' He was not denying His deity; He was speaking of His sending and His incarnate obedience. Paul can say that the head of Christ is God, and yet also that all the fullness of God dwells in Christ bodily. The ordering is the pattern of love: the Son submits to the Father and the Spirit serves both, not because they are less, but because love has a shape. The truest greatness in God is the loving order of three Persons who are one.",
+          "When Jesus told the disciples, 'the Father is greater than I,' He was not denying His deity; He was speaking of His sending and His incarnate obedience. Paul can say that the head of Christ is God, and yet also that all the fullness of God dwells in Christ bodily. Distinction in the Godhead is not a difference in worth: the Son's obedience belongs to His sending and incarnate life, and the Father is the head of Christ. The truest greatness in God is the love of three Persons who are one.",
         verses: ["John 14:28", "1 Corinthians 11:3", "Colossians 2:9", "Philippians 2:6-7"],
       },
     ],
@@ -9432,7 +9432,7 @@ export const questions: Question[] = [
       {
         heading: "He is fully God",
         body:
-          "John opens with two truths side by side: 'In the beginning was the Word, and the Word was with God, and the Word was God,' and Paul says that 'in him all the fullness of the Godhead dwells bodily.' He is 'the image of the invisible God,' the one through whom all things were created, 'the radiance of his glory' and 'the very image of his substance.' To Abraham He said, 'before Abraham came into existence, I AM,' taking the divine name for Himself.",
+          "John opens with two truths side by side: 'In the beginning was the Word, and the Word was with God, and the Word was God,' and Paul says that 'in him all the fullness of the Godhead dwells bodily.' He is 'the image of the invisible God,' the one through whom all things were created, 'the radiance of his glory' and 'the very image of his substance.' To His critics He said, 'before Abraham came into existence, I AM,' taking the divine name for Himself.",
         verses: ["John 1:1", "Colossians 2:9", "Colossians 1:15-16", "Hebrews 1:3", "John 8:58"],
       },
       {
@@ -9602,7 +9602,7 @@ export const questions: Question[] = [
       {
         heading: "It is eternal: the second death",
         body:
-          "Revelation calls the lake of fire 'the second death,' and Jesus says the condemned 'will go away into eternal punishment' just as the righteous enter 'eternal life': the same word modifies both destinies. Daniel saw those who awake 'to shame and everlasting contempt.' Scripture means an endless ruin, not a quick end; judgment carries the weight of the infinite One who is rejected.",
+          "Revelation calls the lake of fire 'the second death,' and Jesus says the condemned 'will go away into eternal punishment' just as the righteous enter 'eternal life': the same word modifies both destinies. Daniel saw those who awake 'to shame and everlasting contempt.' On the historic majority reading, Scripture means an endless ruin, not a quick end; the destruction texts and the minority reading are taken up in the next question.",
         verses: ["Revelation 20:14-15", "Matthew 25:46", "Daniel 12:2", "Revelation 21:8"],
       },
       {
@@ -9701,7 +9701,7 @@ export const questions: Question[] = [
     question: "What is the unpardonable sin?",
     category: "holy-spirit",
     summary:
-      "Blasphemy against the Holy Spirit is what Jesus called the sin that will not be forgiven: seeing the Spirit's clear witness to Christ and calling it the work of the devil. It is not a careless word; it is a settled, final rejection of the only One who can forgive. The very fear that you have committed it is itself strong evidence that you have not.",
+      "Blasphemy against the Holy Spirit is what Jesus called the sin that will not be forgiven: seeing the Spirit's clear witness to Christ and calling it the work of the devil. Many readers take the warning as a settled, final rejection that is still possible; others read it as locked to that scene. On the first reading, the fear itself is good evidence that you have not committed it.",
     passages: [
       {
         book: "Matthew",
@@ -10650,7 +10650,7 @@ export const questions: Question[] = [
       {
         heading: "Believers are the temple of the Spirit, and greater is He in us",
         body:
-          "Paul makes the boundary a matter of residence: 'You are not in the flesh but in the Spirit, if it is so that the Spirit of God dwells in you,' and he asks, 'Don't you know that your body is a temple of the Holy Spirit... which you have from God?' John's word for the whole church is decisive: 'You are of God, little children, and have overcome them; because greater is he who is in you than he who is in the world.' A spirit of darkness cannot share the temple the Spirit of God has claimed; that is not a promise of comfort but a fact of ownership.",
+          "Paul makes the boundary a matter of residence: 'You are not in the flesh but in the Spirit, if it is so that the Spirit of God dwells in you,' and he asks, 'Don't you know that your body is a temple of the Holy Spirit... which you have from God?' John's word for the whole church is decisive: 'You are of God, little children, and have overcome them; because greater is he who is in you than he who is in the world.' Scripture never says a demon can dwell in someone the Spirit of God indwells, and the temple texts are the strongest reason to believe he cannot.",
         verses: ["Romans 8:9", "1 Corinthians 6:19", "1 John 4:4", "1 Corinthians 3:16"],
       },
       {
@@ -10960,13 +10960,13 @@ export const questions: Question[] = [
       {
         heading: "What Christ's preaching was, one of two ways",
         body:
-          "If the 'spirits' are fallen angels, Christ's 'preaching' to them is a declaration of His victory, the pronouncement of judgment to the imprisoned rebels. If they are the dead of Noah's generation, the preaching is Christ's proclamation to them, and 1 Peter 4:6, 'the Good News was preached even to the dead,' is cited in support; as the next point makes clear, this is never read as an offer of a second chance after death. The church has never settled this into a single required reading, and the text does not command one. What it does command is humility before a mystery we see in part.",
+          "If the 'spirits' are fallen angels, Christ's 'preaching' to them is a declaration of His victory, the pronouncement of judgment to the imprisoned rebels. If they are the dead of Noah's generation, the preaching is Christ's proclamation to them, and 1 Peter 4:6, 'the Good News was preached even to the dead,' is cited in support; neither reading above makes it an offer of a second chance after death, as the next point argues. The church has never settled this into a single required reading, and the text does not command one. What it does command is humility before a mystery we see in part.",
         verses: ["1 Peter 3:19", "1 Peter 4:6", "Colossians 2:15", "1 Peter 3:22"],
       },
       {
         heading: "What it does not mean",
         body:
-          "No responsible reading of this passage teaches a second chance after death. Nothing here says the gospel is offered to the dead in general or that the lost can be saved later; 1 Peter 4:6 explains that the gospel was preached even to the dead so that 'they might be judged indeed as men in the flesh, but live as to God in the spirit,' speaking of those who had heard it and died, not a post-mortem offer. Hebrews stands against any second chance: 'it is appointed for men to die once, and after this, judgment.'",
+          "This study holds that the passage does not teach a second chance after death. Nothing here says the gospel is offered to the dead in general or that the lost can be saved later; 1 Peter 4:6 explains that the gospel was preached even to the dead so that 'they might be judged indeed as men in the flesh, but live as to God in the spirit,' speaking of those who had heard it and died, not a post-mortem offer. Hebrews stands against any second chance: 'it is appointed for men to die once, and after this, judgment.'",
         verses: ["1 Peter 4:6", "Hebrews 9:27", "Luke 16:26"],
       },
       {
@@ -11063,7 +11063,7 @@ export const questions: Question[] = [
     question: "What is the difference between resisting the Spirit and grieving the Spirit?",
     category: "holy-spirit",
     summary:
-      "Grieving the Spirit is the believer's sin that wounds the Holy Spirit within them, often through unkind words and ungodly conduct. Resisting the Spirit is the opposition of unbelief, a will set against His work pointing to Christ. Quenching the Spirit is smothering His work in the church. The first is the failure of those who belong to God; the latter two are the push-back of those who do not yet yield, and the way forward for any of them is repentance and walking by the Spirit.",
+      "Grieving the Spirit is the believer's sin that wounds the Holy Spirit within them, often through unkind words and ungodly conduct. Resisting the Spirit is the opposition of unbelief, a will set against His work pointing to Christ. Quenching the Spirit is smothering His work in the church. Resisting is the push-back of those who do not yet yield; quenching is the failure of a church that smothers His work among them, and the way forward for any of them is repentance and walking by the Spirit.",
     passages: [
       {
         book: "Ephesians",
@@ -12098,7 +12098,7 @@ export const questions: Question[] = [
       },
       {
         heading: "In service, angels look like ordinary people",
-        body: "The same beings who appear in glory often appear as ordinary men: Abraham fed three visitors who were God's messengers, and the writer of Hebrews warns, do not forget to show hospitality, for some have entertained angels without knowing it. The angel who freed Peter looked like a bright presence, but the jailers saw a man walking out. Angels are not always dazzling; sometimes they simply knock on the door.",
+        body: "The same beings who appear in glory often appear as ordinary men: Abraham fed three visitors who were God's messengers, and the writer of Hebrews warns, do not forget to show hospitality, for some have entertained angels without knowing it. The angel who freed Peter filled the cell with light, yet Peter walked past the guards unseen, and by morning they could not say where he had gone. Angels are not always dazzling; sometimes they simply knock on the door.",
         verses: ["Genesis 18:2-8", "Hebrews 13:2", "Acts 12:7-10", "Judges 13:6", "Acts 1:10"],
       },
       {
@@ -12302,7 +12302,7 @@ export const questions: Question[] = [
     points: [
       {
         heading: "Daniel's oracle is the source",
-        body: "Daniel first uses the phrase: the desolator makes a covenant, stops the sacrifice, and sets up the abomination that makes desolate; from the time it is set up, 1,290 days are decreed. History saw a first fulfillment when a Seleucid king desecrated the temple in the years before the Maccabees, and Jesus treats that history as a pattern still pointing forward. The phrase names a real sacrilege with a real aftermath: a holy place left empty of worship and filled with defiance.",
+        body: "Daniel first uses the phrase inside the seventy weeks: a covenant is made firm with many, the sacrifice and offering cease, and on the wing of abominations comes one who makes desolate; from the time it is set up, 1,290 days are decreed. History saw a first fulfillment when a Seleucid king desecrated the temple in the years before the Maccabees, and Jesus treats that history as a pattern still pointing forward. The phrase names a real sacrilege with a real aftermath: a holy place left empty of worship and filled with defiance.",
         verses: ["Daniel 9:27", "Daniel 11:31", "Daniel 12:11", "Daniel 8:11-13"],
       },
       {
@@ -12628,7 +12628,7 @@ export const questions: Question[] = [
         verses: ["Acts 2:41", "Acts 2:42", "Acts 2:41-42", "Matthew 26:26-28"],
       },
       {
-        heading: "Neither saves; both point to the One who does",
+        heading: "The power is not in the rite; both point to the One who does",
         body:
           "Both ordinances are visible words that point beyond themselves to Christ. Peter is careful about baptism, that it saves 'not the putting away of the filth of the flesh, but the answer of a good conscience toward God' through the resurrection of Jesus. And Paul warns that the Supper must be taken with self-examination 'if he doesn't discern the Lord's body.' Whether we are baptized once or take the bread repeatedly, the power is never in the rite but in the Christ they proclaim, and in the faith that lays hold of Him.",
         verses: ["1 Peter 3:21", "1 Corinthians 11:27-29", "Romans 6:4", "1 Corinthians 11:28"],
@@ -13046,7 +13046,7 @@ export const questions: Question[] = [
     question: "What happens to children who die before they can believe?",
     category: "who-we-are",
     summary:
-      "The Bible never states a formula in either direction, and it never names an age. What it does give is a principle: guilt tracks knowledge, so the little ones who cannot yet refuse the evil and choose the good are not the ones the warnings are aimed at. Jesus took children in His arms and blessed them, and told us that the will of the Father in heaven is set against any of them perishing. But Scripture will not let us call them innocent either. It calls them children of Adam, and it saves them the way it saves anyone: by the Lamb of God, who takes away the sin of the world.",
+      "The Bible never states a formula in either direction, and it never names an age. What it does give is a principle: guilt tracks knowledge, so the little ones who cannot yet refuse the evil and choose the good are not the ones the warnings are aimed at. Jesus took children in His arms and blessed them, and the one sentence on little ones perishing, spoken over His own childlike disciples, shows the Father's will runs the other way. But Scripture will not let us call them innocent either. It calls them children of Adam, and it saves them the way it saves anyone: by the Lamb of God, who takes away the sin of the world.",
     passages: [
       {
         book: "Deuteronomy",
@@ -13572,7 +13572,7 @@ export const questions: Question[] = [
       {
         heading: "It is not based on anything in us",
         body:
-          "Paul makes the point with the twins: before Jacob and Esau were born or had done anything good or bad, 'that the purpose of God according to election might stand, not of works, but of him who calls.' He draws the conclusion plainly: 'So then it is not of him who wills, nor of him who runs, but of God who has mercy.' God does not look down the corridor of time and choose the promising ones, because there are none promising enough; He chooses as mercy chooses, freely.",
+          "Paul makes the point with the twins: before Jacob and Esau were born or had done anything good or bad, 'that the purpose of God according to election might stand, not of works, but of him who calls.' He draws the conclusion plainly: 'So then it is not of him who wills, nor of him who runs, but of God who has mercy.' God does not look down the corridor of time and choose the promising ones, because there are none promising enough; He chooses as mercy chooses, freely. Some Christians read election as conditioned on faith God foresees, and some read Romans 9 of nations rather than individuals. This study takes the unconditional reading, and its cost is real: the non-elect are passed by in God's counsel, and Paul answers with the potter and the doxology rather than an explanation.",
         verses: ["Romans 9:11-12", "Romans 9:16", "2 Timothy 1:9"],
       },
       {
@@ -13876,7 +13876,7 @@ export const questions: Question[] = [
       {
         heading: "It is resurrection, not persuasion",
         body:
-          "Paul describes our condition as death: we were 'dead in transgressions and sins,' and God 'made us alive together with Christ.' A corpse cannot be argued into breathing; only the God who raises the dead can. Jesus says the new birth is the Spirit's own work: it is like the wind that 'blows where it wants to,' for 'so is everyone who is born of the Spirit,' and John adds that we are born 'not of blood, nor of the will of the flesh, nor of the will of man, but of God.' Grace does not wait politely for our cooperation; it creates the heart that cooperates.",
+          "Paul describes our condition as death: we were 'dead in transgressions and sins,' and God 'made us alive together with Christ.' A corpse cannot be argued into breathing; only the God who raises the dead can. Jesus says the new birth is the Spirit's own work: it is like the wind that 'blows where it wants to,' for 'so is everyone who is born of the Spirit,' and John adds that we are born 'not of blood, nor of the will of the flesh, nor of the will of man, but of God.' Grace does not wait politely for our cooperation; it creates the heart that cooperates. Some Christians hold that saving grace enables a person who can still refuse it, and they read the resisting texts that way. This study takes the effectual reading, and its cost is that every resisting text, including Acts 7:51 and Matthew 23:37, must be assigned to the outward call, and God's saving work is not extended to all.",
         verses: ["Ephesians 2:1", "Ephesians 2:4-5", "John 3:8", "John 1:13"],
       },
       {
@@ -14297,7 +14297,7 @@ export const questions: Question[] = [
       {
         heading: "And then Jesus claims what no elohim of Psalm 82 could",
         body:
-          "Seconds after quoting Psalm 82, Jesus says, 'I and the Father are one,' and the crowd picks up stones: 'because you, being a man, make yourself God.' Psalm 82 ends with a prayer: 'Arise, God, judge the earth.' In John 10 the answer to that prayer walks into the temple courts. The Father is in the Son and the Son in the Father: this is not one more elohim among the judged, but the one God Himself come to judge.",
+          "A few verses before quoting Psalm 82, Jesus had said, 'I and the Father are one,' and the crowd picked up stones: 'because you, being a man, make yourself God.' Psalm 82 ends with a prayer: 'Arise, God, judge the earth.' In John 10 the answer to that prayer walks into the temple courts. The Father is in the Son and the Son in the Father: this is not one more elohim among the judged, but the one God Himself come to judge.",
         verses: ["John 10:30", "John 10:38", "John 10:33", "Psalms 82:8"],
       },
     ],
@@ -14355,7 +14355,7 @@ export const questions: Question[] = [
       {
         heading: "Nations and tribes are called firstborn too",
         body:
-          "God tells Pharaoh, 'Israel is my son, my firstborn,' though Israel was hardly the oldest nation on earth. Through Jeremiah He says, 'Ephraim is my firstborn,' though Ephraim was Joseph's younger son. And Jacob deliberately transfers the firstborn blessing from Manasseh to Ephraim. The word simply cannot mean 'the first one born' wherever Scripture uses it, so it need not mean that in Colossians either.",
+          "God tells Pharaoh, 'Israel is my son, my firstborn,' though Israel was hardly the oldest nation on earth. Through Jeremiah He says, 'Ephraim is my firstborn,' though Ephraim was Joseph's younger son. And Jacob deliberately transfers the firstborn blessing from Manasseh to Ephraim. The word does not always mean 'the first one born,' so it need not mean that in Colossians.",
         verses: ["Exodus 4:22", "Jeremiah 31:9", "Genesis 48:5", "Genesis 48:13-14"],
       },
       {
@@ -14599,7 +14599,7 @@ export const questions: Question[] = [
     question: "Who can forgive sins?",
     category: "our-walk",
     summary:
-      "Only God can forgive sins, and He forgives directly and completely when we confess to Him. Jesus claimed this divine prerogative for Himself, and everyone who confesses finds a faithful and just Forgiver. Believers confess to one another as equals praying for equals, but no one stands between a sinner and God's pardon.",
+      "Only God can forgive sins, and He forgives directly and completely when we confess to Him. Jesus claimed this divine prerogative for Himself, and everyone who confesses finds a faithful and just Forgiver. Believers confess to one another as equals praying for equals, and the church announces the pardon God gives; it does not stand between a sinner and God as a second mediator.",
     passages: [
       {
         book: "Mark",
@@ -14652,8 +14652,8 @@ export const questions: Question[] = [
       {
         heading: "Equals confessing among equals",
         body:
-          "Scripture does call Christians to confess sins to one another and pray for one another, and that is precious: mutual, horizontal, healing honesty among fellow servants. But the tax collector beat his breast, asked God to be merciful to him, a sinner, and walked home justified with no intermediary but mercy itself. The pardon comes from above; the fellowship is beside us.",
-        verses: ["James 5:16", "Luke 18:13-14"],
+          "Scripture does call Christians to confess sins to one another and pray for one another, and that is precious: mutual, horizontal, healing honesty among fellow servants. But the tax collector beat his breast, asked God to be merciful to him, a sinner, and walked home justified with no intermediary but mercy itself. The pardon comes from above; the fellowship is beside us. Jesus also told His disciples, 'If you forgive anyone's sins, they have been forgiven them. If you retain anyone's sins, they have been retained.' Some Christians read that as the church announcing on earth what God has already decided in heaven; others read it as a commission to mediate absolution in Christ's name. This study takes the first reading, and its cost is that the words sound like a delegated authority the first reading has to explain.",
+        verses: ["James 5:16", "Luke 18:13-14", "John 20:23"],
       },
     ],
     keyVerses: ["Mark 2:10", "1 John 1:9", "Psalm 32:5", "Luke 18:13"],
@@ -14774,7 +14774,7 @@ export const questions: Question[] = [
       {
         heading: "The rock was the confession",
         body:
-          "When Peter said, 'You are the Christ, the Son of the living God,' Jesus blessed him and said, 'on this rock I will build my assembly.' The New Testament sings that same note everywhere: no other foundation can anyone lay than Jesus Christ Himself. Peter is the first stone in a building whose cornerstone and foundation is his Lord, and he says so in his own letter: coming to the Living Stone, we are built up as living stones.",
+          "When Peter said, 'You are the Christ, the Son of the living God,' Jesus blessed him and said, 'on this rock I will build my assembly.' Readers have long divided over the rock: Peter's person, his confession, or Christ himself. This study takes the second, and admits its cost: the wordplay, 'You are Peter, and on this rock', points most naturally at the man. Peter is the first stone in a building whose cornerstone and foundation is his Lord, and he says so in his own letter: coming to the Living Stone, we are built up as living stones.",
         verses: ["Matthew 16:15-18", "1 Corinthians 3:11", "1 Peter 2:4-5"],
       },
       {
@@ -14932,7 +14932,7 @@ export const questions: Question[] = [
       {
         heading: "Whatever he says to you, do it",
         body:
-          "At Cana Mary brought the wine problem to Jesus, and when He answered her, she turned to the servants with the finest direction she ever gave: 'Whatever he says to you, do it.' That is Mary's whole ministry in Scripture: pointing needy people away from herself to her Son, whose hour had come and whose glory they beheld.",
+          "At Cana Mary brought the wine problem to Jesus, and when He answered her, she turned to the servants with the finest direction she ever gave: 'Whatever he says to you, do it.' That is Mary's whole ministry in Scripture: pointing needy people away from herself to her Son, whose glory they beheld.",
         verses: ["John 2:5", "John 2:11"],
       },
       {
@@ -15008,7 +15008,7 @@ export const questions: Question[] = [
       {
         heading: "Our intercessor already lives",
         body:
-          "Christians are never told to recruit additional intercessors, because the decisive One is on duty: 'he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.' Paul asks, who intercedes for us? And answers: Christ Jesus, at the right hand of God. The Spirit helps us pray; the Son presents us; the Father receives us.",
+          "Christians are never told to recruit additional intercessors in heaven, because the decisive One is on duty: 'he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.' Paul asks, who intercedes for us? And answers: Christ Jesus, at the right hand of God. The Spirit helps us pray; the Son presents us; the Father receives us.",
         verses: ["Hebrews 7:25", "Romans 8:34", "Romans 8:26-27"],
       },
       {
@@ -15926,7 +15926,7 @@ export const questions: Question[] = [
       {
         heading: "Two witnesses inside and outside of us",
         body:
-          "Paul names two witnesses. Outside: the things that are made clearly display God's 'everlasting power and divinity, that they may be without excuse.' Inside: 'that which is known of God is revealed in them,' and conscience, the work of the law written on the heart, testifies with it. Peter puts it simply: God 'didn't leave himself without witness,' filling hearts with food and gladness.",
+          "Paul names two witnesses. Outside: the things that are made clearly display God's 'everlasting power and divinity, that they may be without excuse.' Inside: 'that which is known of God is revealed in them,' and conscience, the work of the law written on the heart, testifies with it. Paul puts it simply: God 'didn't leave himself without witness,' filling hearts with food and gladness.",
         verses: ["Romans 1:20", "Romans 1:19", "Romans 2:15", "Acts 14:17"],
       },
       {
@@ -16187,7 +16187,7 @@ export const questions: Question[] = [
       {
         heading: "The line Scripture actually warns about",
         body:
-          "There is a hardness that goes past returning, and Scripture names it so that we will not stumble into it. Hebrews speaks of people who were 'once enlightened and tasted of the heavenly gift,' and then fell away, and says 'it is impossible to renew them again to repentance.' It warns about sinning 'willfully after we have received the knowledge of the truth,' and about the man who 'has insulted the Spirit of grace.' It sets Esau before us as an example: afterward he wanted the blessing, 'for he found no place for a change of mind though he sought it diligently with tears.' Jesus calls the same thing blasphemy against the Spirit, the sin that 'will not be forgiven him, neither in this age, nor in that which is to come.' Notice what all of these describe: not a person who trembles and wants to come back, but a person who has settled, who crucifies Christ again, and who calls the Spirit's work demonic. The warning is written to people who can still read it. Fearing that you have done it is not the same as having done it; the sin itself is ceasing to want forgiveness at all.",
+          "There is a hardness that goes past returning, and Scripture names it so that we will not stumble into it. Hebrews speaks of people who were 'once enlightened and tasted of the heavenly gift,' and then fell away, and says 'it is impossible to renew them again to repentance.' It warns about sinning 'willfully after we have received the knowledge of the truth,' and about the man who 'has insulted the Spirit of grace.' It sets Esau before us as an example: afterward he wanted the blessing, 'for he found no place for a change of mind though he sought it diligently with tears.' Jesus calls the same thing blasphemy against the Spirit, the sin that 'will not be forgiven him, neither in this age, nor in that which is to come.' Notice what these describe: a person who has settled, who crucifies Christ again, and who calls the Spirit's work demonic. Esau is the harder case: he wanted the blessing and sought it with tears, and found no place for a change of mind. The warning is written to people who can still read it. Fearing that you have done it is not the same as having done it; the sin itself is ceasing to want forgiveness at all.",
         verses: ["Hebrews 6:4-6", "Hebrews 10:26-29", "Hebrews 12:16-17", "Matthew 12:31-32", "Mark 3:29"],
       },
       {
@@ -16440,7 +16440,7 @@ export const questions: Question[] = [
       {
         heading: "We know in part, and the part we know is worship",
         body:
-          "Even with a good method and a good Teacher, this side of glory has a ceiling, and Scripture is calm about it. Paul writes, 'For now we see in a mirror, dimly, but then face to face. Now I know in part, but then I will know fully, even as I was also fully known,' and warns that 'if anyone thinks that he knows anything, he doesn't yet know as he ought to know.' God's answer to Job's demand for an explanation is another question: 'Can you fathom the mystery of God?' Paul's answer, at the end of his hardest argument, is not a system but doxology: 'Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!' Isaiah gives the reason: 'For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.' That is not a wall but a door. Jesus defined eternal life as knowing, not as explaining: 'This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ.' So we do not read to master God. We read to be found by Him, and the parts we cannot yet understand are where He keeps us humble, hungry, and on our knees.",
+          "Even with a good method and a good Teacher, this side of glory has a ceiling, and Scripture is calm about it. Paul writes, 'For now we see in a mirror, dimly, but then face to face. Now I know in part, but then I will know fully, even as I was also fully known,' and warns that 'if anyone thinks that he knows anything, he doesn't yet know as he ought to know.' The book of Job answers a demand for explanation with another question, and Zophar asks: 'Can you fathom the mystery of God?' Paul's answer, at the end of his hardest argument, is not a system but doxology: 'Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!' Isaiah gives the reason: 'For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.' That is not a wall but a door. Jesus defined eternal life as knowing, not as explaining: 'This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ.' So we do not read to master God. We read to be found by Him, and the parts we cannot yet understand are where He keeps us humble, hungry, and on our knees.",
         verses: ["1 Corinthians 13:12", "1 Corinthians 8:2", "Job 11:7", "Romans 11:33", "Isaiah 55:9", "John 17:3", "Psalm 145:3"],
       },
     ],
@@ -18114,7 +18114,7 @@ export const questions: Question[] = [
       {
         heading: "The warning shape lands on us",
         body:
-          "Hebrews takes Pharaoh's story and turns it toward the church: 'Today if you will hear his voice, don't harden your hearts.' The danger is not that God randomly crushes someone, but that hearing and refusing, again and again, calcifies into inability to hear. Sin's deceitfulness hardens gradually, one dismissed conviction at a time. The remedy Hebrews gives is communal and daily: exhort one another today, while it is still called today.",
+          "Hebrews takes the wilderness generation's story, Israel's own hardening, and turns it toward the church: 'Today if you will hear his voice, don't harden your hearts.' The danger is not that God randomly crushes someone, but that hearing and refusing, again and again, calcifies into inability to hear. Sin's deceitfulness hardens gradually, one dismissed conviction at a time. The remedy Hebrews gives is communal and daily: exhort one another today, while it is still called today.",
         verses: ["Hebrews 3:15", "Hebrews 3:13"],
       },
     ],
@@ -18488,7 +18488,7 @@ export const questions: Question[] = [
       {
         heading: "One Jew would not bow",
         body:
-          "All the king's servants bowed to Haman, for the king had commanded it, but Mordecai did not bow or pay him homage. Mordecai bows to God alone, and that refusal is the spark of the whole plot.",
+          "All the king's servants bowed to Haman, for the king had commanded it, but Mordecai did not bow or pay him homage. He had told them that he was a Jew, and the book never says why he would not bow. That refusal is the spark of the whole plot.",
         verses: ["Esther 3:2", "Esther 3:4"],
       },
       {
@@ -18813,7 +18813,7 @@ export const questions: Question[] = [
     question: "How does the book of Esther point forward to the greater exodus?",
     category: "esther",
     summary:
-      "Esther runs on the same four beats as the Exodus: a people under a death decree, a mediator who puts their life in the gap, a decisive reversal, and a feast of remembrance. Haman's letters to destroy the Jews echo Pharaoh's order to drown the sons, and Haman the Agagite even carries Amalek's ancient grudge. What makes Esther remarkable is that this exodus happens with no plagues, no parted sea, and no named God, which is exactly why it speaks to exiles. The prophets promised a greater exodus still, and Jesus accomplished it: He is our Passover, His departure at Jerusalem was the true exodus, and Revelation ends with the song of Moses and the Lamb.",
+      "Esther runs on the same four beats as the Exodus: a people under a death decree, a mediator who puts their life in the gap, a decisive reversal, and a feast of remembrance. Haman's letters to destroy the Jews echo Pharaoh's order to drown the sons, and Haman the Agagite even carries Amalek's ancient grudge. What makes Esther remarkable is that this exodus happens with no plagues, no parted sea, and no named God, which is exactly why it speaks to exiles. The prophets promised a greater exodus still, and Jesus accomplished it: He is our Passover, His departure at Jerusalem was the true exodus, and in Revelation the redeemed sing the song of Moses and the Lamb.",
     passages: [
       {
         book: "Exodus",
@@ -22214,7 +22214,7 @@ export const questions: Question[] = [
       {
         heading: "Baptism with the Spirit is a one-time union with Christ",
         body:
-          "Paul writes that in one Spirit we were all baptized into one body. This is the moment you are placed into Christ, united with Him and with every other believer. It happens at conversion, not at a later experience. It is God's work, not yours.",
+          "Paul writes that in one Spirit we were all baptized into one body. This study takes that as the moment you are joined to Christ, not a later second event; readers who expect a separate later baptism point to Acts 8 and 19, so the question is worth carrying openly.",
         verses: ["1 Corinthians 12:13", "Romans 6:3-4", "Galatians 3:27"],
       },
       {
@@ -23525,7 +23525,7 @@ export const questions: Question[] = [
       {
         heading: "He rode in on a donkey",
         body:
-          "The crowd wanted a conqueror on a warhorse; Jesus rode a donkey, and Matthew says it was done “that it might be fulfilled which was spoken through the prophet,” quoting Zechariah: “your King comes to you, humble, and riding on a donkey.” The people shouted, “Hosanna to the son of David! Blessed is he who comes in the name of the Lord!” and asked who He was. He was the King, arriving in the shape of humility.",
+          "A king might have ridden a warhorse; Jesus rode a donkey, and Matthew says it was done “that it might be fulfilled which was spoken through the prophet,” quoting Zechariah: “your King comes to you, humble, and riding on a donkey.” The people shouted, “Hosanna to the son of David! Blessed is he who comes in the name of the Lord!” and asked who He was. He was the King, arriving in the shape of humility.",
         verses: ["Matthew 21:1-11", "Zechariah 9:9"],
       },
       {
