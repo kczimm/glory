@@ -6586,6 +6586,87 @@ export const connections: Record<string, Connection[]> = {
       "The vision opens the table to Gentiles, and the council names only the necessities that keep that table holy.",
     ),
   ],
+
+  // ------------------------------------------------------------------
+  // Judgment and restoration
+  // ------------------------------------------------------------------
+  "Matthew 7:1": [
+    c(
+      "Luke 6:37",
+      "parallel",
+      "Luke records the same saying and adds its positive commands: don't condemn, and set free, and you will be set free.",
+    ),
+    c(
+      "John 7:24",
+      "theme",
+      "The same Lord who warns against judging commands a judgment that is righteous rather than superficial.",
+    ),
+    c(
+      "Romans 14:10",
+      "theme",
+      "Paul brings the warning inside the church: why judge your brother when we will all stand before the judgment seat of Christ?",
+    ),
+  ],
+  "John 7:24": [
+    c(
+      "1 Samuel 16:7",
+      "theme",
+      "God's own rule of sight: man looks at the outward appearance, but Yahweh looks at the heart.",
+    ),
+    c(
+      "John 7:51",
+      "theme",
+      "Nicodemus names the legal safeguard: the law hears a man before it judges him.",
+    ),
+  ],
+  "Romans 14:10": [
+    c(
+      "2 Corinthians 5:10",
+      "theme",
+      "Paul names the same seat: we must all be revealed before the judgment seat of Christ to receive the things in the body, according to what he has done.",
+    ),
+    c(
+      "Matthew 7:1",
+      "theme",
+      "The Judge who tells us not to judge others will also judge us; the measure we use is the measure we are given.",
+    ),
+  ],
+  "1 Corinthians 5:12": [
+    c(
+      "Matthew 18:17",
+      "theme",
+      "Jesus gives the church the last step in restoring a brother: tell it to the assembly.",
+    ),
+    c(
+      "1 Corinthians 5:13",
+      "theme",
+      "The line runs both ways: judgment inside the church is real, and the outsider is left to God.",
+    ),
+  ],
+  "Galatians 6:1": [
+    c(
+      "Matthew 18:15",
+      "parallel",
+      "Jesus gave the first step of restoration: go privately and show the brother his fault.",
+    ),
+    c(
+      "James 5:19-20",
+      "theme",
+      "The one who turns a wanderer back saves a soul from death and covers a multitude of sins.",
+    ),
+  ],
+  "James 4:11": [
+    c(
+      "Romans 14:4",
+      "theme",
+      "Paul asks the same question: who are you to judge another's servant, who stands before his own Lord?",
+    ),
+    c(
+      "Matthew 7:1",
+      "theme",
+      "Both warn against taking the Judge's place: James asks who we are to judge another when there is one lawgiver, and Jesus says the measure we use will be measured to us.",
+    ),
+  ],
 };
 
 /** Connections leaving from a verse reference.

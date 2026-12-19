@@ -10445,7 +10445,7 @@ export const questions: Question[] = [
       },
     ],
     keyVerses: ["Matthew 18:15-17", "1 Corinthians 5:5", "Galatians 6:1", "2 Corinthians 2:7", "Titus 3:10"],
-    raises: ["what-is-a-healthy-church", "what-is-the-church", "why-do-i-need-the-church"],
+    raises: ["what-is-a-healthy-church", "what-is-the-church", "why-do-i-need-the-church", "are-christians-not-supposed-to-judge"],
     followsFrom: ["why-do-i-need-the-church", "what-is-a-healthy-church"],
     related: ["why-do-i-need-the-church", "what-is-a-healthy-church", "what-is-the-church", "what-is-baptism"],
     planned: ["How do I forgive someone who has hurt me in the church?"],
@@ -22690,6 +22690,92 @@ export const questions: Question[] = [
     related: ["how-do-i-share-my-faith-with-others", "how-do-i-pray", "the-churchs-mission-in-the-world"],
     planned: [],
     order: 136,
+  },
+
+  // ------------------------------------------------------------------
+  // TRAIL: Our Walk with Him (continued: judging rightly)
+  // ------------------------------------------------------------------
+  {
+    slug: "are-christians-not-supposed-to-judge",
+    question: "Are Christians not supposed to judge?",
+    category: "our-walk",
+    summary:
+      "Jesus forbids the self-righteous, condemning judgment that stares at a brother's speck while ignoring its own beam, and Scripture reserves the final verdict for God. Yet the same Lord commands righteous judgment: His people are to distinguish truth from error, restore a wandering brother gently, and the church is to deal with open sin in its own midst while leaving those outside to God. The question is not whether to judge, but how and by what standard.",
+    passages: [
+      {
+        book: "Matthew",
+        chapter: 7,
+        title: "The speck and the beam",
+        lookFor: "Jesus forbids the censorious judgment that cannot see its own sin, and He ends the saying by telling the cleared eye to remove the speck.",
+        focus: "1-6",
+      },
+      {
+        book: "John",
+        chapter: 7,
+        title: "Judge righteous judgment",
+        lookFor: "A crowd that judges by appearance is told to judge rightly, and a ruler reminds them the law hears a man before it condemns him.",
+        focus: "21-24",
+      },
+      {
+        book: "1 Corinthians",
+        chapter: 5,
+        title: "Those within and those outside",
+        lookFor: "Paul draws the line: the church is responsible for the sin inside it, while those outside belong to God's judgment.",
+        focus: "9-13",
+      },
+      {
+        book: "Romans",
+        chapter: 14,
+        title: "Another's servant",
+        lookFor: "Believers disagree over food and days; Paul forbids contempt and judgment because each servant stands or falls before his own Lord.",
+        focus: "1-13",
+      },
+      {
+        book: "Galatians",
+        chapter: 6,
+        title: "Restore in gentleness",
+        lookFor: "The Christian's confrontation has one aim and one posture: restoration, gentleness, and a memory of one's own weakness.",
+        focus: "1-5",
+      },
+    ],
+    points: [
+      {
+        heading: "Jesus forbids the judging that pretends to see clearly while blind",
+        body:
+          "Jesus did not say judgment is impossible; He said it is self-condemning when it comes from a heart that will not see itself: \"Don't judge, so that you won't be judged. For with whatever judgment you judge, you will be judged.\" The picture that follows is vivid: a man with a beam in his own eye offering to perform eye surgery on his brother's speck. The command does not end with \"Don't judge.\" It ends with the hypocrite first removing the beam from his own eye, and then he \"can see clearly to remove the speck out of your brother's eye.\" Self-examination comes before brotherly correction, and it makes correction possible rather than impossible.",
+        verses: ["Matthew 7:1-2", "Matthew 7:3-5"],
+      },
+      {
+        heading: "Jesus commands righteous judgment, not judgment by appearance",
+        body:
+          "The same Jesus who warned against judging also said, \"Don't judge according to appearance, but judge righteous judgment.\" He said it in the middle of a dispute over His Sabbath healing, when His critics were angry that He made a man whole on the Sabbath; they were measuring by appearance while missing the work of God in it. Right judgment does not mean harshness; it means seeing truly. Nicodemus in the same chapter names one safeguard: \"Does our law judge a man, unless it first hears from him personally and knows what he does?\" Scripture never asks us to turn off our minds. It asks us to judge by truth, after listening, and not by the appearance that flatters our anger or our pride.",
+        verses: ["John 7:24", "John 7:21-23", "John 7:51"],
+      },
+      {
+        heading: "Only God is the final Judge of another servant",
+        body:
+          "Scripture gives real liberty in disputable matters, and it gives no liberty to play judge there. In Rome some believers ate everything and others ate only vegetables; some esteemed a day and others esteemed every day alike. Paul forbade contempt in both directions: \"Who are you who judge another's servant? To his own lord he stands or falls.\" He says God is able to make him stand, and that \"we will all stand before the judgment seat of Christ\" and give account of ourselves to God. That is why James warns against speaking evil against a brother: there is one lawgiver and judge, \"who is able to save and to destroy.\" So far as another's eternal standing is concerned, we are not the judge.",
+        verses: ["Romans 14:2-5", "Romans 14:10-13", "James 4:11-12"],
+      },
+      {
+        heading: "The church judges sin within, while leaving outsiders to God",
+        body:
+          "Jesus' warning against judging is not a ban on church discipline or on calling sin sin. Paul was speaking of a case of open immorality in Corinth when he told the church to \"deliver such a one to Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus.\" He then made the boundary plain: \"For what have I to do with also judging those who are outside? Don't you judge those who are within? But those who are outside, God judges.\" The church is not the world's magistrate and does not pretend to pronounce God's verdict on those outside. But among those who call Jesus Lord, the church has both the right and the duty to name sin and call the sinner home.",
+        verses: ["1 Corinthians 5:3-5", "1 Corinthians 5:11-13"],
+      },
+      {
+        heading: "The aim of Christian judgment is restoration",
+        body:
+          "When Paul tells the church how to handle a brother caught in a fault, he says, \"Brothers, even if a man is caught in some fault, you who are spiritual must restore such a one in a spirit of gentleness; looking to yourself so that you also aren't tempted.\" That is how the law of Christ is fulfilled: \"Bear one another's burdens.\" That spirit rules out gossip, glee, and the settled verdict that another is beyond grace. It also rules out indifference, which leaves a brother in a pit while calling it kindness. The Christian speaks the truth because he loves, and he speaks it as one who also needs the same mercy every day.",
+        verses: ["Galatians 6:1-3", "Ephesians 4:15", "Matthew 18:15"],
+      },
+    ],
+    keyVerses: ["Matthew 7:1-5", "John 7:24", "Romans 14:4", "1 Corinthians 5:12-13", "Galatians 6:1"],
+    raises: ["what-is-the-final-judgment-and-who-will-be-there", "what-is-a-healthy-church", "what-does-it-mean-to-be-a-child-of-god"],
+    followsFrom: ["what-is-church-discipline"],
+    related: ["what-is-church-discipline", "how-does-god-discipline-his-children", "what-is-a-healthy-church", "how-do-i-share-my-faith-with-others"],
+    planned: [],
+    order: 137,
   },
 
   // ------------------------------------------------------------------
